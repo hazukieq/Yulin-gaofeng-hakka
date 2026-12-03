@@ -135,6 +135,17 @@
   .vocab-table th { background: #f4f1ea; font-weight: 600; position: sticky; top: 0; }
   .vocab-table tr:hover td { background: #faf8f3; }
   .vocab-wrap { max-height: 520px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; margin-top: 12px; }
+  .pager {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+    gap: 10px; margin-top: 12px; font-size: 0.86rem; color: var(--muted);
+  }
+  .pager-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .pager .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .pager input[type="number"] {
+    width: 62px; padding: 4px 6px; font-size: 0.86rem; text-align: center;
+    border: 1px solid var(--border); border-radius: 6px;
+  }
+  .pager select { width: auto; padding: 4px 8px; font-size: 0.86rem; }
 
   .form-grid {
     display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
@@ -224,13 +235,32 @@
         <button class="btn primary" id="vocabClear">清空</button>
       </div>
       <div style="margin-top:8px;font-size:0.84rem;color:var(--muted);" id="vocabCount"></div>
-      <div class="vocab-wrap">
+      <div class="vocab-wrap" id="vocabWrap">
         <table class="vocab-table">
           <thead>
             <tr><th style="width:22%">客方言词汇</th><th style="width:24%">高峰拼音</th><th style="width:24%">国际音标 (IPA)</th><th style="width:30%">普通话释义</th></tr>
           </thead>
           <tbody id="vocabBody"></tbody>
         </table>
+      </div>
+      <div class="pager" id="vocabPager">
+        <div class="pager-btns">
+          <button class="btn" id="pgFirst">首页</button>
+          <button class="btn" id="pgPrev">上一页</button>
+          <span id="pgInfo">第 1 / 1 页</span>
+          <button class="btn" id="pgNext">下一页</button>
+          <button class="btn" id="pgLast">末页</button>
+        </div>
+        <div class="pager-btns">
+          <span>跳转</span>
+          <input type="number" id="pgJump" min="1" value="1">
+          <button class="btn" id="pgGo">前往</button>
+          <select id="pgSize">
+            <option value="50" selected>50 条/页</option>
+            <option value="100">100 条/页</option>
+            <option value="200">200 条/页</option>
+          </select>
+        </div>
       </div>
     </div>
   </div>
@@ -745,21 +775,45 @@ function showCharDetail(ch, att, derived) {
   box.innerHTML = html;
 }
 
-function renderVocab(q) {
+let vocabFiltered = [];
+let vocabPage = 1;
+let vocabPageSize = 50;
+
+function renderVocab(q, resetPage = true) {
   if (!DB) return;
-  const kw = q.trim().toLowerCase();
-  const matches = kw
-    ? DB.v.filter(([w, py, ipa, mand]) =>
-        w.includes(kw) || mand.includes(kw) || py.toLowerCase().includes(kw) || ipa.includes(kw)
-      )
-    : DB.v.slice(0, 100);
-  const shown = matches.slice(0, 200);
-  document.getElementById('vocabCount').textContent = kw
-    ? `匹配 ${matches.length} 条（当前显示前 ${shown.length} 条）`
-    : `共 ${DB.v.length} 条客语词汇，默认展示前 100 条，输入关键词实时检索`;
+  const kw = (q ?? document.getElementById('vocabQuery').value).trim().toLowerCase();
+  if (resetPage) {
+    vocabFiltered = kw
+      ? DB.v.filter(([w, py, ipa, mand]) =>
+          w.includes(kw) || mand.includes(kw) || py.toLowerCase().includes(kw) || ipa.includes(kw)
+        )
+      : DB.v;
+    vocabPage = 1;
+  }
+  const total = vocabFiltered.length;
+  const totalPages = Math.max(1, Math.ceil(total / vocabPageSize));
+  if (vocabPage > totalPages) vocabPage = totalPages;
+  if (vocabPage < 1) vocabPage = 1;
+
+  const start = (vocabPage - 1) * vocabPageSize;
+  const shown = vocabFiltered.slice(start, start + vocabPageSize);
+
+  document.getElementById('vocabCount').textContent = total
+    ? `${kw ? `匹配 ${total} 条` : `共 ${total} 条客语词汇`} · 当前显示第 ${start + 1}–${start + shown.length} 条`
+    : '未找到匹配的客语词汇';
+
   document.getElementById('vocabBody').innerHTML = shown.map(([w, py, ipa, mand]) =>
     `<tr><td><b>${w}</b></td><td><code>${py}</code></td><td style="font-family:'Doulos SIL','DejaVu Sans',sans-serif">${ipa}</td><td>${mand}</td></tr>`
   ).join('');
+
+  document.getElementById('pgInfo').textContent = `第 ${vocabPage} / ${totalPages} 页`;
+  document.getElementById('pgJump').max = totalPages;
+  document.getElementById('pgJump').value = vocabPage;
+  document.getElementById('pgFirst').disabled = vocabPage <= 1;
+  document.getElementById('pgPrev').disabled = vocabPage <= 1;
+  document.getElementById('pgNext').disabled = vocabPage >= totalPages;
+  document.getElementById('pgLast').disabled = vocabPage >= totalPages;
+  document.getElementById('vocabWrap').scrollTop = 0;
 }
 
 // ─── 3. 中古音韵地位交互推导器初始化 ─────────────────────────────────
@@ -831,10 +885,29 @@ document.getElementById('copyBtn').addEventListener('click', async () => {
   } catch (_) {}
 });
 
-document.getElementById('vocabQuery').addEventListener('input', e => renderVocab(e.target.value));
+document.getElementById('vocabQuery').addEventListener('input', e => renderVocab(e.target.value, true));
 document.getElementById('vocabClear').addEventListener('click', () => {
   document.getElementById('vocabQuery').value = '';
-  renderVocab('');
+  renderVocab('', true);
+});
+document.getElementById('pgFirst').addEventListener('click', () => { vocabPage = 1; renderVocab(null, false); });
+document.getElementById('pgPrev').addEventListener('click', () => { vocabPage--; renderVocab(null, false); });
+document.getElementById('pgNext').addEventListener('click', () => { vocabPage++; renderVocab(null, false); });
+document.getElementById('pgLast').addEventListener('click', () => {
+  vocabPage = Math.max(1, Math.ceil(vocabFiltered.length / vocabPageSize));
+  renderVocab(null, false);
+});
+document.getElementById('pgGo').addEventListener('click', () => {
+  const n = parseInt(document.getElementById('pgJump').value, 10);
+  if (!isNaN(n)) { vocabPage = n; renderVocab(null, false); }
+});
+document.getElementById('pgJump').addEventListener('keydown', e => {
+  if (e.key === 'Enter') document.getElementById('pgGo').click();
+});
+document.getElementById('pgSize').addEventListener('change', e => {
+  vocabPageSize = parseInt(e.target.value, 10) || 50;
+  vocabPage = 1;
+  renderVocab(null, false);
 });
 
 initDeriverUI();
