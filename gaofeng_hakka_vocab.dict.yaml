@@ -12,13 +12,13 @@ sort: by_weight
 use_preset_vocabulary: false
 ...
 日头	nzit1 teu2	100
-月光	nzet2 gong1	100
+月光	nziet2 gong1	100
 天星	ten1 thin1	100
 扫把星	thau4 ba3 thin1	100
 天河	ten1 ho2	100
 天弓	ten1 giung1	100
 日头戴枷	nzit1 teu2 dai4 ga1	100
-月光戴枷	nzet2 gong1 dai4 ga1	100
+月光戴枷	nziet2 gong1 dai4 ga1	100
 乌云	vu1 jun2	100
 雷公	lui2 gung1	100
 龙卷风	lung2 gen3 fung1	100
@@ -32,8 +32,8 @@ use_preset_vocabulary: false
 日头𤊶	nzit1 teu2 lat1	100
 天火	ten1 fo3	100
 晒倒	thai4 dau3	100
-月牙	nzet2 nga2	100
-月光照倒	nzet2 gong1 zau4 dau3	100
+月牙	nziet2 nga2	100
+月光照倒	nziet2 gong1 zau4 dau3	100
 七姑星	cit1 gu1 thin1	100
 天光星	ten1 gong1 thin1	100
 葫芦星	pu2 lu2 thin1	100
@@ -73,7 +73,7 @@ use_preset_vocabulary: false
 崎壁	ki1 biak1	100
 山洞	than1 tung4	100
 牛暗窝	nziu2 qam4 vo1	100
-平原	pin2 nzen2	100
+平原	pin2 nzien2	100
 旱地	hon1 ti4	100
 菜地	coi4 ti4	100
 地勒	ti4 lak2	100
@@ -122,7 +122,7 @@ use_preset_vocabulary: false
 水头	sui3 teu2	100
 泉水	can2 sui3	100
 凉水	liong2 sui3	100
-热水	nzet2 sui3	100
+热水	nziet2 sui3	100
 起支水	si3 zi1 sui3	100
 蒸馏水	zin1 liu2 sui3	100
 水沸	sui3 bui4	100
@@ -148,7 +148,7 @@ use_preset_vocabulary: false
 牛皮石	nziu2 pi2 sak2	100
 青石	ciang1 sak2	100
 矿物	kong4 vut2	100
-水银	sui3 nzun2	100
+水银	sui3 nziun2	100
 硫磺	liu2 vong2	100
 枧水	gan3 sui3	100
 酸矾	thon1 fan2	100
@@ -170,7 +170,7 @@ use_preset_vocabulary: false
 督底	duk1 dai3	100
 落背	lok2 boi4	100
 头前	teu2 cen2	100
-念前	nzam4 cen2	100
+念前	nziam4 cen2	100
 知背	di1 boi4	100
 正面	zin4 men4	100
 背面	boi4 men4	100
@@ -203,37 +203,37 @@ use_preset_vocabulary: false
 平时	pin2 si2	100
 时图	si2 tu2	100
 春头天	cun1 teu2 ten1	100
-天热天	ten1 nzet2 ten1	100
+天热天	ten1 nziet2 ten1	100
 冬下天	dung1 ha1 ten1	100
 天冷天	ten1 lang1 ten1	100
-今年	gim1 nzen2	100
-明年	min2 nzen2	100
-旧背年	kiu4 boi4 nzen2	100
-前年时	cen2 nzen2 si2	100
-大前年	tai4 cen2 nzen2	100
-后年	heu1 nzen2	100
-大后年	tai4 heu1 nzen2	100
-往年	vong1 nzen2	100
-五月节	ngh3 nzet2 zet1	100
-六月六	luk1 nzet2 luk1	100
-七月十四	cit1 nzet2 sip2 thi4	100
-八月十五	bat1 nzet2 sip2 ngh3	100
+今年	gim1 nzien2	100
+明年	min2 nzien2	100
+旧背年	kiu4 boi4 nzien2	100
+前年时	cen2 nzien2 si2	100
+大前年	tai4 cen2 nzien2	100
+后年	heu1 nzien2	100
+大后年	tai4 heu1 nzien2	100
+往年	vong1 nzien2	100
+五月节	ngh3 nziet2 zet1	100
+六月六	luk1 nziet2 luk1	100
+七月十四	cit1 nziet2 sip2 thi4	100
+八月十五	bat1 nziet2 sip2 ngh3	100
 三十奔夜	tham1 sip2 bun1 ja4	100
-过年	go4 nzen2	100
-正月	zang1 nzet2	100
-二月	nzi4 nzet2	100
-三月	tham1 nzet2	100
-四月	thi4 nzet2	100
-五月	ngh3 nzet2	100
-六月	luk1 nzet2	100
-七月	cit1 nzet2	100
-八月	bat1 nzet2	100
-九月	giu3 nzet2	100
-十月	sip2 nzet2	100
-十一月	sip2 jit1 nzet2	100
-十二月	sip2 nzi4 nzet2	100
-上只月	song4 zak1 nzet2	100
-下只月	ha1 zak1 nzet2	100
+过年	go4 nzien2	100
+正月	zang1 nziet2	100
+二月	nzi4 nziet2	100
+三月	tham1 nziet2	100
+四月	thi4 nziet2	100
+五月	ngh3 nziet2	100
+六月	luk1 nziet2	100
+七月	cit1 nziet2	100
+八月	bat1 nziet2	100
+九月	giu3 nziet2	100
+十月	sip2 nziet2	100
+十一月	sip2 jit1 nziet2	100
+十二月	sip2 nzi4 nziet2	100
+上只月	song4 zak1 nziet2	100
+下只月	ha1 zak1 nziet2	100
 今日	gim1 nzit1	100
 参日	cam1 nzit1	100
 前奔日	cen2 bun1 nzit1	100
@@ -294,7 +294,7 @@ use_preset_vocabulary: false
 挂历	ga4 lak2	100
 日历	nzit1 lak2	100
 开门炮	hoi1 mun2 pau4	100
-拜年	bai4 nzen2	100
+拜年	bai4 nzien2	100
 红包	fung1 bau1	100
 利是	li4 si4	100
 分利是	fun1 li4 si4	100
@@ -305,28 +305,28 @@ use_preset_vocabulary: false
 划龙船	vak2 lung2 son2	100
 香包儿	song1 bau1 r	100
 食新	sit2 thin1	100
-拜月光	bai4 nzet2 gong1	100
-七月初七	cit1 nzet2 co1 cit1	100
+拜月光	bai4 nziet2 gong1	100
+七月初七	cit1 nziet2 co1 cit1	100
 烧衣	sau1 ji1	100
 重阳节	cung2 jong2 zet1	100
 灶姆儿上天	zau4 meng2 r song1 ten1	90
 灶姆儿转	zau4 meng2 r zon3	90
-年头	nzen2 teu2	100
-年底	nzen2 dai3	100
-年尾	nzen2 mui1	100
-上半年	song4 ban4 nzen2	100
-下半年	ha4 ban4 nzen2	100
-成年	sang2 nzen2	100
-一年多	jit1 nzen2 do1	100
-闰月	jun4 nzet2	100
-月初	nzet2 co1	100
-月半	nzet2 ban4	100
-月底	nzet2 dai3	100
+年头	nzien2 teu2	100
+年底	nzien2 dai3	100
+年尾	nzien2 mui1	100
+上半年	song4 ban4 nzien2	100
+下半年	ha4 ban4 nzien2	100
+成年	sang2 nzien2	100
+一年多	jit1 nzien2 do1	100
+闰月	jun4 nziet2	100
+月初	nziet2 co1	100
+月半	nziet2 ban4	100
+月底	nziet2 dai3	100
 上旬	song4 cun2	100
 中旬	zung1 cun2	100
 下旬	ha4 cun2	100
-月大	nzet2 tai4	100
-月小	nzet2 thiau3	100
+月大	nziet2 tai4	100
+月小	nziet2 thiau3	100
 一星期	jit1 thin1 ki2	100
 成日	sang2 nzit1	90
 长日	cong2 nzit1	90
@@ -344,7 +344,7 @@ use_preset_vocabulary: false
 一世	jit1 se4	100
 下世	ha1 se4	100
 双抢	thung1 ciong3	100
-六月春	luk1 nzet2 cun1	100
+六月春	luk1 nziet2 cun1	100
 秋收	ciu1 siu1	100
 早秋	zau3 ciu1	100
 晚秋	man1 ciu1	100
@@ -441,7 +441,7 @@ use_preset_vocabulary: false
 水南蛇	sui3 nam2 sa2	100
 冚喷蛇	kem2 pun4 sa2	100
 金包铁	gim1 bau1 tet1	100
-银包铁	nzun2 bau1 tet1	100
+银包铁	nziun2 bau1 tet1	100
 草花蛇	cau3 fa1 sa2	100
 青竹蛇	ciang1 zuk1 sa2	100
 泥蛇	nai2 sa2	100
@@ -506,7 +506,7 @@ use_preset_vocabulary: false
 蛤解儿	gep1 gai3 r	100
 蛤嫲	gep1 ma2	100
 蟾蜍	kem2 su2	100
-念解儿	nzam4 gai3 r	100
+念解儿	nziam4 gai3 r	100
 虾公	ha2 gung1	100
 老蟹	lau3 hai3	100
 缸靠	gong1 kau4	100
@@ -521,7 +521,7 @@ use_preset_vocabulary: false
 弯鱼	van1 ngh2	100
 金鱼	gim1 ngh2	100
 大头鱼	tai4 teu2 ngh2	100
-鲶鱼	nzam2 ngh2	100
+鲶鱼	nziam2 ngh2	100
 塘角鱼	tong2 gok1 ngh2	100
 黄阿角	vong2 qa1 gok1	100
 秤星鱼	cin4 thin1 ngh2	100
@@ -573,8 +573,8 @@ use_preset_vocabulary: false
 芦花鸡	lu2 fa1 gai1	100
 三黄鸡	tham1 vong2 gai1	100
 鸡春	gai1 cun1	100
-软壳春	nzon1 hok1 cun1	100
-鸡爪	gai1 nzau3	100
+软壳春	nzion1 hok1 cun1	100
+鸡爪	gai1 nziau3	100
 鸭公	qap1 gung1	100
 鸭嫲	qap1 ma2	100
 鸭儿	qap1 r	100
@@ -586,10 +586,10 @@ use_preset_vocabulary: false
 鱼花	ngh2 fa1	100
 虾皮	ha2 pi2	100
 淡菜	tam1 coi4	100
-螺肉	lo2 nzuk1	100
+螺肉	lo2 nziuk1	100
 缸撬	gong1 kiau4	100
 箭拐	zen4 gai3	100
-念拐儿	nzam4 gai3 r	100
+念拐儿	nziam4 gai3 r	100
 山笑	than1 thiau4	100
 柏树	pak1 su4	100
 松树	cung2 su4	100
@@ -651,8 +651,8 @@ use_preset_vocabulary: false
 番桃果	fan1 tau2 go3	100
 拔子果	pat2 zw3 go3	90
 甘蔗	gam1 za4	100
-白肉蔗	pak2 nzuk1 za4	100
-乌肉蔗	vu1 nzuk1 za4	100
+白肉蔗	pak2 nziuk1 za4	100
+乌肉蔗	vu1 nziuk1 za4	100
 竹蔗	zuk1 za4	100
 向日葵	song4 nzit1 kui2	100
 水露菜	sui3 lu4 coi4	100
@@ -663,7 +663,7 @@ use_preset_vocabulary: false
 山厄	than1 ngat2	90
 席草	ciak2 cau3	100
 米粽叶	mi3 zung4 jap2	100
-金银花	gim1 nzun2 fa1	100
+金银花	gim1 nziun2 fa1	100
 黄果树	vong2 go3 su4	100
 五倍子	ngh3 pui4 zw3	100
 车前草	ca1 cen2 cau3	100
@@ -840,7 +840,7 @@ use_preset_vocabulary: false
 老姜	lau3 giong1	100
 沙姜	tha1 giong1	100
 嫩姜	nun4 giong1	100
-姜茸	giong1 nzung1	90
+姜茸	giong1 nziung1	90
 姜丝	giong1 thi1	100
 姜末	giong1 mat2	100
 灯笼椒	den1 lung2 ziau1	100
@@ -924,7 +924,7 @@ use_preset_vocabulary: false
 乌枣	vu1 zau3	100
 龙眼果	lung2 ngan3 go3	100
 龙眼干	lung2 ngan3 gon1	100
-龙眼肉	lung2 ngan3 nzuk1	100
+龙眼肉	lung2 ngan3 nziuk1	100
 龙眼核	lung2 ngan3 fut2	100
 荔果	lai4 go3	100
 荔果干	lai4 go3 gon1	100
@@ -949,7 +949,7 @@ use_preset_vocabulary: false
 茉莉花	mat2 li4 fa1	100
 含羞草	ham2 thiu1 cau3	100
 杜鹃花	tu4 gen1 fa1	100
-万年青	van4 nzen2 ciang1	100
+万年青	van4 nzien2 ciang1	100
 美人蕉	mui1 nzin2 ziau1	100
 仙人掌	then1 nzin2 zong3	100
 仙人球	then1 nzin2 kiu2	100
@@ -983,7 +983,7 @@ use_preset_vocabulary: false
 眼核	ngan3 fut2	100
 眼珠仁	ngan3 zu1 jin2	100
 眼眉毛	ngan3 mi2 mau1	100
-眼眨毛	ngan3 nzap1 mau1	90
+眼眨毛	ngan3 nziap1 mau1	90
 鼻公	pi4 gung1	100
 鼻梁	pi4 liong2	100
 鼻公窿	pi4 gung1 lung1	100
@@ -1044,7 +1044,7 @@ use_preset_vocabulary: false
 脚趾	giok1 zi3	100
 膝头	thit1 teu2	100
 大髀	tai4 bi3	100
-脚㜣肉	giok1 nen4 nzuk1	90
+脚㜣肉	giok1 nen4 nziuk1	90
 屎窟	si3 fut1	100
 屎窟窿	si3 fut1 lung1	100
 屎窟罅	si3 fut1 la4	100
@@ -1053,8 +1053,8 @@ use_preset_vocabulary: false
 大肠	tai4 cong2	100
 小肠	thiau3 cong2	100
 盲肠	mang2 cong2	100
-尿泡	nzau4 piau4	100
-肉水	nzuk1 sui3	100
+尿泡	nziau4 piau4	100
+肉水	nziuk1 sui3	100
 寒毛	hon2 mau1	100
 骨头	gut1 teu2	100
 骨浆	gut1 ziong4	100
@@ -1080,7 +1080,7 @@ use_preset_vocabulary: false
 单眼皮	dan1 ngan3 pi2	100
 双眼皮	thung1 ngan3 pi2	100
 鼻翼	pi4 jit2	100
-牙床肉	nga2 cong2 nzuk1	100
+牙床肉	nga2 cong2 nziuk1	100
 耳背	nzi3 boi4	100
 胡须佬	fu2 thi1 lau3	100
 八字胡	bat1 thw4 fu2	100
@@ -1157,9 +1157,9 @@ use_preset_vocabulary: false
 外孙	ngoi4 thun1	100
 外孙女	ngoi4 thun1 ngh3	100
 家官爷	ga1 gon1 ja2	100
-家娘婆	ga1 nzong2 po2	100
-昌年佬	cong1 nzen2 lau3	100
-昌年婆	cong1 nzen2 po2	100
+家娘婆	ga1 nziong2 po2	100
+昌年佬	cong1 nzien2 lau3	100
+昌年婆	cong1 nzien2 po2	100
 契爷	ke4 ja2	100
 契娘	ke4 qoi1	100
 亲戚	cin1 cit1	100
@@ -1172,7 +1172,7 @@ use_preset_vocabulary: false
 子家人	zw3 ga1 nzin2	100
 子家夸人	zw3 ga1 ka1 nzin2	100
 外人	ngoi4 nzin2	100
-同年	tung2 nzen2	100
+同年	tung2 nzien2	100
 外行	ngoi4 hong2	100
 内行	nui4 hong2	100
 半桶水	ban4 tung3 sui3	100
@@ -1208,11 +1208,11 @@ use_preset_vocabulary: false
 老人	lau3 nzin2	100
 大只人	tai4 zak1 nzin2	100
 男子佬	nam2 zw3 lau3	100
-𡜵娘嫲	bu1 nzong2 ma2	100
+𡜵娘嫲	bu1 nziong2 ma2	100
 后生	heu4 thang1	100
 妹儿	moi4 r	100
-新娘公	thin1 nzong2 gung1	100
-新娘儿	thin1 nzong2 r	100
+新娘公	thin1 nziong2 gung1	100
+新娘儿	thin1 nziong2 r	100
 情人	cin2 nzin2	100
 媒人	moi2 nzin2	100
 百媒婆	bak1 moi2 po2	100
@@ -1245,7 +1245,7 @@ use_preset_vocabulary: false
 地主	ti4 zu3	100
 匠人	thiong4 nzin2	100
 木工佬	muk1 gung1 lau3	100
-银匠	nzun2 thiong4	100
+银匠	nziun2 thiong4	100
 石匠	sak2 thiong4	100
 打铁佬	da3 tet1 lau3	100
 补镬佬	bu3 vok2 lau3	100
@@ -1281,7 +1281,7 @@ use_preset_vocabulary: false
 土匪头	tu3 fui1 teu2	100
 土匪	tu3 fui1	100
 贼佬	cet2 lau3	100
-白拈	pak2 nzam1	100
+白拈	pak2 nziam1	100
 撮人佬	cot1 nzin2 lau3	90
 财主佬	coi2 zu3 lau3	100
 皇帝	vong2 di4	100
@@ -1550,7 +1550,7 @@ use_preset_vocabulary: false
 颈链	giang3 len4	100
 耳环	nzi3 van2	100
 长命锁	cong2 miang4 tho3	100
-银浸	nzun2 zim4	100
+银浸	nziun2 zim4	100
 唐装	tong2 zong1	100
 西装	thi1 zong1	100
 旗袍	ki2 pau2	100
@@ -1573,7 +1573,7 @@ use_preset_vocabulary: false
 帽掩	mau4 jam3	100
 铜锁	tung2 tho3	100
 扣针	keu4 zim1	100
-尿布	nzau4 bu4	100
+尿布	nziau4 bu4	100
 手帕	siu3 pak1	100
 围巾	vui2 gin1	100
 老花镜	lau3 fa1 giang4	100
@@ -1742,7 +1742,7 @@ use_preset_vocabulary: false
 饭桶	fan4 tung3	100
 潲桶	thau4 tung3	100
 屎桶	si3 tung3	100
-尿桶	nzau4 tung3	100
+尿桶	nziau4 tung3	100
 箍桶	ku1 tung3	100
 桶箍	tung3 ku1	100
 胶桶	gau1 tung3	100
@@ -1955,7 +1955,7 @@ use_preset_vocabulary: false
 工资	gung1 zw1	100
 先礼	then1 li1	100
 价钱	ga4 cen2	100
-银行	nzun2 hong2	100
+银行	nziun2 hong2	100
 利息	li4 thit1	100
 铅笔	jen2 bit1	100
 水笔	sui3 bit1	100
@@ -2029,7 +2029,7 @@ use_preset_vocabulary: false
 拣日子	gan3 nzit1 zw3	100
 看日子	kon4 nzit1 zw3	100
 看人	kon4 nzin2	100
-年纪	nzen2 gi3	100
+年纪	nzien2 gi3	100
 聘金	pin3 gim1	100
 去礼	si4 li1	100
 下羹水	ha4 gang1 sui3	100
@@ -2038,7 +2038,7 @@ use_preset_vocabulary: false
 嫁妆	ga4 zong1	100
 花轿	fa1 kiau4	100
 交杯酒	gau1 bui1 ziu3	100
-带有身嘅奔娘嫲	dai4 jiu1 sin1 ge3 bun1 nzong2 ma2	100
+带有身嘅奔娘嫲	dai4 jiu1 sin1 ge3 bun1 nziong2 ma2	100
 拜三朝	bai4 tham1 zau1	100
 碓岁	doi4 thoi4	100
 办十二朝	pan4 sip2 nzi4 zau1	100
@@ -2063,7 +2063,7 @@ use_preset_vocabulary: false
 还福	van2 fuk1	100
 跨火钵	kia2 fo3 bat1	90
 陪房妹儿	pui2 fong2 moi4 r	100
-送嫁娘	thung4 ga4 nzong2	100
+送嫁娘	thung4 ga4 nziong2	100
 电猪石	ten4 zu1 sak2	100
 发冷	bot1 lang1	100
 发痰火	bot1 tam2 fo3	100
@@ -2094,13 +2094,13 @@ use_preset_vocabulary: false
 萝卜手	lo2 pet2 siu3	100
 发瘌痢	bot1 lat1 li2	100
 鸡屎堆	gai1 si3 doi1	100
-热痱	nzet2 mui4	100
+热痱	nziet2 mui4	100
 发癞渣	bot1 lai4 za1	100
 老鼠疠	lau3 cu3 lak2	100
 鱼鳞痣	ngh2 lin1 zi4	100
 鸡眼	gai1 ngan3	100
 璞磟	buk2 luk2	90
-怒肉	nu4 nzuk1	100
+怒肉	nu4 nziuk1	100
 发青更	bot1 ciang1 gang4	100
 龅牙	pau4 nga2	100
 罯血	qam3 set1	90
@@ -2137,7 +2137,7 @@ use_preset_vocabulary: false
 散胆黄	than4 dam3 vong2	100
 腮腺炎	thoi1 then4 jam2	100
 脚癣	giok1 then3	100
-肉粒	nzuk1 nap2	100
+肉粒	nziuk1 nap2	100
 单追	dan1 zui1	100
 独眼龙	tuk2 ngan3 lung2	100
 近视眼	kiun4 si4 ngan3	100
@@ -2174,13 +2174,13 @@ use_preset_vocabulary: false
 米花	mi3 fa1	100
 酸菜	thon1 coi4	100
 包粟羹	bau1 thuk1 gang1	100
-牛肉	nziu2 nzuk1	100
+牛肉	nziu2 nziuk1	100
 牛腩	nziu2 nam2	100
-猪肉	zu1 nzuk1	100
-腊肉	lap2 nzuk1	100
-肥肉	pui2 nzuk1	100
-瘦肉	theu4 nzuk1	100
-冻肉	dung4 nzuk1	100
+猪肉	zu1 nziuk1	100
+腊肉	lap2 nziuk1	100
+肥肉	pui2 nziuk1	100
+瘦肉	theu4 nziuk1	100
+冻肉	dung4 nziuk1	100
 植物油	cit2 vut2 jiu2	100
 豆油	teu4 jiu2	100
 车油	ca2 jiu2	100
@@ -2223,9 +2223,9 @@ use_preset_vocabulary: false
 臭燶饭	ciu4 nung1 fan4	100
 臭馊	ciu4 theu1	100
 白粥	pak2 zuk1	100
-肉粥	nzuk1 zuk1	100
+肉粥	nziuk1 zuk1	100
 凉粽	liong2 zung4	100
-年糕	nzen2 gau1	100
+年糕	nzien2 gau1	100
 发粄	fat1 ban3	100
 马蹄糕	ma1 tai2 gau1	100
 芋头糕	vu4 teu2 gau1	100
@@ -2235,22 +2235,22 @@ use_preset_vocabulary: false
 咸卷	ham2 gen3	100
 云吞	jun2 tun1	100
 蛋糕	tan4 gau1	100
-月饼	nzet2 biang3	100
+月饼	nziet2 biang3	100
 饼干	biang3 gon1	100
 福寿饼	fuk1 siu4 biang3	100
-肉片	nzuk1 pen3	100
-肉丝	nzuk1 thi1	100
-肉碎	nzuk1 thui4	100
-肉丸	nzuk1 jen2	100
-肉蛋	nzuk1 tan4	100
+肉片	nziuk1 pen3	100
+肉丝	nziuk1 thi1	100
+肉碎	nziuk1 thui4	100
+肉丸	nziuk1 jen2	100
+肉蛋	nziuk1 tan4	100
 猪脚	zu1 giok1	100
 前脚	cen2 giok1	100
 后脚	heu4 giok1	100
 猪蹀儿	zu1 diap1 r	90
-后腿肉	heu4 tui3 nzuk1	100
-隔山肉	gak1 than1 nzuk1	100
-五花肉	ngh3 fa1 nzuk1	100
-软腰肉	nzon1 jau1 nzuk1	100
+后腿肉	heu4 tui3 nziuk1	100
+隔山肉	gak1 than1 nziuk1	100
+五花肉	ngh3 fa1 nziuk1	100
+软腰肉	nzion1 jau1 nziuk1	100
 牛脷	nziu2 li4	100
 猪脷	zu1 li4	100
 肚货	du3 fo4	100
@@ -2285,14 +2285,14 @@ use_preset_vocabulary: false
 烧鹅	sau1 ngo2	100
 烧猪	sau1 zu1	100
 叉烧	ca1 sau1	100
-扣肉	keu4 nzuk1	100
-红烧肉	fung2 sau1 nzuk1	100
-红肉	fung2 nzuk1	100
-肉饼	nzuk1 biang3	100
+扣肉	keu4 nziuk1	100
+红烧肉	fung2 sau1 nziuk1	100
+红肉	fung2 nziuk1	100
+肉饼	nziuk1 biang3	100
 鱼脑	ngh2 nau3	100
 鱼头	ngh2 teu2	100
 鱼腩	ngh2 nam2	100
-鱼肉	ngh2 nzuk1	100
+鱼肉	ngh2 nziuk1	100
 鱼丸	ngh2 jen2	100
 鱼肚	ngh2 du3	100
 猪红	zu1 fung2	100
@@ -2309,7 +2309,7 @@ use_preset_vocabulary: false
 咸鱼	ham2 ngh2	100
 火腿	fo3 tui3	100
 素菜	thw4 coi4	100
-肉菜	nzuk1 coi4	100
+肉菜	nziuk1 coi4	100
 咸菜	ham2 coi4	100
 头菜	teu2 coi4	100
 酸笋	thon1 thun3	100
@@ -2336,7 +2336,7 @@ use_preset_vocabulary: false
 烟灰	jen1 foi1	100
 烟纸	jen1 zi3	100
 青菜味	ciang1 coi4 mui4	100
-肉汤	nzuk1 tong1	100
+肉汤	nziuk1 tong1	100
 肚胈鳃	du3 pat2 thai2	90
 颜色	ngan2 thet1	100
 花纹	fa1 vun2	100
@@ -2382,14 +2382,14 @@ use_preset_vocabulary: false
 自由	cw4 jiu2	100
 和平	fo2 pin2	100
 平等	pin2 den3	100
-企业	ki1 nzap2	100
-工业	gung1 nzap2	100
+企业	ki1 nziap2	100
+工业	gung1 nziap2	100
 工厂	gung1 cong3	100
 技术	ki2 sut2	100
 利益	li4 jit1	100
 整风	zin3 fung1	100
 态度	tai4 tu4	100
-经验	gin1 nzam4	100
+经验	gin1 nziam4	100
 计划	ge4 vak2	100
 意见	ji4 gen4	100
 困难	kun4 nan2	100
@@ -2410,7 +2410,7 @@ use_preset_vocabulary: false
 问题	mun4 ti2	100
 成绩	sin2 zit1	100
 水利	sui3 li4	100
-试验田	si4 nzam4 ten2	100
+试验田	si4 nziam4 ten2	100
 托儿所	tok1 ji2 tho3	100
 科学	ko1 hok2	100
 卫星	vui3 thin1	100
@@ -2431,10 +2431,10 @@ use_preset_vocabulary: false
 缸瓦铺	gong1 nga3 pu4	100
 书店	su1 diam4	100
 理发店	li1 fat1 diam4	100
-猪肉摊	zu1 nzuk1 tan1	100
+猪肉摊	zu1 nziuk1 tan1	100
 油坊	jiu2 fong2	100
-开业	hoi1 nzap2	100
-停业	tin2 nzap2	100
+开业	hoi1 nziap2	100
+停业	tin2 nziap2	100
 搕斗	kep1 deu3	90
 开价	hoi1 ga4	100
 还价	van2 ga4	100
@@ -2530,8 +2530,8 @@ use_preset_vocabulary: false
 考试	kau3 si4	100
 第一名	ti4 jit1 miang2	100
 尾名	mui1 miang2	100
-毕业	bit1 nzap2	100
-肄业	thi4 nzap2	100
+毕业	bit1 nziap2	100
+肄业	thi4 nziap2	100
 文凭	vun2 pang2	100
 字帖	thw4 tiap1	100
 临帖	lim2 tiap1	100
@@ -2692,7 +2692,7 @@ use_preset_vocabulary: false
 夜麻	la2 ma2	90
 暗断	qam4 ton1	100
 天狗食日	ten1 geu3 sit2 nzit1	100
-天狗食月	ten1 geu3 sit2 nzet2	100
+天狗食月	ten1 geu3 sit2 nziet2	100
 雷劈	lui2 piak1	100
 火蛇眨	fo3 sa2 jap2	100
 落水	lok2 sui3	100
@@ -2764,7 +2764,7 @@ use_preset_vocabulary: false
 高兴	gau1 sin4	100
 欢喜	fon1 si3	100
 合心水	hap2 thim1 sui3	100
-眼热	ngan3 nzet2	100
+眼热	ngan3 nziet2	100
 舍得	sa3 det1	100
 大舍	tai4 sa3	100
 发恶	bot1 qok1	100
@@ -2785,12 +2785,12 @@ use_preset_vocabulary: false
 心服	thim1 fuk2	100
 佩服	pui4 fuk2	100
 尊敬	zun1 gin4	100
-忍耐	nzun1 nai4	100
-忍受	nzun1 siu4	100
+忍耐	nziun1 nai4	100
+忍受	nziun1 siu4	100
 发病	bot1 piang4	100
 浪倒	long4 dau3	100
 发烧	fat1 sau1	100
-发热	fat1 nzet2	100
+发热	fat1 nziet2	100
 咧㜣	le4 nen4	90
 头那晕	teu2 na2 fun2	90
 冇知人事	mau2 di1 nzin2 thw4	100
@@ -2806,7 +2806,7 @@ use_preset_vocabulary: false
 过位	go4 vui4	100
 冇在	mau2 coi1	100
 转老屋	zon3 lau3 quk1	100
-少年亡	sau4 nzen2 mong2	100
+少年亡	sau4 nzien2 mong2	100
 发瘟死	bot1 vun1 thi3	100
 做媒	zo4 moi2	100
 订婚	dang4 fun1	100
@@ -2817,8 +2817,8 @@ use_preset_vocabulary: false
 转门	zon3 mun2	100
 带有身	dai4 jiu1 sin1	100
 接生	ziap1 thang1	100
-做月	zo4 nzet2	100
-出月	cut1 nzet2	100
+做月	zo4 nziet2	100
+出月	cut1 nziet2	100
 拱手	gung3 siu3	100
 额头	ngak2 teu2	90
 拜堂	bai4 tong2	100
@@ -2829,7 +2829,7 @@ use_preset_vocabulary: false
 当天拜	dong1 ten1 bai4	100
 供神	gung4 sin2	100
 掣鬼	cet2 gui3	90
-念经	nzam4 gin1	100
+念经	nziam4 gin1	100
 打醮	da3 ziau4	100
 招魂	zau1 fun2	100
 喃么	nam1 mo1	100
@@ -2860,8 +2860,8 @@ use_preset_vocabulary: false
 争交	zang1 gau1	100
 咒骂	ziu4 ma4	100
 敨气	teu3 si4	100
-啜气	nzot2 si4	90
-啜㜣	nzot2 nen4	90
+啜气	nziot2 si4	90
+啜㜣	nziot2 nen4	90
 打洽浪	da3 hap1 long4	100
 喉咙响	heu2 lung2 song3	100
 打翯臭	da3 hat2 ciu4	90
@@ -2897,11 +2897,11 @@ use_preset_vocabulary: false
 跌交	det1 gau1	100
 赞来赞去	zan4 loi2 zan4 si4	100
 赞地泥	zan4 ti4 nai2	100
-屙尿	qo1 nzau4	100
+屙尿	qo1 nziau4	100
 屙屎	qo1 si3	100
-兜尿	deu1 nzau4	100
+兜尿	deu1 nziau4	100
 出汗	cut1 hon4	100
-犁尿	lai2 nzau4	100
+犁尿	lai2 nziau4	100
 大汗	tai4 hon4	100
 去村	si4 cun1	100
 碰倒	pung4 dau3	100
@@ -2983,7 +2983,7 @@ use_preset_vocabulary: false
 煮菜	zu3 coi4	100
 转镬	zon3 vok2	100
 过油镬	go4 jiu2 vok2	100
-炒热	cau3 nzet2	100
+炒热	cau3 nziet2	100
 熬汤	ngau2 tong1	100
 淌水	tong1 sui3	100
 冇着鞋	mau2 zok1 hai2	100
@@ -3006,7 +3006,7 @@ use_preset_vocabulary: false
 引火	jin3 fo3	100
 烧火	sau1 fo3	100
 掩火	qep1 fo3	90
-整热	zang3 nzet2	100
+整热	zang3 nziet2	100
 散墟	than4 si1	100
 增加	zen1 ga1	100
 减少	gam3 sau3	100
@@ -3043,7 +3043,7 @@ use_preset_vocabulary: false
 犯罪	fan4 cui4	100
 得罪	det1 cui4	100
 认错	nzin4 co4	100
-原告	nzen2 gau4	100
+原告	nzien2 gau4	100
 被告	pi1 gau4	100
 问案	mun4 qon4	100
 过堂	go4 tong2	100
@@ -3130,7 +3130,7 @@ use_preset_vocabulary: false
 后退	heu4 tui4	100
 闪闪儿	sam3 sam3 r	100
 行开	hang2 hoi1	100
-走惹嘅	zeu3 nza1 ge3	90
+走惹嘅	zeu3 nzia1 ge3	90
 行近路	hang2 kiun1 lu4	100
 弯腰	van1 jau1	100
 伸腰	cun1 jau1	100
@@ -3203,7 +3203,7 @@ use_preset_vocabulary: false
 镜儿	giang4 r	100
 新鲜	thin1 then1	100
 鲜美	then1 mui1	100
-臭尿熏	ciu4 nzau4 hen1	90
+臭尿熏	ciu4 nziau4 hen1	90
 弯弯曲曲嘅	van1 van1 kiuk1 kiuk1 ge3	100
 四方	thi4 fong1	100
 鸡窦窝	gai1 deu4 vo1	100
@@ -3280,7 +3280,7 @@ use_preset_vocabulary: false
 大胆	tai4 dam3	100
 小心	thiau3 thim1	100
 粗心	cw1 thim1	100
-业腻	nzap2 nze1	90
+业腻	nziap2 nzie1	90
 贪心	tam1 thim1	100
 死食	thi3 sit2	100
 贪食	tam1 sit2	100
@@ -3302,8 +3302,8 @@ use_preset_vocabulary: false
 勇敢	jung3 gam3	100
 万岁	van4 thoi4	100
 冇蓬	mau2 pung1	90
-软烂	nzon1 lan4	100
-闹热	nau4 nzet2	100
+软烂	nzion1 lan4	100
+闹热	nau4 nziet2	100
 顶得	din3 det1	100
 底得	dai3 det1	100
 烂洒洒	lan4 tha4 tha4	90
@@ -3324,13 +3324,13 @@ use_preset_vocabulary: false
 白雪雪	pak2 thut2 thut2	90
 漂白	piau4 pak2	100
 灰色	foi1 thet1	100
-肉色	nzuk1 thet1	100
+肉色	nziuk1 thet1	100
 棕色	zung1 thet1	100
 朦邪邪	mung2 thia2 thia2	90
 伤脑	song1 nau3	100
 纸纸管管	zi3 zi3 gon3 gon3	100
 胆定	dam3 tin4	100
-肉毛姑巷	nzuk1 mau1 gu1 hong4	100
+肉毛姑巷	nziuk1 mau1 gu1 hong4	100
 心肝反	thim1 gon1 fan3	100
 呆板	ngoi2 ban3	100
 开朗	hoi1 long3	100
@@ -3358,7 +3358,7 @@ use_preset_vocabulary: false
 好嫽	hau3 liau4	100
 好搞	hau3 gau3	100
 啱适	ngam1 sit1	100
-软痛	nzon1 tung4	100
+软痛	nzion1 tung4	100
 砑䠽	nga4 hoi2	90
 不啲䠽	but1 dit2 hoi2	90
 温温屈屈痛	vun1 vun1 vut1 vut1 tung4	100
@@ -3384,7 +3384,7 @@ use_preset_vocabulary: false
 第五	ti4 ngh3	100
 第八	ti4 bat1	100
 至尾	zi4 mui1	100
-半年	ban4 nzen2	100
+半年	ban4 nzien2	100
 半日	ban4 nzit1	100
 半朝	ban4 zau1	100
 半斤	ban4 gin1	100
@@ -3403,18 +3403,18 @@ use_preset_vocabulary: false
 只钟	zak1 zung1	100
 下儿	han4 r	100
 𠊎人	ngai2 r	100
-尔人	nzan1 r	90
+尔人	nzian1 r	90
 佢人	gian1 r	90
 子家	zw3 ga1	100
 鱼家	ngh2 ga1	100
 人家	nzin2 ga1	100
 大家	tai4 ga1	100
 𠊎人两只人	ngai2 r liong3 zak1 nzin2	100
-尔人两只人	nzan1 r liong3 zak1 nzin2	90
+尔人两只人	nzian1 r liong3 zak1 nzin2	90
 佢人两只人	gian1 r liong3 zak1 nzin2	90
 一只	jit1 zak1	100
 趟只	tang4 zak1	100
-咁让	gan3 nzong4	100
+咁让	gan3 nziong4	100
 一趟	jit1 tang4	100
 一啲	jit1 dit2	100
 介只	gai4 zak1	100
@@ -3430,7 +3430,7 @@ use_preset_vocabulary: false
 做木该	zo4 muk1 gai2	90
 做儿该	zo4 r gai2	90
 耐样	nai4 jong4	100
-酿边样	nzong4 ben1 jong4	100
+酿边样	nziong4 ben1 jong4	100
 真架	zin1 ga4	100
 几多	gi3 do1	100
 耐只	nai4 zak1	100
@@ -3464,7 +3464,7 @@ use_preset_vocabulary: false
 另诉	lang4 thw4	100
 仍旧	jin2 kiu4	100
 当然	dong1 jen2	100
-硬着	nzang4 cok2	90
+硬着	nziang4 cok2	90
 咁啱	gan3 ngam1	100
 好得	hau3 det1	100
 可能	ko3 nen2	100
@@ -3474,7 +3474,7 @@ use_preset_vocabulary: false
 大概	tai4 koi3	100
 好像	hau3 ciong4	100
 捞过	lau1 go4	100
-原来	nzen2 loi2	100
+原来	nzien2 loi2	100
 也不知	ja1 but1 di1	100
 如果	ji2 go3	100
 假使讲	ga3 thw3 gong3	100

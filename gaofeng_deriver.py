@@ -507,7 +507,10 @@ def ipa_to_gaofeng_pinyin(ini: str, rhy: str, tone: str, with_tone: bool = True)
             py_seg = 'q' + py_rhy              # qa, qu, qe, qo, qon, qat, ...
     else:
         py_ini = IPA_INIT_TO_PY.get(ini, ini)
-        py_seg = py_ini + py_rhy
+        if ini == 'ȵ' and not py_rhy.startswith('i'):
+            py_seg = 'nzi' + py_rhy
+        else:
+            py_seg = py_ini + py_rhy
 
     if not with_tone:
         return py_seg
