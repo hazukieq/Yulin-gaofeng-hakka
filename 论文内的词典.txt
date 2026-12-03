@@ -1,0 +1,3477 @@
+# 《玉林市高峰镇客家方言研究》论文内提取词汇表（第4章逐页视觉校对版，含□补字）
+# 格式: 客方言词汇	高峰拼音	国际音标	普通话释义	备注
+日头	nzit1 teu2	ȵit²² tʰɛu¹³	太阳	
+月光	nzet2 gong1	ȵɛt⁵⁵ kɔŋ³³⁵	月亮	
+天星	ten1 thin1	tʰɛn³³⁵ θin³³⁵	星星	
+扫把星	thau4 ba3 thin1	θau⁵³ pa²¹ θin³³⁵	彗星	
+天河	ten1 ho2	tʰɛn³³⁵ hɔ¹³	天河	
+天弓	ten1 giung1	tʰɛn³³⁵ kiuŋ³³⁵	虹	
+日头戴枷	nzit1 teu2 dai4 ga1	ȵit²² tʰɛu¹³ tai⁵³ ka³³⁵	日晕	
+月光戴枷	nzet2 gong1 dai4 ga1	ȵɛt⁵⁵ kɔŋ³³⁵ tai⁵³ ka³³⁵	月晕	
+乌云	vu1 jun2	vu³³⁵ iun¹³	乌云	
+雷公	lui2 gung1	lui¹³ kuŋ³³⁵	雷	
+龙卷风	lung2 gen3 fung1	luŋ¹³ kɛn²¹ fuŋ³³⁵	旋风	
+咒罗风	ziu4 lo2 fung1	tsiu⁵³ lɔ¹³ fuŋ³³⁵		
+冰雹	ben1 pau1	pɛn³³⁵ pʰau³³⁵	雹子	
+微水儿	mui1 sui3 r	mui³³⁵ sui²¹ ŋ̇⁰	毛毛雨	
+落水茫	lok2 sui3 mong1	lɔk⁵⁵ sui²¹ mɔŋ³³⁵		
+阵雨	cin4 ji3	tsʰin⁵³ i²¹	阵雨	
+雾水	mu4 sui3	mu⁵³ sui²¹	露	
+日头晒倒	nzit1 teu2 thai4 dau3	ȵit²² tʰɛu¹³ θai⁵³ tau²¹	太阳地儿	
+日头𤊶	nzit1 teu2 lat1	ȵit²² tʰɛu¹³ lat²²		
+天火	ten1 fo3	tʰɛn³³⁵ fɔ²¹		传说
+晒倒	thai4 dau3	θai⁵³ tau²¹	向阳	
+月牙	nzet2 nga2	ȵɛt⁵⁵ ŋa¹³	新月	
+月光照倒	nzet2 gong1 zau4 dau3	ȵɛt⁵⁵ kɔŋ³³⁵ tsau⁵³ tau²¹	月亮地儿	
+七姑星	cit1 gu1 thin1	tsʰit²² ku³³⁵ θin³³⁵	北斗星	
+天光星	ten1 gong1 thin1	tʰɛn³³⁵ kɔŋ³³⁵ θin³³⁵		
+葫芦星	pu2 lu2 thin1	pʰu¹³ lu¹³ θin³³⁵		
+天星射屎	ten1 thin1 sa4 si3	tʰɛn³³⁵ θin³³⁵ sa⁵³ si²¹	流星	
+大风	tai4 fung1	tʰai⁵³ fuŋ³³⁵	狂风	
+台风	toi2 fung1	tʰɔi¹³ fuŋ³³⁵	台风	
+鱼鳞云	ngh2 lin1 jun2	ŋ̇¹³ lin³³⁵ iun¹³	鱼鳞云	
+薄云	pok2 jun2	pʰɔk⁵⁵ iun¹³	薄云	
+火蛇叶	fo3 sa2 jap2	fɔ²¹ sa¹³ iap⁵⁵	闪电	
+沤水	qeu4 sui3	ɛu⁵³ sui²¹	连阴雨	
+飘水儿	piau1 sui3 r	pʰiau³³⁵ sui²¹ ŋ̇⁰	飘雨	
+小雨	thiau3 ji3	θiau²¹ i²¹	小雨	
+雷阵雨	lui2 cin4 ji3	lui¹³ tsʰin⁵³ i²¹	雷阵雨	
+着水淋	cok2 sui3 lim2	tsʰɔk⁵⁵ sui²¹ lim¹³	淋雨	
+结冰	get1 ben1	kɛt²² pɛn³³⁵	结冰	
+落雪	lok2 thet1	lɔk⁵⁵ θɛt²²	下雪	
+雾水大	mu4 sui3 tai4	mu⁵³ sui²¹ tʰai⁵³	露水重	
+落雾	lok2 mu4	lɔk⁵⁵ mu⁵³	下雾	
+天气	ten1 si4	tʰɛn³³⁵ si⁵³	天气（气候）	
+好天	hau3 ten1	hau²¹ tʰɛn³³⁵	好天	
+晴天	ciang2 ten1	tsʰiaŋ¹³ tʰɛn³³⁵	晴天	
+阴天	jim1 ten1	im³³⁵ tʰɛn³³⁵	阴天	
+落水天	lok2 sui3 ten1	lɔk⁵⁵ sui²¹ tʰɛn³³⁵	雨天	
+回南	fui2 nam2	fui¹³ nam¹³	回南（指冬天出现的转暖）	
+吊云水	diau4 jun2 sui3	tiau⁵³ iun¹³ sui²¹		
+日头水	nzit1 teu2 sui3	ȵit²² tʰɛu¹³ sui²¹		
+天旱	ten1 hon1	tʰɛn³³⁵ hɔn³³⁵	天旱	
+着水浸	cok2 sui3 zim4	tsʰɔk⁵⁵ sui²¹ tsim⁵³	涝	
+地泥	ti4 nai2	tʰi⁵³ nai¹³	地	
+岭岗	liang1 gong1	liaŋ³³⁵ kɔŋ³³⁵	岭	
+岭顶	liang1 dang3	liaŋ³³⁵ taŋ²¹	山顶	
+窝𡊿	vo1 cung1	vɔ³³⁵ tsʰuŋ³³⁵	山槽	
+岭脚	liang1 giok1	liaŋ³³⁵ kiɔk²²	山脚	
+山坡	than1 po1	θan³³⁵ pʰɔ³³⁵	山坡	
+半岭排	ban4 liang1 pai2	pan⁵³ liaŋ³³⁵ pʰai¹³	山腰	
+岭坳	liang1 qau4	liaŋ³³⁵ au⁵³	山坳口	
+崎壁	ki1 biak1	kʰi³³⁵ piak²²	悬崖	
+山洞	than1 tung4	θan³³⁵ tʰuŋ⁵³	山洞（土洞、石洞）	
+牛暗窝	nziu2 qam4 vo1	ȵiu¹³ am⁵³ vɔ³³⁵	牛滚塘	
+平原	pin2 nzen2	pʰin¹³ ȵɛn¹³	平原	
+旱地	hon1 ti4	hɔn³³⁵ tʰi⁵³	旱地	
+菜地	coi4 ti4	tsʰɔi⁵³ tʰi⁵³	菜地	
+地勒	ti4 lak2	tʰi⁵³ lak⁵⁵		
+荒地	fong1 ti4	fɔŋ³³⁵ tʰi⁵³	荒地	
+斜坡	cia2 po1	tsʰia¹³ pʰɔ³³⁵	斜坡	
+生地	thang1 ti4	θaŋ³³⁵ tʰi⁵³	生地（未种过的地）	
+熟地	suk2 ti4	suk⁵⁵ tʰi⁵³	熟地（种过的地）	
+黄泥地	vong2 nai2 ti4	vɔŋ¹³ nai¹³ tʰi⁵³	黄土地	
+沙土	tha1 tu3	θa³³⁵ tʰu²¹	沙土地	
+山地	than1 ti4	θan³³⁵ tʰi⁵³	山地（山上的农业用地）	
+河坜	ho2 lak1	hɔ¹³ lak²²	河	
+坜儿	lak1 r	lak²² ŋ̇⁰	溪	
+河坜唇	ho2 lak1 sun2	hɔ¹³ lak²² sun¹³	河岸	
+塘窝	tong2 vo1	tʰɔŋ¹³ vɔ³³⁵	池塘	
+沟坜	geu1 lak1	kɛu³³⁵ lak²²	沟（水渠）	
+田沟	ten2 geu1	tʰɛn¹³ kɛu³³⁵	水沟（田间水沟）	
+陂头	bi1 teu2	pi³³⁵ tʰɛu¹³	水坝	
+瀑布	pau4 bu4	pʰau⁵³ pu⁵³	瀑布	
+波浪	bo1 long4	pɔ³³⁵ lɔŋ⁵³	波浪	
+罗咒卷	lo2 ziu4 gen3	lɔ¹³ tsiu⁵³ kɛn²¹	漩涡	
+水泡	sui3 pau1	sui²¹ pʰau³³⁵	水泡（在水面上的）	
+水井	sui3 ziang3	sui²¹ tsiaŋ²¹	井（水井）	
+水泵	sui3 dem1	sui²¹ tɛm³³⁵		汲水工具
+汲水	nguk2 sui3	ŋuk⁵⁵ sui²¹		汲水动作
+水渠	sui3 ki2	sui²¹ kʰi¹³	水渠	
+花楼沟	fa1 leu2 geu1	fa³³⁵ lɛu¹³ kɛu³³⁵	阳沟	
+反洪	fan3 fung2	fan²¹ fuŋ¹³		
+胡坜坑	fu2 lak1 hang1	fu¹³ lak²² haŋ³³⁵		污水沟
+水函窿	sui3 ham2 lung1	sui²¹ ham¹³ luŋ³³⁵		
+生水	thang1 sui3	θaŋ³³⁵ sui²¹	生水（未煮过的水）	
+净水	ciang4 sui3	tsʰiaŋ⁵³ sui²¹		
+浣水	me4 sui3	mɛ⁵³ sui²¹		
+行脚钱	hang2 giok1 cen2	haŋ¹³ kiɔk²² tsʰɛn¹³		
+水脚	sui3 giok1	sui²¹ kiɔk²²	水脚（水的沉淀物）	
+塘膊	tong2 bok1	tʰɔŋ¹³ pɔk²²	塘基	
+塘唇	tong2 sun2	tʰɔŋ¹³ sun¹³		塘的周边
+塘碶	tong2 ce4	tʰɔŋ¹³ tsʰɛ⁵³		塘的放水口
+水窝	sui3 vo1	sui²¹ vɔ³³⁵	水坑	
+水库	sui3 ku4	sui²¹ kʰu⁵³	水库	
+江底	gong1 dai3	kɔŋ³³⁵ tai²¹	江底	
+浑水	vun4 sui3	vun⁵³ sui²¹	死水	
+鲜水	then1 sui3	θɛn³³⁵ sui²¹	清水	
+浑水	vun2 sui3	vun¹³ sui²¹	浑水	
+雨水	ji3 sui3	i²¹ sui²¹	雨水	
+大水	tai4 sui3	tʰai⁵³ sui²¹	洪水	
+水头	sui3 teu2	sui²¹ tʰɛu¹³	洪峰	
+泉水	can2 sui3	tsʰan¹³ sui²¹	泉水	
+凉水	liong2 sui3	liɔŋ¹³ sui²¹	凉水	
+热水	nzet2 sui3	ȵɛt⁵⁵ sui²¹	热水	
+起支水	si3 zi1 sui3	si²¹ tsi³³⁵ sui²¹	虾眼水	
+蒸馏水	zin1 liu2 sui3	tsin³³⁵ liu¹³ sui²¹	蒸馏水	
+水沸	sui3 bui4	sui²¹ pui⁵³	水滚（水沸）	
+泥湴	nai2 pang4	nai¹³ pʰaŋ⁵³		
+泥浆	nai2 ciong1	nai¹³ tsʰiɔŋ³³⁵		
+泥羹	nai2 gang1	nai¹³ kaŋ³³⁵		
+蚊尘	mun1 cin2	mun³³⁵ tsʰin¹³	尘土	
+田塍	ten2 sun2	tʰɛn¹³ sun¹³	田塍	
+平托	piang2 tok1	pʰiaŋ¹³ tʰɔk²²	平原（坝子）	
+石头	sak2 teu2	sak⁵⁵ tʰɛu¹³	石头	
+鹅卵石	ngo2 lon3 sak2	ŋɔ¹³ lɔn²¹ sak⁵⁵	鹅卵石	
+马卵石	ma1 lon3 sak2	ma³³⁵ lɔn²¹ sak⁵⁵		
+沙滩	tha1 tan1	θa³³⁵ tʰan³³⁵	沙滩	
+石板	sak2 ban3	sak⁵⁵ pan²¹	石板	
+石渣	sak2 za1	sak⁵⁵ tsa³³⁵	建筑用石块	
+石坎	sak2 kon2	sak⁵⁵ kʰɔn¹³	大石块	
+石砢	sak2 keu2	sak⁵⁵ kʰɛu¹³		
+石米	sak2 mi3	sak⁵⁵ mi²¹		
+风化石	fung1 fa4 sak2	fuŋ³³⁵ fa⁵³ sak⁵⁵	沙质岩石	
+花岗岩	fa1 gong1 ngam2	fa³³⁵ kɔŋ³³⁵ ŋam¹³	花岗岩	
+石灰岩	sak2 foi1 ngam2	sak⁵⁵ fɔi³³⁵ ŋam¹³	石灰岩	
+大理石	tai4 li1 sak2	tʰai⁵³ li³³⁵ sak⁵⁵	大理石	
+牛皮石	nziu2 pi2 sak2	ȵiu¹³ pʰi¹³ sak⁵⁵		颜色似牛皮，易风化的石头
+青石	ciang1 sak2	tsʰiaŋ³³⁵ sak⁵⁵	青石	
+矿物	kong4 vut2	kʰɔŋ⁵³ vut⁵⁵	矿物	
+水银	sui3 nzun2	sui²¹ ȵun¹³	水银	
+硫磺	liu2 vong2	liu¹³ vɔŋ¹³	硫磺	
+枧水	gan3 sui3	kan²¹ sui²¹	碱水	
+酸矾	thon1 fan2	θɔn³³⁵ fan¹³	明矾（白矾）	
+生镥	thang1 lu1	θaŋ³³⁵ lu³³⁵	铁锈	
+火石	fo3 sak2	fɔ²¹ sak⁵⁵	火石	
+火药	fo3 jok2	fɔ²¹ iɔk⁵⁵	火药	
+火炭	fo3 tan4	fɔ²¹ tʰan⁵³	火炭（还着火的炭）	
+火焰	fo3 jam4	fɔ²¹ iam⁵³	火苗	
+火花	fo3 fa1	fɔ²¹ fa³³⁵	火花（火星子）	
+火种	fo3 zung3	fɔ²¹ tsuŋ²¹	火种	
+火谈煤	fo3 tam2 moi2	fɔ²¹ tʰam¹³ mɔi¹³	煤烟子（粘在厨房墙壁上的）	
+镬捞	vok2 lau1	vɔk⁵⁵ lau³³⁵	锅煤烟（锅底的）	
+上高	song4 gau1	sɔŋ⁵³ kau³³⁵	上面	
+顶高	dang3 gau1	taŋ²¹ kau³³⁵		
+下背	ha1 boi4	ha³³⁵ pɔi⁵³	下面	
+以上	ji1 song4	i³³⁵ sɔŋ⁵³	以上（十个以上）	
+以下	ji1 ha4	i³³⁵ ha⁵³	以下（十个以下）	
+底下	dai3 ha1	tai²¹ ha³³⁵	底下	
+督底	duk1 dai3	tuk²² tai²¹	底下	
+落背	lok2 boi4	lɔk⁵⁵ pɔi⁵³	外面	
+头前	teu2 cen2	tʰɛu¹³ tsʰɛn¹³	前面	
+念前	nzam4 cen2	ȵam⁵³ tsʰɛn¹³	面前	
+知背	di1 boi4	ti³³⁵ pɔi⁵³	里面	
+正面	zin4 men4	tsin⁵³ mɛn⁵³	正面	
+背面	boi4 men4	pɔi⁵³ mɛn⁵³	背面	
+对面	dui4 men4	tui⁵³ mɛn⁵³	对面	
+右边	jiu4 ben1	iu⁵³ pɛn³³⁵	右面	
+左边	zo3 ben1	tsɔ²¹ pɛn³³⁵	左面	
+唇边	sun2 ben1	sun¹³ pɛn³³⁵	旁边	
+当中	dong1 zung1	tɔŋ³³⁵ tsuŋ³³⁵	当中	
+中间	zung1 gan1	tsuŋ³³⁵ kan³³⁵	中间（两棵树中间）	
+中央	zung1 jong1	tsuŋ³³⁵ iɔŋ³³⁵	中间（田中间）	
+半路	ban4 lu4	pan⁵³ lu⁵³	半路	
+挨近	qai1 kiun1	ai³³⁵ kʰiun³³⁵	附近	
+滴滴转	dit1 dit1 zon3	tit²² tit²² tsɔn²¹	周围	
+地方	ti4 fong1	tʰi⁵³ fɔŋ³³⁵	地方（这个地方好）	
+角落	gok1 lok1	kɔk²² lɔk²²	角落	
+间堆	gan4 doi1	kan⁵³ tɔi³³⁵	界线（地界）	
+田唇	ten2 sun2	tʰɛn¹³ sun¹³	田界	
+旧时	kiu4 si2	kʰiu⁵³ si¹³	古代	
+早介时	zau3 gai4 si2	tsau²¹ kai⁵³ si¹³	从前	
+往时	vong1 si2	vɔŋ³³⁵ si¹³	从前	
+以前	ji1 cen2	i³³⁵ tsʰɛn¹³	以前（一个月以前）	
+以后	ji1 heu4	i³³⁵ hɛu⁵³	以后（一年以后）	
+今摆	gim1 bai3	kim³³⁵ pai²¹	今后	
+今娜	gim1 na4	kim³³⁵ na⁵³	现在	
+后来	heu4 loi2	hɛu⁵³ lɔi¹³	后来	
+跟尾	gen1 mui1	kɛn³³⁵ mui³³⁵		
+今娜下儿	gim1 na4 han4 r	kim³³⁵ na⁵³ han⁵³ ŋ̇⁰	近来	
+介时	gai4 si2	kai⁵³ si¹³	过去	
+后代	heu4 toi4	hɛu⁵³ tʰɔi⁵³	后代（指时间）	
+平时	pin2 si2	pʰin¹³ si¹³	平时	
+时图	si2 tu2	si¹³ tʰu¹³	时候（他来的时候）	
+春头天	cun1 teu2 ten1	tsʰun³³⁵ tʰɛu¹³ tʰɛn³³⁵		
+天热天	ten1 nzet2 ten1	tʰɛn³³⁵ ȵɛt⁵⁵ tʰɛn³³⁵		
+冬下天	dung1 ha1 ten1	tuŋ³³⁵ ha³³⁵ tʰɛn³³⁵		
+天冷天	ten1 lang1 ten1	tʰɛn³³⁵ laŋ³³⁵ tʰɛn³³⁵		
+今年	gim1 nzen2	kim³³⁵ ȵɛn¹³	今年	
+明年	min2 nzen2	min¹³ ȵɛn¹³	明年	
+旧背年	kiu4 boi4 nzen2	kʰiu⁵³ pɔi⁵³ ȵɛn¹³	去年	
+前年时	cen2 nzen2 si2	tsʰɛn¹³ ȵɛn¹³ si¹³	前年	
+大前年	tai4 cen2 nzen2	tʰai⁵³ tsʰɛn¹³ ȵɛn¹³	大前年	
+后年	heu1 nzen2	hɛu³³⁵ ȵɛn¹³	后年	
+大后年	tai4 heu1 nzen2	tʰai⁵³ hɛu³³⁵ ȵɛn¹³	大后年	
+往年	vong1 nzen2	vɔŋ³³⁵ ȵɛn¹³	往年	
+五月节	ngh3 nzet2 zet1	ŋ̇²¹ ȵɛt⁵⁵ tsɛt²²	端午	
+六月六	luk1 nzet2 luk1	luk²² ȵɛt⁵⁵ luk²²		
+七月十四	cit1 nzet2 sip2 thi4	tsʰit²² ȵɛt⁵⁵ sip⁵⁵ θi⁵³	中元（农历七月十四）	
+八月十五	bat1 nzet2 sip2 ngh3	pat²² ȵɛt⁵⁵ sip⁵⁵ ŋ̇²¹	中秋	
+三十奔夜	tham1 sip2 bun1 ja4	θam³³⁵ sip⁵⁵ pun³³⁵ ia⁵³	除夕	
+过年	go4 nzen2	kɔ⁵³ ȵɛn¹³	春节	
+正月	zang1 nzet2	tsaŋ³³⁵ ȵɛt⁵⁵	正月	
+二月	nzi4 nzet2	ȵi⁵³ ȵɛt⁵⁵	二月	
+三月	tham1 nzet2	θam³³⁵ ȵɛt⁵⁵	三月	
+四月	thi4 nzet2	θi⁵³ ȵɛt⁵⁵	四月	
+五月	ngh3 nzet2	ŋ̇²¹ ȵɛt⁵⁵	五月	
+六月	luk1 nzet2	luk²² ȵɛt⁵⁵	六月	
+七月	cit1 nzet2	tsʰit²² ȵɛt⁵⁵	七月	
+八月	bat1 nzet2	pat²² ȵɛt⁵⁵	八月	
+九月	giu3 nzet2	kiu²¹ ȵɛt⁵⁵	九月	
+十月	sip2 nzet2	sip⁵⁵ ȵɛt⁵⁵	十月	
+十一月	sip2 jit1 nzet2	sip⁵⁵ it²² ȵɛt⁵⁵	十一月	
+十二月	sip2 nzi4 nzet2	sip⁵⁵ ȵi⁵³ ȵɛt⁵⁵	十二月	
+上只月	song4 zak1 nzet2	sɔŋ⁵³ tsak²² ȵɛt⁵⁵	上月	
+下只月	ha1 zak1 nzet2	ha³³⁵ tsak²² ȵɛt⁵⁵	下月	
+今日	gim1 nzit1	kim³³⁵ ȵit²²	今天	
+参日	cam1 nzit1	tsʰam³³⁵ ȵit²²	昨天	
+前奔日	cen2 bun1 nzit1	tsʰɛn¹³ pun³³⁵ ȵit²²	前天	
+大前奔日	tai4 cen2 bun1 nzit1	tʰai⁵³ tsʰɛn¹³ pun³³⁵ ȵit²²	大前天	
+对去介日	dui4 si4 gai4 nzit1	tui⁵³ si⁵³ kai⁵³ ȵit²²	那一天（往前数）	
+明朝日	min2 zau1 nzit1	min¹³ tsau³³⁵ ȵit²²	明天	
+后日	heu1 nzit1	hɛu³³⁵ ȵit²²	后天	
+大后日	tai4 heu1 nzit1	tʰai⁵³ hɛu³³⁵ ȵit²²	大后天	
+对转介日	dui4 zon3 gai4 nzit1	tui⁵³ tsɔn²¹ kai⁵³ ȵit²²	那一天（往后数）	
+日间头	nzit1 gan1 teu2	ȵit²² kan³³⁵ tʰɛu¹³	白天	
+日辰头	nzit1 sin2 teu2	ȵit²² sin¹³ tʰɛu¹³		
+夜间头	ja4 gan1 teu2	ia⁵³ kan³³⁵ tʰɛu¹³	夜里	
+清早朝	cin1 zau3 zau1	tsʰin³³⁵ tsau²¹ tsau³³⁵	早晨	
+落暗	lok2 qam4	lɔk⁵⁵ am⁵³		
+半夜	ban4 ja4	pan⁵³ ia⁵³	半夜（午夜）	
+昼间头	ziu4 gan1 teu2	tsiu⁵³ kan³³⁵ tʰɛu¹³	中午	
+上昼	song1 ziu4	sɔŋ³³⁵ tsiu⁵³	上午	
+下昼	ha1 ziu4	ha³³⁵ tsiu⁵³	下午	
+初一	co1 jit1	tsʰɔ³³⁵ it²²	初一	
+初二	co1 nzi4	tsʰɔ³³⁵ ȵi⁵³	初二	
+初三	co1 tham1	tsʰɔ³³⁵ θam³³⁵	初三	
+初四	co1 thi4	tsʰɔ³³⁵ θi⁵³	初四	
+初五	co1 ngh3	tsʰɔ³³⁵ ŋ̇²¹	初五	
+初六	co1 luk1	tsʰɔ³³⁵ luk²²	初六	
+初七	co1 cit1	tsʰɔ³³⁵ tsʰit²²	初七	
+初八	co1 bat1	tsʰɔ³³⁵ pat²²	初八	
+初九	co1 giu3	tsʰɔ³³⁵ kiu²¹	初九	
+初十	co1 sip2	tsʰɔ³³⁵ sip⁵⁵	初十	
+十一	sip2 jit1	sip⁵⁵ it²²	十一（阴历）	
+十五	sip2 ngh3	sip⁵⁵ ŋ̇²¹	十五（阴历）	
+十六	sip2 luk1	sip⁵⁵ luk²²	十六（阴历）	
+三十	tham1 sip2	θam³³⁵ sip⁵⁵	三十（阴历）	
+节气	zet1 si4	tsɛt²² si⁵³	节气	
+交春	gau1 cun1	kau³³⁵ tsʰun³³⁵	立春（节气）	
+惊蛰	giang1 cit2	kiaŋ³³⁵ tsʰit⁵⁵	惊蛰（节气）	
+春分	cun1 fun1	tsʰun³³⁵ fun³³⁵	春分（节气）	
+清明	cin1 min2	tsʰin³³⁵ min¹³	清明（节气）	
+谷雨	guk1 ji3	kuk²² i²¹	谷雨（节气）	
+立夏	lip2 ha4	lip⁵⁵ ha⁵³	立夏（节气）	
+小满	thiau3 man1	θiau²¹ man³³⁵	小满（节气）	
+芒种	mong2 zung4	mɔŋ¹³ tsuŋ⁵³	芒种（节气）	
+夏至	ha4 zi4	ha⁵³ tsi⁵³	夏至（节气）	
+小暑	thiau3 cu3	θiau²¹ tsʰu²¹	小暑（节气）	
+大暑	tai4 cu3	tʰai⁵³ tsʰu²¹	大暑（节气）	
+处暑	cu4 cu3	tsʰu⁵³ tsʰu²¹	处暑（节气）	
+白露	pak2 lu4	pʰak⁵⁵ lu⁵³	白露（节气）	
+秋分	ciu1 fun1	tsʰiu³³⁵ fun³³⁵	秋分（节气）	
+寒露	hon2 lu4	hɔn¹³ lu⁵³	寒露（节气）	
+霜降	thong1 gong4	θɔŋ³³⁵ kɔŋ⁵³	霜降（节气）	
+立冬	lip2 dung1	lip⁵⁵ tuŋ³³⁵	立冬（节气）	
+小雪	thiau3 thet1	θiau²¹ θɛt²²	小雪（节气）	
+大雪	tai4 thet1	tʰai⁵³ θɛt²²	大雪（节气）	
+冬至	dung1 zi4	tuŋ³³⁵ tsi⁵³	冬至	
+小寒	thiau3 hon2	θiau²¹ hɔn¹³	小寒	
+大寒	tai4 hon2	tʰai⁵³ hɔn¹³	大寒	
+回南天	fui2 nam2 ten1	fui¹³ nam¹³ tʰɛn³³⁵	回南天（冬天里出现转暖、潮湿的日子）	
+台历	toi2 lak2	tʰɔi¹³ lak⁵⁵	台历	
+挂历	ga4 lak2	ka⁵³ lak⁵⁵	挂历	
+日历	nzit1 lak2	ȵit²² lak⁵⁵	日历	
+开门炮	hoi1 mun2 pau4	hɔi³³⁵ mun¹³ pʰau⁵³	开门炮	
+拜年	bai4 nzen2	pai⁵³ ȵɛn¹³	拜年	
+红包	fung1 bau1	fuŋ³³⁵ pau³³⁵	红包	
+利是	li4 si4	li⁵³ si⁵³		
+分利是	fun1 li4 si4	fun³³⁵ li⁵³ si⁵³	分红包	
+抢青	ciong3 ciang1	tsʰiɔŋ²¹ tsʰiaŋ³³⁵	抢青	
+拜土地	bai4 tu3 ti4	pai⁵³ tʰu²¹ tʰi⁵³	拜土地	
+挂纸	ga4 zi3	ka⁵³ tsi²¹	扫墓	
+铲地	can3 ti4	tsʰan²¹ tʰi⁵³		
+划龙船	vak2 lung2 son2	vak⁵⁵ luŋ¹³ sɔn¹³	划龙船	
+香包儿	song1 bau1 r	sɔŋ³³⁵ pau³³⁵ ŋ̇⁰	香包	
+食新	sit2 thin1	sit⁵⁵ θin³³⁵		本地人过的节
+拜月光	bai4 nzet2 gong1	pai⁵³ ȵɛt⁵⁵ kɔŋ³³⁵	拜月光	
+七月初七	cit1 nzet2 co1 cit1	tsʰit²² ȵɛt⁵⁵ tsʰɔ³³⁵ tsʰit²²	七夕	
+烧衣	sau1 ji1	sau³³⁵ i³³⁵	烧衣	祭祀先人的一种仪式
+重阳节	cung2 jong2 zet1	tsʰuŋ¹³ iɔŋ¹³ tsɛt²²	重阳节	
+灶姆儿上天	zau4 meng2 r song1 ten1	tsau⁵³ mɛŋ¹³ ŋ̇⁰ sɔŋ³³⁵ tʰɛn³³⁵	送灶	
+灶姆儿转	zau4 meng2 r zon3	tsau⁵³ mɛŋ¹³ ŋ̇⁰ tsɔn²¹	接灶	
+年头	nzen2 teu2	ȵɛn¹³ tʰɛu¹³	年头	
+年底	nzen2 dai3	ȵɛn¹³ tai²¹	年底	
+年尾	nzen2 mui1	ȵɛn¹³ mui³³⁵		
+上半年	song4 ban4 nzen2	sɔŋ⁵³ pan⁵³ ȵɛn¹³	上半年	
+下半年	ha4 ban4 nzen2	ha⁵³ pan⁵³ ȵɛn¹³	下半年	
+成年	sang2 nzen2	saŋ¹³ ȵɛn¹³	整年	
+一年多	jit1 nzen2 do1	it²² ȵɛn¹³ tɔ³³⁵	一年多	
+闰月	jun4 nzet2	iun⁵³ ȵɛt⁵⁵	闰月	
+月初	nzet2 co1	ȵɛt⁵⁵ tsʰɔ³³⁵	月初	
+月半	nzet2 ban4	ȵɛt⁵⁵ pan⁵³	月半	
+月底	nzet2 dai3	ȵɛt⁵⁵ tai²¹	月底	
+上旬	song4 cun2	sɔŋ⁵³ tsʰun¹³	上旬	
+中旬	zung1 cun2	tsuŋ³³⁵ tsʰun¹³	中旬	
+下旬	ha4 cun2	ha⁵³ tsʰun¹³	下旬	
+月大	nzet2 tai4	ȵɛt⁵⁵ tʰai⁵³	大建（农历三十天的月份）	
+月小	nzet2 thiau3	ȵɛt⁵⁵ θiau²¹	小建（农历二十九的月份）	
+一星期	jit1 thin1 ki2	it²² θin³³⁵ kʰi¹³	一星期	
+成日	sang2 nzit1	saŋ¹³ ȵit²²	整天	
+长日	cong2 nzit1	tsʰɔŋ¹³ ȵit²²	整天	
+上半夜	song4 ban4 ja4	sɔŋ⁵³ pan⁵³ ia⁵³	上半夜	
+下半夜	ha1 ban4 ja4	ha³³⁵ pan⁵³ ia⁵³	下半夜	
+成夜	sang2 ja4	saŋ¹³ ia⁵³	整夜	
+耐夜	nai4 ja4	nai⁵³ ia⁵³	每天晚上	
+夜夜	ja4 ja4	ia⁵³ ia⁵³		
+日甲夜	nzit1 gap1 ja4	ȵit²² kap²² ia⁵³	一天到晚	
+日搭夜	nzit1 dap1 ja4	ȵit²² tap²² ia⁵³		
+对时	dui4 si2	tui⁵³ si¹³	对时（小时，如从点到第二天点）	
+到时间	dau4 si2 gan1	tau⁵³ si¹³ kan³³⁵	够钟（到时间）	
+过时间	go4 si2 gan1	kɔ⁵³ si¹³ kan³³⁵	过钟（过时间）	
+较钟	gau4 zung1	kau⁵³ tsuŋ³³⁵	较钟（对表，对时间）	
+一世	jit1 se4	it²² sɛ⁵³	一辈子	
+下世	ha1 se4	ha³³⁵ sɛ⁵³	下辈子	
+双抢	thung1 ciong3	θuŋ³³⁵ tsʰiɔŋ²¹		
+六月春	luk1 nzet2 cun1	luk²² ȵɛt⁵⁵ tsʰun³³⁵	夏收夏种	
+秋收	ciu1 siu1	tsʰiu³³⁵ siu³³⁵	秋收	
+早秋	zau3 ciu1	tsau²¹ tsʰiu³³⁵	早秋	
+晚秋	man1 ciu1	man³³⁵ tsʰiu³³⁵	晚秋	
+早造	zau3 cau4	tsau²¹ tsʰau⁵³		
+晚造	man1 cau4	man³³⁵ tsʰau⁵³		
+过节索	go4 zet1 thok1	kɔ⁵³ tsɛt²² θɔk²²	过造（过季节）	
+割禾	got1 vo2	kɔt²² vɔ¹³	割稻谷	
+打谷	da3 guk1	ta²¹ kuk²²	打场（打谷）	
+捡粪	giam3 bun4	kiam²¹ pun⁵³	拾粪	
+甲牛屎	gap1 nziu2 si3	kap²² ȵiu¹³ si²¹		捡牛粪
+甲猪屎	gap1 zu1 si3	kap²² tsu³³⁵ si²¹		捡猪粪
+氨水	qon1 sui3	ɔn³³⁵ sui²¹		
+牛屎	nziu2 si3	ȵiu¹³ si²¹	牛粪	
+牛栏屎	nziu2 lan2 si3	ȵiu¹³ lan¹³ si²¹	牛栏粪	
+猪屎	zu1 si3	tsu³³⁵ si²¹	猪粪	
+鸡屎	gai1 si3	kai³³⁵ si²¹	鸡粪	
+鸭屎	qap1 si3	ap²² si²¹	鸭粪	
+草皮灰	cau3 pi2 foi1	tsʰau²¹ pʰi¹³ fɔi³³⁵	草皮灰	
+铲草皮	can3 cau3 pi2	tsʰan²¹ tsʰau²¹ pʰi¹³	铲草皮	
+烧草皮	sau1 cau3 pi2	sau³³⁵ tsʰau²¹ pʰi¹³	烧草皮	
+地豆麸	ti4 teu4 ku1	tʰi⁵³ tʰɛu⁵³ kʰu³³⁵	花生麸	
+淋水	lim2 sui3	lim¹³ sui²¹	浇水	
+改水落田	goi3 sui3 lok2 ten2	kɔi²¹ sui²¹ lɔk⁵⁵ tʰɛn¹³	灌水	
+放水	fong4 sui3	fɔŋ⁵³ sui²¹	排水	
+打水	da3 sui3	ta²¹ sui²¹	打水	
+接水	ziap1 sui3	tsiap²² sui²¹	接水	
+沙牛	tha1 nziu2	θa³³⁵ ȵiu¹³	黄牛	
+水牛	sui3 nziu2	sui²¹ ȵiu¹³	水牛	
+牛牯	nziu2 gu3	ȵiu¹³ ku²¹	公牛（一般的）	
+阉牛牯	jam1 nziu2 gu3	iam³³⁵ ȵiu¹³ ku²¹	公牛（阉过的）	
+牛嫲	nziu2 ma2	ȵiu¹³ ma¹³	母牛（已生子的）	
+牛牸	nziu2 ci4	ȵiu¹³ tsʰi⁵³	母牛（未生子的）	
+绵羊	men2 jong2	mɛn¹³ iɔŋ¹³	绵羊	
+山羊	than1 jong2	θan³³⁵ iɔŋ¹³	山羊	
+猪牯	zu1 gu3	tsu³³⁵ ku²¹	公猪	
+猪瓜	zu1 ga1	tsu³³⁵ ka³³⁵	公猪（配种的）	
+猪嫲	zu1 ma2	tsu³³⁵ ma¹³	母猪	
+癫狗	den1 geu3	tɛn³³⁵ kɛu²¹	疯狗	
+猎狗	liap2 geu3	liap⁵⁵ kɛu²¹	猎狗	
+野兽	ja1 ciu4	ia³³⁵ tsʰiu⁵³	野兽	
+老虎	lau3 fu3	lau²¹ fu²¹	老虎	
+狮子	thw1 zw3	θɿ³³⁵ tsɿ²¹	狮子	
+大象	tai4 thiong4	tʰai⁵³ θiɔŋ⁵³	象	
+山卢㜷	than1 lu2 me2	θan³³⁵ lu¹³ mɛ¹³	故事中的老变婆	
+马骝	ma1 leu1	ma³³⁵ lɛu³³⁵	猴子	
+长颈鹿	cong2 giang3 luk2	tsʰɔŋ¹³ kiaŋ²¹ luk⁵⁵		
+黄猄	vong2 giang1	vɔŋ¹³ kiaŋ³³⁵	麂子（黄猄）	
+山猪	than1 zu1	θan³³⁵ tsu³³⁵	野猪	
+箭猪	zen4 zu1	tsɛn⁵³ tsu³³⁵	豪猪（箭猪）	
+刺猬	ci4 vui4	tsʰi⁵³ vui⁵³	刺猬	
+麝香	sa4 song1	sa⁵³ sɔŋ³³⁵	麝	
+野猫	ja1 miau4	ia³³⁵ miau⁵³	野猫	
+狐狸	fu2 li2	fu¹³ li¹³	狐狸	
+果子狸	go3 zw3 li2	kɔ²¹ tsɿ²¹ li¹³	果子狸	
+抓鸡狐	za1 gai1 fu2	tsa³³⁵ kai³³⁵ fu¹³	黄鼠狼	
+水獭	sui3 tat1	sui²¹ tʰat²²	水獭	
+兔儿	tun4 r	tʰun⁵³ ṇ⁰	兔子	
+穿山甲	con1 than1 gap1	tsʰɔn³³⁵ θan³³⁵ kap²²	穿山甲	
+松鼠	cung2 cu3	tsʰuŋ¹³ tsʰu²¹	松鼠	
+老鼠	lau3 cu3	lau²¹ tsʰu²¹	老鼠（家鼠）	
+鸡公	gai1 gung1	kai³³⁵ kuŋ³³⁵	公鸡	
+鸡头	gai1 teu2	kai³³⁵ tʰɛu¹³		配种公鸡
+鸡嫲	gai1 ma2	kai³³⁵ ma¹³	母鸡（已生蛋的）	
+鸡乱	gai1 lon4	kai³³⁵ lɔn⁵³	小母鸡（未生蛋的）	
+阉鸡	jam1 gai1	iam³³⁵ kai³³⁵	阉鸡（阉过的鸡）	
+山鸡	than1 gai1	θan³³⁵ kai³³⁵	雉（野鸡）	
+田鸡	ten2 gai1	tʰɛn¹³ kai³³⁵	秧鸡	
+野鸭	ja1 qap1	ia³³⁵ ap²²	野鸭子	
+雕儿	diau1 r	tiau³³⁵ ŋ̇⁰	鸟	
+大雁	tai4 ngan4	tʰai⁵³ ŋan⁵³	雁	
+白鹭	pak2 lu4	pʰak⁵⁵ lu⁵³	白鹭	
+白鹤	pak2 hok2	pʰak⁵⁵ hɔk⁵⁵	白鹤	
+鸳鸯	jen1 jong1	iɛn³³⁵ iɔŋ³³⁵	鸳鸯	
+青翠	ciang1 cui4	tsʰiaŋ³³⁵ tsʰui⁵³	翠鸟	
+白鸽儿	pak2 gap1 r	pʰak⁵⁵ kap²² ṃ⁰	鸽子	
+老鹰	lau3 jin1	lau²¹ in³³⁵	老鹰	
+鹞婆	jau4 po2	iau⁵³ pʰɔ¹³	鹞	
+猫头鹰	miau4 teu2 jin1	miau⁵³ tʰɛu¹³ in³³⁵	猫头鹰	
+鹧鸪儿	za4 gun1 r	tsa⁵³ kun³³⁵ ṇ⁰	鹧鸪	
+斑鸠	ban1 geu1	pan³³⁵ kɛu³³⁵	斑鸠	
+滑哥包粟	vat2 go1 bau1 thuk1	vat⁵⁵ kɔ³³⁵ pau³³⁵ θuk²²	布谷鸟	
+啄木鸟	diok1 muk1 niau1	tiɔk²² muk²² niau³³⁵	啄木鸟	
+阿鹊	qa1 thiak1	a³³⁵ θiak²²	喜鹊	
+屎公雕	si3 gung1 diau1	si²¹ kuŋ³³⁵ tiau³³⁵		
+老鸦	lau3 qa1	lau²¹ a³³⁵	乌鸦	
+鹩哥	liau4 go1	liau⁵³ kɔ³³⁵	八哥	
+河毕儿	ho2 bit1 r	hɔ¹³ pit²² ṇ⁰	麻雀	
+燕儿	jen4 r	iɛn⁵³ ṇ⁰	燕子	
+画眉儿	fa4 min2 r	fa⁵³ min¹³ ṇ⁰	画眉鸟	
+飞鼠	fui1 cun3	fui³³⁵ tsʰun²¹	蝙蝠	
+凤凰	fung4 vong2	fuŋ⁵³ vɔŋ¹³	凤凰	
+狗嫲蛇	geu3 ma2 sa2	kɛu²¹ ma¹³ sa¹³	蜥蜴（俗名“四脚蛇”，长尾细鳞，生活在草丛里）	
+盐蛇儿	jam2 san2 r	iam¹³ san¹³ ṇ⁰	壁虎（像“蜥蜴”，生活在墙壁上捕食蚊虫）	
+水南蛇	sui3 nam2 sa2	sui²¹ nam¹³ sa¹³	蟒蛇	
+冚喷蛇	kem2 pun4 sa2	kʰɛm¹³ pʰun⁵³ sa¹³	眼镜蛇	
+金包铁	gim1 bau1 tet1	kim³³⁵ pau³³⁵ tʰɛt²²	金环蛇（蛇名，黄黑相间）	
+银包铁	nzun2 bau1 tet1	ȵun¹³ pau³³⁵ tʰɛt²²	银环蛇（蛇名，黑白相间）	
+草花蛇	cau3 fa1 sa2	tsʰau²¹ fa³³⁵ sa¹³	草蛇	
+青竹蛇	ciang1 zuk1 sa2	tsʰiaŋ³³⁵ tsuk²² sa¹³	青竹蛇	
+泥蛇	nai2 sa2	nai¹³ sa¹³		
+红边泥蛇	fung2 ben1 nai2 sa2	fuŋ¹³ pɛn³³⁵ nai¹³ sa¹³		
+羊页儿	jong2 jap2 r	iɔŋ¹³ iap⁵⁵ ṃ⁰	蝴蝶	
+白翼	pak2 jit2	pʰak⁵⁵ it⁵⁵	蛾子	
+黄蚁	vong2 ni1	vɔŋ¹³ ni³³⁵	蜻蜓	
+蟧蠄	lia2 kia2	lia¹³ kʰia¹³	蜘蛛	
+黄蛰	vong2 cat2	vɔŋ¹³ tsʰat⁵⁵	蟑螂	
+蜈蚣虫	ngh2 gung1 cung2	ŋ̇¹³ kuŋ³³⁵ tsʰuŋ¹³	蜈蚣	
+灶鸡儿	zau4 gai1 r	tsau⁵³ kai³³⁵ ŋ̇⁰	蟋蟀	
+火焰虫	fo3 jam4 cung2	fɔ²¹ iam⁵³ tsʰuŋ¹³	萤火虫	
+蚁公	ni1 gung1	ni³³⁵ kuŋ³³⁵	蚂蚁	
+白蚁	pak2 ni1	pʰak⁵⁵ ni³³⁵	白蚁	
+蛁盐儿	ze1 jam2 r	tsɛ³³⁵ iam¹³ ṃ⁰	蝉	
+青蛁	ciang1 ze1	tsʰiaŋ³³⁵ tsɛ³³⁵		青色的蝉
+大蛁	tai4 ze1	tʰai⁵³ tsɛ³³⁵		黑色、体形较大的蝉
+马娘狂	ma1 long2 kong2	ma³³⁵ lɔŋ¹³ kʰɔŋ¹³	螳螂	
+竹节蜢	zuk1 zet1 mang3	tsuk²² tsɛt²² maŋ²¹	蚱蜢	
+皮风蜢	pi2 fung1 mang3	pʰi¹³ fuŋ³³⁵ maŋ²¹	蝗虫	
+蜜蜂	met2 fung1	mɛt⁵⁵ fuŋ³³⁵	蜜蜂	
+蜂王	fung1 vong2	fuŋ³³⁵ vɔŋ¹³	蜂王	
+黄牯狗	vong2 gu3 geu3	vɔŋ¹³ ku²¹ kɛu²¹	黄蜂（黄色细腰）	
+竹筒蜂	zuk1 tung2 fung1	tsuk²² tʰuŋ¹³ fuŋ³³⁵	黑蜂（黑色，体大，能蛀竹木）	
+罂子蜂	qang1 zw3 fung1	aŋ³³⁵ tsɿ²¹ fuŋ³³⁵		
+鼻齉蜂	pi4 nung2 fung1	pʰi⁵³ nuŋ¹³ fuŋ³³⁵		
+地蜜	ti4 met2	tʰi⁵³ mɛt⁵⁵		
+地蜜儿	ti4 met2 r	tʰi⁵³ mɛt⁵⁵ ṇ⁰		
+草鞋蜂	cau3 hai2 fung1	tsʰau²¹ hai¹³ fuŋ³³⁵		
+阿啤虫	qa1 be1 cung2	a³³⁵ pɛ³³⁵ tsʰuŋ¹³	蜾蠃	
+阿啤窦	qa1 be1 deu4	a³³⁵ pɛ³³⁵ tɛu⁵³		蜾蠃的巢
+土狗儿	tu3 geu3 r	tʰu²¹ kɛu²¹ ŋ̇⁰	蝼蛄（土狗）	
+臭屁虫	ciu4 pi4 cung2	tsʰiu⁵³ pʰi⁵³ tsʰuŋ¹³	臭大姐	
+喷屎公	pun4 si3 gung1	pʰun⁵³ si²¹ kuŋ³³⁵	屎壳郎	
+志炸虫	zi4 za4 cung2	tsi⁵³ tsa⁵³ tsʰuŋ¹³		
+瓢虫	piau2 cung2	pʰiau¹³ tsʰuŋ¹³	瓢虫	
+花罗虫	fa1 lo2 cung2	fa³³⁵ lɔ¹³ tsʰuŋ¹³		
+阿惯娇	qa1 gan4 giau1	a³³⁵ kan⁵³ kiau³³⁵		彩翼的昆虫
+牛角虫	nziu2 gok1 cung2	ȵiu¹³ kɔk²² tsʰuŋ¹³	天牛	
+乌蝇	vu1 jin2	vu³³⁵ in¹³	苍蝇	
+绿虻	luk2 mang1	luk⁵⁵ maŋ³³⁵	牛虻	
+牛拜	nziu2 bai4	ȵiu¹³ pai⁵³		
+沙虫	tha1 cung2	θa³³⁵ tsʰuŋ¹³	孑孓	
+蚊家	mun1 ga1	mun³³⁵ ka³³⁵	蚊子	
+蚊儿	mun1 r	mun³³⁵ ṇ⁰	蠓	
+落心虫	lok2 thim1 cung2	lɔk⁵⁵ θim³³⁵ tsʰuŋ¹³	蚜虫	
+冻木虫	dung4 muk1 cung2	tuŋ⁵³ muk²² tsʰuŋ¹³	蛀虫	
+谷虫	guk1 cung2	kuk²² tsʰuŋ¹³	蛀虫（长在粮食里，幼虫像蛆，成虫会飞）	
+冻毛虫	dung4 mau1 cung2	tuŋ⁵³ mau³³⁵ tsʰuŋ¹³	毛虫	
+狗虱	geu3 thit1	kɛu²¹ θit²²	跳蚤	
+观碑王	gon1 bi1 vong2	kɔn³³⁵ pi³³⁵ vɔŋ¹³	臭虫	
+虱嫲	thit1 ma2	θit²² ma¹³	虱子（衣服上的）	
+牛虱	nziu2 thit1	ȵiu¹³ θit²²	牛虱	
+鸡支	gai1 zi1	kai³³⁵ tsi³³⁵	鸡虱	
+滑嘢虫	vat2 je2 cung2	vat⁵⁵ iɛ¹³ tsʰuŋ¹³	蜗牛	
+鼻齉虫	pi4 nung2 cung2	pʰi⁵³ nuŋ¹³ tsʰuŋ¹³	鼻涕虫（学名“蛞蝓”）	
+蛆虫	cw1 cung2	tsʰɿ³³⁵ tsʰuŋ¹³	蛆	
+蚕虫	cam2 cung2	tsʰam¹³ tsʰuŋ¹³	蚕	
+樟树蚕	zong1 su4 cam2	tsɔŋ³³⁵ su⁵³ tsʰam¹³	樟树蚕	
+豺虫	thai2 cung2	θai¹³ tsʰuŋ¹³	蛔虫	
+蟮公	sen3 gung1	sɛn²¹ kuŋ³³⁵	蚯蚓	
+蛤解儿	gep1 gai3 r	kɛp²² kai²¹ ŋ̇⁰	蛙（小的）	
+蛤嫲	gep1 ma2	kɛp²² ma¹³	田鸡（大青蛙）	
+蟾蜍	kem2 su2	kʰɛm¹³ su¹³	癞蛤蟆	
+念解儿	nzam4 gai3 r	ȵam⁵³ kai²¹ ŋ̇⁰	蝌蚪	
+虾公	ha2 gung1	ha¹³ kuŋ³³⁵	虾（大虾、小虾）	
+老蟹	lau3 hai3	lau²¹ hai²¹	螃蟹	
+缸靠	gong1 kau4	kɔŋ³³⁵ kʰau⁵³	蚌	
+石螺	sak2 lo2	sak⁵⁵ lɔ¹³	螺蛳	
+田螺	ten2 lo2	tʰɛn¹³ lɔ¹³	田螺	
+鱼子	ngh2 zw3	ŋ̇¹³ tsɿ²¹	鱼	
+鲤鱼	li1 ngh2	li³³⁵ ŋ̇¹³	鲤鱼	
+红鲤	fung2 li1	fuŋ¹³ li³³⁵		
+鲤公	li1 gung1	li³³⁵ kuŋ³³⁵		雄性鲤鱼
+鲤嫲	li1 ma2	li³³⁵ ma¹³		雌性鲤鱼
+鲫鱼	zit1 ngh2	tsit²² ŋ̇¹³	鲫鱼	
+弯鱼	van1 ngh2	van³³⁵ ŋ̇¹³	草鱼（鲩鱼）	
+金鱼	gim1 ngh2	kim³³⁵ ŋ̇¹³	金鱼	
+大头鱼	tai4 teu2 ngh2	tʰai⁵³ tʰɛu¹³ ŋ̇¹³	鳙鱼（俗名叫“胖头鱼”）	
+鲶鱼	nzam2 ngh2	ȵam¹³ ŋ̇¹³	鲶鱼	
+塘角鱼	tong2 gok1 ngh2	tʰɔŋ¹³ kɔk²² ŋ̇¹³	塘角鱼	
+黄阿角	vong2 qa1 gok1	vɔŋ¹³ a³³⁵ kɔk²²		
+秤星鱼	cin4 thin1 ngh2	tsʰin⁵³ θin³³⁵ ŋ̇¹³		
+斑鱼	ban1 ngh2	pan³³⁵ ŋ̇¹³	黑鱼（身有花斑，吃小鱼）	
+黄鳝	vong2 sen1	vɔŋ¹³ sɛn³³⁵	黄鳝	
+胡鳅鱼	fu2 ciu1 ngh2	fu¹³ tsʰiu³³⁵ ŋ̇¹³	泥鳅	
+猫黄	miau4 vong2	miau⁵³ vɔŋ¹³	水蚂蟥	
+山猫黄	than1 miau4 vong2	θan³³⁵ miau⁵³ vɔŋ¹³	旱蚂蟥	
+牛角	nziu2 gok1	ȵiu¹³ kɔk²²	牛角	
+牛皮	nziu2 pi2	ȵiu¹³ pʰi¹³	牛皮	
+牛筋	nziu2 gin1	ȵiu¹³ kin³³⁵	牛筋	
+沙牛墩	tha1 nziu2 dun1	θa³³⁵ ȵiu¹³ tun³³⁵		
+水牛墩	sui3 nziu2 dun1	sui²¹ ȵiu¹³ tun³³⁵		
+马鬃	ma1 zung1	ma³³⁵ tsuŋ³³⁵	马鬃	
+猪鬃	zu1 zung1	tsu³³⁵ tsuŋ³³⁵	猪鬃	
+翼拍	jit2 pak1	it⁵⁵ pʰak²²	翅膀	
+鸡记	gai1 gi4	kai³³⁵ ki⁵³	鸡冠	
+鸡瘌痢	gai1 lat1 li2	kai³³⁵ lat²² li¹³		
+鸡肫	gai1 kin1	kai³³⁵ kʰin³³⁵	鸡肫	
+鸡踢	gai1 tiak1	kai³³⁵ tʰiak²²	鸡距	
+鸡嗉	gai1 thio4	kai³³⁵ θiɔ⁵³	鸡膆囊	
+雕嘴	diau1 zoi4	tiau³³⁵ tsɔi⁵³	鸟嘴	
+鱼鳞	ngh2 lin1	ŋ̇¹³ lin³³⁵	鱼鳞	
+鱼鳃	ngh2 thoi1	ŋ̇¹³ θɔi³³⁵	鱼鳃	
+鱼鳔	ngh2 piau4	ŋ̇¹³ pʰiau⁵³	鱼鳔	
+鱼刺	ngh2 ci4	ŋ̇¹³ tsʰi⁵³	鱼刺	
+鱼鳍	ngh2 ki2	ŋ̇¹³ kʰi¹³	鱼鳍	
+蟧蠄网	lia2 kia2 mong3	lia¹³ kʰia¹³ mɔŋ²¹	蜘蛛网	
+蟧蠄丝	lia2 kia2 thi1	lia¹³ kʰia¹³ θi³³⁵	蜘蛛丝	
+蚕蠒	cam2 le4	tsʰam¹³ lɛ⁵³	蚕茧	
+蚕蛹	cam2 jung3	tsʰam¹³ iuŋ²¹	蚕蛹	
+黄蜂浸	vong2 fung1 zim4	vɔŋ¹³ fuŋ³³⁵ tsim⁵³	蜂刺	
+畜生	cuk1 thang1	tsʰuk²² θaŋ³³⁵	牲口（统称）	
+羊崽	jong3 ze3	iɔŋ²¹ tsɛ²¹	羊羔	
+狗牯	geu3 gu3	kɛu²¹ ku²¹	公狗	
+狗嫲	geu3 ma2	kɛu²¹ ma¹³	母狗	
+狗崽儿	geu3 ze3 r	kɛu²¹ tsɛ²¹ ṇ⁰	小狗儿	
+猫嫲	miau4 ma2	miau⁵³ ma¹³	母猫	
+猫崽	miau4 ze3	miau⁵³ tsɛ²¹	小猫	
+猫崽儿	miau4 ze3 r	miau⁵³ tsɛ²¹ ṇ⁰	小猫	
+猪崽儿	zu1 ze3 r	tsu³³⁵ tsɛ²¹ ṇ⁰	小猪	
+猪儿	zun1 r	tsun³³⁵ ṇ⁰	小猪	
+猪花	zu1 fa1	tsu³³⁵ fa³³⁵	小猪	
+杂生鸡	cap2 thang1 gai1	tsʰap⁵⁵ θaŋ³³⁵ kai³³⁵	杂生鸡（没阉好的鸡）	
+菢窦鸡	pu4 deu4 gai1	pʰu⁵³ tɛu⁵³ kai³³⁵	抱窝鸡	
+赖菢鸡	lai4 pu4 gai1	lai⁵³ pʰu⁵³ kai³³⁵	赖抱鸡	
+土鸡	tu3 gai1	tʰu²¹ kai³³⁵	土鸡（农村放养的鸡）	
+饲料鸡	cw2 liau4 gai1	tsʰɿ¹³ liau⁵³ kai³³⁵	饲料鸡	
+芦花鸡	lu2 fa1 gai1	lu¹³ fa³³⁵ kai³³⁵	芦花鸡	
+三黄鸡	tham1 vong2 gai1	θam³³⁵ vɔŋ¹³ kai³³⁵	三黄鸡	
+鸡春	gai1 cun1	kai³³⁵ tsʰun³³⁵	鸡蛋	
+软壳春	nzon1 hok1 cun1	ȵɔn³³⁵ hɔk²² tsʰun³³⁵	软壳蛋	
+鸡爪	gai1 nzau3	kai³³⁵ ȵau²¹	鸡爪子	
+鸭公	qap1 gung1	ap²² kuŋ³³⁵	公鸭	
+鸭嫲	qap1 ma2	ap²² ma¹³	母鸭	
+鸭儿	qap1 r	ap²² ṃ⁰	小鸭子	
+鸭掌	qap1 zong3	ap²² tsɔŋ²¹	鸭掌	
+鸭春	qap1 cun1	ap²² tsʰun³³⁵	鸭蛋	
+老虎嫲	lau3 fu3 ma2	lau²¹ fu²¹ ma¹³	母老虎	
+鱼春	ngh2 cun1	ŋ̇¹³ tsʰun³³⁵	鱼子（鱼蛋）	
+鱼生	ngh2 thang1	ŋ̇¹³ θaŋ³³⁵	鱼生（生鱼片，生吃）	
+鱼花	ngh2 fa1	ŋ̇¹³ fa³³⁵	鱼苗儿	
+虾皮	ha2 pi2	ha¹³ pʰi¹³	虾皮	
+淡菜	tam1 coi4	tʰam³³⁵ tsʰɔi⁵³	淡菜	
+螺肉	lo2 nzuk1	lɔ¹³ ȵuk²²	螺肉	
+缸撬	gong1 kiau4	kɔŋ³³⁵ kʰiau⁵³	蛤蜊（车螺）	
+箭拐	zen4 gai3	tsɛn⁵³ kai²¹		小花蛙，一蹦极远
+念拐儿	nzam4 gai3 r	ȵam⁵³ kai²¹ ṇ⁰	蝌蚪	
+山笑	than1 thiau4	θan³³⁵ θiau⁵³		故事里吃人的动物
+柏树	pak1 su4	pʰak²² su⁵³	柏树	
+松树	cung2 su4	tsʰuŋ¹³ su⁵³	松树	
+松光	cung2 gong1	tsʰuŋ¹³ kɔŋ³³⁵	松香	
+松毛	cung2 mau1	tsʰuŋ¹³ mau³³⁵	松针	
+松鸡果	cung2 gai1 go3	tsʰuŋ¹³ kai³³⁵ kɔ²¹		
+杉树	cam4 su4	tsʰam⁵³ su⁵³	杉树	
+杉树皮	cam4 su4 pi2	tsʰam⁵³ su⁵³ pʰi¹³	杉木皮	
+樟树	zong1 su4	tsɔŋ³³⁵ su⁵³	樟树	
+臭珠	ciu4 zu1	tsʰiu⁵³ tsu³³⁵	樟脑	
+枫树	fung1 su4	fuŋ³³⁵ su⁵³	枫树	
+柳树	liu1 su4	liu³³⁵ su⁵³	柳树	
+漆树	cit1 su4	tsʰit²² su⁵³	漆树	
+磁漆	cw2 cit1	tsʰɿ¹³ tsʰit²²	漆	
+红磁漆	fung2 cw2 cit1	fuŋ¹³ tsʰɿ¹³ tsʰit²²		
+乌磁漆	vu1 cw2 cit1	vu³³⁵ tsʰɿ¹³ tsʰit²²		
+棕树	zung1 su4	tsuŋ³³⁵ su⁵³	棕树	
+棕树皮	zung1 su4 pi2	tsuŋ³³⁵ su⁵³ pʰi¹³	棕皮	
+桑树	thong1 su4	θɔŋ³³⁵ su⁵³	桑树	
+榕树	jung2 su4	iuŋ¹³ su⁵³	榕树（大叶的、小叶的）	
+椿树	cung1 su4	tsʰuŋ³³⁵ su⁵³	香椿树	
+桐油树	tung2 jiu2 su4	tʰuŋ¹³ iu¹³ su⁵³	油桐树	
+桐油	tung2 jiu2	tʰuŋ¹³ iu¹³	桐油	
+木棉树	muk1 men2 su4	muk²² mɛn¹³ su⁵³	木棉树	
+苦楝树	fu3 len4 su4	fu²¹ lɛn⁵³ su⁵³	苦楝树	
+寄生	gi4 thang1	ki⁵³ θaŋ³³⁵	寄生树	
+树皮	su4 pi2	su⁵³ pʰi¹³	树皮	
+树尾	su4 mui1	su⁵³ mui³³⁵	树梢	
+节眼	zet1 ngan3	tsɛt²² ŋan²¹	树疙瘩（节眼）	
+树杈	su4 ca1	su⁵³ tsʰa³³⁵	树杈（树枝分长处）	
+树卡	su4 ka3	su⁵³ kʰa²¹	树枝	
+树头	su4 teu2	su⁵³ tʰɛu¹³	树墩	
+树够	su4 geu4	su⁵³ kɛu⁵³	树墩	
+茅爷藤	mau2 ja2 ten2	mau¹³ ia¹³ tʰɛn¹³		
+果儿	gon3 r	kɔn²¹ ŋ̇⁰	果子	
+葡萄	pu2 tau2	pʰu¹³ tʰau¹³	葡萄	
+蕉果	ziau1 go3	tsiau³³⁵ kɔ²¹	芭蕉	
+香蕉	song1 ziau1	sɔŋ³³⁵ tsiau³³⁵	香蕉	
+粉蕉	fun3 ziau1	fun²¹ tsiau³³⁵		
+板栗	ban3 lit2	pan²¹ lit⁵⁵	栗子	
+桃儿果	tau2 r go3	tʰau¹³ ŋ̇⁰ kɔ²¹	桃子	
+梅儿果	moi2 r go3	mɔi¹³ ŋ̇⁰ kɔ²¹	梅子	
+柿饼果	thw4 biang3 go3	θɿ⁵³ piaŋ²¹ kɔ²¹	柿子	
+梨儿果	ling2 r go3	liŋ¹³ ŋ̇⁰ kɔ²¹	李子	
+三华李	tham1 fa2 li3	θam³³⁵ fa¹³ li²¹		
+桃李果	tau2 li3 go3	tʰau¹³ li²¹ kɔ²¹		
+雪梨	thet1 li2	θɛt²² li¹³		
+沙梨	tha1 li2	θa³³⁵ li¹³		
+青梨	ciang1 li2	tsʰiaŋ³³⁵ li¹³		
+杨梅	jong2 moi2	iɔŋ¹³ mɔi¹³	杨梅	
+稔儿	nem3 r	nɛm²¹ ṃ⁰	桃金娘（俗名“稔子”）	
+枇杷	pi2 pa2	pʰi¹³ pʰa¹³	枇杷	
+碌碡果	luk2 puk2 go3	luk⁵⁵ pʰuk⁵⁵ kɔ²¹	柚子	
+沙田柚	tha1 ten2 jiu4	θa³³⁵ tʰɛn¹³ iu⁵³		
+橙子	cang2 zw3	tsʰaŋ¹³ tsɿ²¹	橙子（俗名“广柑”）	
+桔子	git1 zw3	kit²² tsɿ²¹	桔子（比柑子小，味酸）	
+柑子	gam1 zw3	kam³³⁵ tsɿ²¹	柑子	
+石榴果	sak1 liu2 go3	sak³³⁵ liu¹³ kɔ²¹	石榴	
+番桃果	fan1 tau2 go3	fan³³⁵ tʰau¹³ kɔ²¹		
+拔子果	pat2 zw3 go3	pʰat⁵⁵ tsɿ²¹ kɔ²¹		
+甘蔗	gam1 za4	kam³³⁵ tsa⁵³	甘蔗	
+白肉蔗	pak2 nzuk1 za4	pʰak⁵⁵ ȵuk²² tsa⁵³		
+乌肉蔗	vu1 nzuk1 za4	vu³³⁵ ȵuk²² tsa⁵³		
+竹蔗	zuk1 za4	tsuk²² tsa⁵³		
+向日葵	song4 nzit1 kui2	sɔŋ⁵³ ȵit²² kʰui¹³	向日葵	
+水露菜	sui3 lu4 coi4	sui²¹ lu⁵³ tsʰɔi⁵³		
+水葫芦	sui3 fu2 lu2	sui²¹ fu¹³ lu¹³	水葫芦（开紫花，可作饲料）	
+三厄草	tham1 ngat2 cau3	θam³³⁵ ŋat⁵⁵ tsʰau²¹		
+三瓣草	tham1 liam4 cau3	θam³³⁵ liam⁵³ tsʰau²¹		水生植物
+毒蒜	tuk2 thon4	tʰuk⁵⁵ θɔn⁵³		
+山厄	than1 ngat2	θan³³⁵ ŋat⁵⁵		植物，皮可做米粽带
+席草	ciak2 cau3	tsʰiak⁵⁵ tsʰau²¹		做席子的植物
+米粽叶	mi3 zung4 jap2	mi²¹ tsuŋ⁵³ iap⁵⁵		
+金银花	gim1 nzun2 fa1	kim³³⁵ ȵun¹³ fa³³⁵	金银花	
+黄果树	vong2 go3 su4	vɔŋ¹³ kɔ²¹ su⁵³	栀子	
+五倍子	ngh3 pui4 zw3	ŋ̇²¹ pʰui⁵³ tsɿ²¹	五倍子	
+车前草	ca1 cen2 cau3	tsʰa³³⁵ tsʰɛn¹³ tsʰau²¹	车前草	
+茅草	mau2 cau3	mau¹³ tsʰau²¹	茅草	
+金针花	gim1 zim1 fa1	kim³³⁵ tsim³³⁵ fa³³⁵		
+杨蓝	jong2 lam2	iɔŋ¹³ lam¹³	蓝靛草	
+盖蓝	goi4 lam2	kɔi⁵³ lam¹³		染布用
+狗尾草	geu3 mui1 cau3	kɛu²¹ mui³³⁵ tsʰau²¹	狗尾草	
+鲁箕	lu1 gi1	lu³³⁵ ki³³⁵		一种蕨类植物
+辣蓼	lat2 liau1	lat⁵⁵ liau³³⁵		一种蕨类植物
+鸡冠花	gai1 gon4 fa1	kai³³⁵ kɔn⁵³ fa³³⁵	鸡冠花	
+莲藕花	len2 ngau3 fa1	lɛn¹³ ŋau²¹ fa³³⁵	荷花	
+喇叭花	la1 ba1 fa1	la³³⁵ pa³³⁵ fa³³⁵	牵牛花（花冠喇叭形，有长柄）	
+八角	bat1 gok1	pat²² kɔk²²	八角（香料，大茴香）	
+薄荷	pok2 ho2	pʰɔk⁵⁵ hɔ¹³	薄荷	
+香丝	song1 thi1	sɔŋ³³⁵ θi³³⁵	紫苏	
+蕨蒌	get1 neu1	kɛt²² nɛu³³⁵		做田螺用的一种香菜
+茴香	fui2 song1	fui¹³ sɔŋ³³⁵	茴香（小茴香）	
+木耳	muk1 nzi3	muk²² ȵi²¹	木耳	
+香菇	song1 ku1	sɔŋ³³⁵ kʰu³³⁵	香菌（香菇）	
+溜苔	liu1 toi2	liu³³⁵ tʰɔi¹³	青苔	
+棉花	men2 fa1	mɛn¹³ fa³³⁵	棉花	
+棉桃	men2 tau2	mɛn¹³ tʰau¹³	棉桃	
+黄麻	vong2 ma2	vɔŋ¹³ ma¹³	黄麻	
+苎麻	cu1 ma2	tsʰu³³⁵ ma¹³	苎麻	
+蓖麻	bi1 ma2	pi³³⁵ ma¹³	蓖麻	
+芦苇	lu2 vui3	lu¹³ vui²¹	芦苇	
+竹膜	zuk1 mok1	tsuk²² mɔk²²	竹膜	
+竹笋	zuk1 thun3	tsuk²² θun²¹	竹笋	
+竹壳	zuk1 hok1	tsuk²² hɔk²²	笋壳	
+竹节	zuk1 zet1	tsuk²² tsɛt²²	竹节	
+毛竹	mau1 zuk1	mau³³⁵ tsuk²²	毛竹	
+大捏竹	tai4 net1 zuk1	tʰai⁵³ nɛt²² tsuk²²	刺竹	
+细捏竹	the4 net1 zuk1	θɛ⁵³ nɛt²² tsuk²²	刺竹	
+庄稼	zong1 ga1	tsɔŋ³³⁵ ka³³⁵	庄稼	
+秧苗	jong1 miau2	iɔŋ³³⁵ miau¹³	秧	
+禾苗	vo2 miau2	vɔ¹³ miau¹³	禾苗	
+早春谷	zau3 cun1 guk1	tsau²¹ tsʰun³³⁵ kuk²²	早稻	
+晚春谷	man1 cun1 guk1	man³³⁵ tsʰun³³⁵ kuk²²	晚稻	
+翻子谷	fan1 zw3 guk1	fan³³⁵ tsɿ²¹ kuk²²	晚稻	
+斜禾	cia2 vo2	tsʰia¹³ vɔ¹³	旱稻	
+出谷	cut1 guk1	tsʰut²² kuk²²	穗儿	
+浪花	long4 fa1	lɔŋ⁵³ fa³³⁵		禾苗、玉米等开花
+谷芒	guk1 mong1	kuk²² mɔŋ³³⁵	谷芒	
+谷粒	guk1 nap2	kuk²² nap⁵⁵	谷粒	
+胖谷	pang4 guk1	pʰaŋ⁵³ kuk²²	秕子	
+谷种	guk1 zung3	kuk²² tsuŋ²¹	谷种	
+禾秆	vo2 gon3	vɔ¹³ kɔn²¹	稻草	
+禾够	vo2 geu4	vɔ¹³ kɛu⁵³	谷蔸	
+禾稿	vo2 gau3	vɔ¹³ kau²¹	谷蔸	
+稗子	pai4 zw3	pʰai⁵³ tsɿ²¹	稗子	
+包粟	bau1 thuk1	pau³³⁵ θuk²²	玉米	
+包粟芯	bau1 thuk1 thim1	pau³³⁵ θuk²² θim³³⁵	玉米轴	
+包粟渣	bau1 thuk1 za1	pau³³⁵ θuk²² tsa³³⁵		
+包粟梗	bau1 thuk1 gang3	pau³³⁵ θuk²² kaŋ²¹	玉米杆	
+包粟苗	bau1 thuk1 miau2	pau³³⁵ θuk²² miau¹³		
+面麦	men4 mak2	mɛn⁵³ mak⁵⁵	麦子	
+麦儿	mak2 r	mak⁵⁵ ŋ̇⁰	小麦	
+鸭脚粟	qap1 giok1 thuk1	ap²² kiɔk²² θuk²²	荞麦	
+高粱粟	gau1 liong2 thuk1	kau³³⁵ liɔŋ¹³ θuk²²	高粱	
+狗尾粟	geu3 mui1 thuk1	kɛu²¹ mui³³⁵ θuk²²	小米（南方叫“狗尾粟”）	
+豆儿	teu4 r	tʰɛu⁵³ ŋ̇⁰	豆子	
+黄豆	vong2 teu4	vɔŋ¹³ tʰɛu⁵³	黄豆	
+刀豆	dau1 teu4	tau³³⁵ tʰɛu⁵³	刀豆	
+牙懒豆	nga2 lan1 teu4	ŋa¹³ lan³³⁵ tʰɛu⁵³	豌豆	
+麦豆	mak2 teu4	mak⁵⁵ tʰɛu⁵³		
+蚕豆	cam2 teu4	tsʰam¹³ tʰɛu⁵³	蚕豆（胡豆、佛豆）	
+饭豆	fan4 teu4	fan⁵³ tʰɛu⁵³	饭豆	
+豆角	teu4 gok1	tʰɛu⁵³ kɔk²²	豇豆	
+绿豆	luk2 teu4	luk⁵⁵ tʰɛu⁵³	绿豆	
+红豆	fung2 teu4	fuŋ¹³ tʰɛu⁵³	小豆（红豆）	
+豆芽	teu4 nga2	tʰɛu⁵³ ŋa¹³	豆芽菜	
+豆壳	teu4 hok1	tʰɛu⁵³ hɔk²²	豆荚	
+地豆	ti4 teu4	tʰi⁵³ tʰɛu⁵³	花生	
+大豆	tai4 teu4	tʰai⁵³ tʰɛu⁵³		
+青菜	ciang1 coi4	tsʰiaŋ³³⁵ tsʰɔi⁵³	蔬菜	统称
+白菜	pak2 coi4	pʰak⁵⁵ tsʰɔi⁵³	白菜	
+芥菜	gai4 coi4	kai⁵³ tsʰɔi⁵³	芥菜	
+菠菜	bo1 coi4	pɔ³³⁵ tsʰɔi⁵³	菠菜	
+蕃茄	fan1 kio2	fan³³⁵ kʰiɔ¹³	西红柿（蕃茄）	
+蟹瓜	hai3 ga1	hai²¹ ka³³⁵	茄子	
+胡麦菜	fu2 mak1 coi4	fu¹³ mak²² tsʰɔi⁵³	苦马菜	
+油麦菜	jiu2 mak1 coi4	iu¹³ mak²² tsʰɔi⁵³		
+竹筒青	zuk1 tung2 ciang1	tsuk²² tʰuŋ¹³ tsʰiaŋ³³⁵		
+玻璃生	bo1 li1 thang1	pɔ³³⁵ li³³⁵ θaŋ³³⁵		
+牛牙白	nziu2 nga2 pak2	ȵiu¹³ ŋa¹³ pʰak⁵⁵		大白菜
+同勺麦	tung2 sok2 mak1	tʰuŋ¹³ sɔk⁵⁵ mak²²		猪菜
+苋菜	han4 coi4	han⁵³ tsʰɔi⁵³	苋菜	
+油菜	jiu2 coi4	iu¹³ tsʰɔi⁵³	芸苔（油菜）	
+菜心	coi4 thim1	tsʰɔi⁵³ θim³³⁵	菜苔（菜心）	
+捏心菜	net1 thim1 coi4	nɛt²² θim³³⁵ tsʰɔi⁵³		
+唐蒿菜	tong2 gau1 coi4	tʰɔŋ¹³ kau³³⁵ tsʰɔi⁵³	茼蒿菜	
+蕹菜	qung4 coi4	uŋ⁵³ tsʰɔi⁵³	空心菜	
+韭菜	giu3 coi4	kiu²¹ tsʰɔi⁵³	韭菜	
+芹菜	kiun2 coi4	kʰiun¹³ tsʰɔi⁵³	芹菜	
+金针	gim1 zim1	kim³³⁵ tsim³³⁵	黄花菜（金针菜）	
+葱子	cung1 zw3	tsʰuŋ³³⁵ tsɿ²¹	葱	
+蒜子	thon4 zw3	θɔn⁵³ tsɿ²¹	蒜	
+芫荽	jen2 thui1	iɛn¹³ θui³³⁵	芫荽（俗名“香菜”）	
+姜嫲	giong1 ma2	kiɔŋ³³⁵ ma¹³	姜	
+辣椒	lat2 ziau1	lat⁵⁵ tsiau³³⁵	辣椒	
+胡椒	fu2 ziau1	fu¹³ tsiau³³⁵	胡椒	
+油麻	jiu2 ma2	iu¹³ ma¹³	芝麻	
+冬瓜	dung1 ga1	tuŋ³³⁵ ka³³⁵	冬瓜	
+石瓜	sak2 ga1	sak⁵⁵ ka³³⁵		
+金瓜	gim1 ga1	kim³³⁵ ka³³⁵	南瓜	
+黄瓜	vong2 ga1	vɔŋ¹³ ka³³⁵	黄瓜	
+青瓜	ciang1 ga1	tsʰiaŋ³³⁵ ka³³⁵		
+红瓤瓜	fung2 nong2 ga1	fuŋ¹³ nɔŋ¹³ ka³³⁵	西瓜	
+丝瓜	thi1 ga1	θi³³⁵ ka³³⁵	丝瓜	
+苦瓜	fu3 ga1	fu²¹ ka³³⁵	苦瓜	
+瓜瓤	ga1 nong2	ka³³⁵ nɔŋ¹³	瓜瓤	
+丝瓜布	thi1 ga1 bu4	θi³³⁵ ka³³⁵ pu⁵³	瓜络	
+瓜米	ga1 mi3	ka³³⁵ mi²¹	瓜子	
+番薯	fan1 su2	fan³³⁵ su¹³	地瓜（凉薯）	
+葛薯	got1 su2	kɔt²² su¹³		
+大薯	tai4 su2	tʰai⁵³ su¹³		
+淮山	fai2 than1	fai¹³ θan³³⁵		
+雕儿薯	diau1 r su2	tiau³³⁵ ŋ̇⁰ su¹³		
+芋头	vu4 teu2	vu⁵³ tʰɛu¹³	芋头	
+香芋	song1 vu4	sɔŋ³³⁵ vu⁵³		
+百眼芋	bak1 ngan3 vu4	pak²² ŋan²¹ vu⁵³		
+番鬼芋	fan1 gui3 vu4	fan³³⁵ kui²¹ vu⁵³		
+马铃薯	ma1 lang2 su2	ma³³⁵ laŋ¹³ su¹³	马铃薯	
+马荠儿	ma1 cing2 r	ma³³⁵ tsʰiŋ¹³ ŋ̇⁰	荸荠	
+薯菇	su2 ku1	su¹³ kʰu³³⁵	慈菇	
+田勾儿	ten2 geu1 r	tʰɛn¹³ kɛu³³⁵ ŋ̇⁰		似慈菇，形较小
+葫芦儿	fu2 lun2 r	fu¹³ lun¹³ ŋ̇⁰	葫芦儿	
+莲藕	len2 ngau3	lɛn¹³ ŋau²¹	藕	
+萝卜	lo2 pet2	lɔ¹³ pʰɛt⁵⁵	萝卜	
+包粟粉	bau1 thuk1 fun3	pau³³⁵ θuk²² fun²¹	玉米面	
+高粱	gau1 liong2	kau³³⁵ liɔŋ¹³	高粱	
+大米	tai4 mi3	tʰai⁵³ mi²¹	大米	
+早春米	zau3 cun1 mi3	tsau²¹ tsʰun³³⁵ mi²¹	早籼米	
+晚春米	man1 cun1 mi3	man³³⁵ tsʰun³³⁵ mi²¹	晚籼米	
+新米	thin1 mi3	θin³³⁵ mi²¹	新米	
+二号米	nzi4 hau4 mi3	ȵi⁵³ hau⁵³ mi²¹	二号米（粮食配给时期节日供应的大米）	细米
+三号米	tham1 hau4 mi3	θam³³⁵ hau⁵³ mi²¹	三号米（粮食配给时期正常供应的大米）	大米
+麻骨	ma2 gut1	ma¹³ kut²²	麻秆	
+黄麻叶	vong2 ma2 jap2	vɔŋ¹³ ma¹³ iap⁵⁵	麻叶	
+烂货	lan4 fo4	lan⁵³ fɔ⁵³	烂麻包	
+油甘果	jiu2 gam1 go3	iu¹³ kam³³⁵ kɔ²¹	甘果	
+瓜米儿	ga1 ming3 r	ka³³⁵ miŋ²¹ ṇ⁰	葵花子	
+葵花米	kui2 fa1 mi3	kʰui¹³ fa³³⁵ mi²¹	葵花子	
+发沙虫	bot1 tha1 cung2	pɔt²² θa³³⁵ tsʰuŋ¹³	生沙虱（红薯着虫或变坏）	
+大番薯	tai4 fan1 su2	tʰai⁵³ fan³³⁵ su¹³	大番薯（喻指蠢笨的人）	
+野芋	ja1 vu4	ia³³⁵ vu⁵³	野芋	
+芋头嫲	vu4 teu2 ma2	vu⁵³ tʰɛu¹³ ma¹³	芋头嫲（主块根）	
+芋头崽	vu4 teu2 ze3	vu⁵³ tʰɛu¹³ tsɛ²¹	芋头崽（芋艿）	
+芋苗	vu4 miau2	vu⁵³ miau¹³		
+芋苗酸	vu4 miau2 thon1	vu⁵³ miau¹³ θɔn³³⁵	酸蒙	
+山莲藕	than1 len2 ngau3	θan³³⁵ lɛn¹³ ŋau²¹		
+木薯	muk1 su2	muk²² su¹³	木薯	
+山薯	than1 su2	θan³³⁵ su¹³		
+雷公核	lui2 gung1 hak2	lui¹³ kuŋ³³⁵ hak⁵⁵		有毒，皮黑心白
+莲藕节	len2 ngau3 zet1	lɛn¹³ ŋau²¹ tsɛt²²	藕节	
+莲子	len2 zw3	lɛn¹³ tsɿ²¹	莲子	
+狗儿豆	geu3 r teu4	kɛu²¹ ŋ̇⁰ tʰɛu⁵³	狗儿豆	
+乌豆	vu1 teu4	vu³³⁵ tʰɛu⁵³	黑豆	
+竹豆	zuk1 teu4	tsuk²² tʰɛu⁵³	竹豆	
+雪豆	thet1 teu4	θɛt²² tʰɛu⁵³	豌豆（雪豆）	
+豆角叶	teu4 gok1 jap2	tʰɛu⁵³ kɔk²² iap⁵⁵	豇豆叶	
+五寸豆	ngh3 cun4 teu4	ŋ̇²¹ tsʰun⁵³ tʰɛu⁵³	五寸豆	
+荷包豆	ho2 bau1 teu4	hɔ¹³ pau³³⁵ tʰɛu⁵³	荷包豆	
+四季豆	thi4 gui4 teu4	θi⁵³ kui⁵³ tʰɛu⁵³	四季豆	
+节瓜	zet1 ga1	tsɛt²² ka³³⁵	节瓜（切瓜）	
+木瓜	muk1 ga1	muk²² ka³³⁵	木瓜	
+洋葱	jong2 cung1	iɔŋ¹³ tsʰuŋ³³⁵	洋葱	
+葱叶	cung1 jap2	tsʰuŋ³³⁵ iap⁵⁵	葱叶	
+葱花	cung1 fa1	tsʰuŋ³³⁵ fa³³⁵	葱花	
+葱头	cung1 teu2	tsʰuŋ³³⁵ tʰɛu¹³	葱白	
+蒜苗	thon4 miau2	θɔn⁵³ miau¹³	蒜苗	
+韭菜花	giu3 coi4 fa1	kiu²¹ tsʰɔi⁵³ fa³³⁵	韭菜花	
+老姜	lau3 giong1	lau²¹ kiɔŋ³³⁵	老姜	
+沙姜	tha1 giong1	θa³³⁵ kiɔŋ³³⁵	沙姜	
+嫩姜	nun4 giong1	nun⁵³ kiɔŋ³³⁵	嫩姜	
+姜茸	giong1 nzung1	kiɔŋ³³⁵ ȵuŋ³³⁵		以刀拍碎的姜
+姜丝	giong1 thi1	kiɔŋ³³⁵ θi³³⁵	姜丝	
+姜末	giong1 mat2	kiɔŋ³³⁵ mat⁵⁵	姜末	
+灯笼椒	den1 lung2 ziau1	tɛn³³⁵ luŋ¹³ tsiau³³⁵	柿子椒（青椒）	
+指天椒	zi3 ten1 ziau1	tsi²¹ tʰɛn³³⁵ tsiau³³⁵	朝天椒	
+辣椒叶	lat2 ziau1 jap2	lat⁵⁵ tsiau³³⁵ iap⁵⁵	辣椒叶	
+乌胡椒	vu1 fu2 ziau1	vu³³⁵ fu¹³ tsiau³³⁵	黑胡椒	
+白胡椒	pak2 fu2 ziau1	pʰak⁵⁵ fu¹³ tsiau³³⁵	白胡椒	
+胡椒粉	fu2 ziau1 fun3	fu¹³ tsiau³³⁵ fun²¹	胡椒面	
+油麦梗	jiu2 mak1 gang3	iu¹³ mak²² kaŋ²¹	莴笋	
+番鬼萝卜	fan1 gui3 lo2 pet2	fan³³⁵ kui²¹ lɔ¹³ pʰɛt⁵⁵	胡萝卜	
+红萝卜	fung2 lo2 pet2	fuŋ¹³ lɔ¹³ pʰɛt⁵⁵	胡萝卜	
+白萝卜	pak2 lo2 pet2	pʰak⁵⁵ lɔ¹³ pʰɛt⁵⁵	白萝卜	
+牛腿卜	nziu2 tui3 pet2	ȵiu¹³ tʰui²¹ pʰɛt⁵⁵		萝卜的品种
+南春卜	nam2 cun1 pet2	nam¹³ tsʰun³³⁵ pʰɛt⁵⁵		萝卜的品种
+咸卜	ham2 pet2	ham¹³ pʰɛt⁵⁵	萝卜干	
+萝卜干	lo2 pet2 gon1	lɔ¹³ pʰɛt⁵⁵ kɔn³³⁵		
+芥兰	gai4 lan2	kai⁵³ lan¹³	芥兰	
+西兰花	thi1 lan2 fa1	θi³³⁵ lan¹³ fa³³⁵	西兰花	
+枸杞菜	geu3 gi3 coi4	kɛu²¹ ki²¹ tsʰɔi⁵³	枸杞菜	
+牙懒豆苗	nga2 lan1 teu4 miau2	ŋa¹³ lan³³⁵ tʰɛu⁵³ miau¹³	豌豆苗	
+薯苗	su2 miau2	su¹³ miau¹³	薯藤	
+薯叶	su2 jap2	su¹³ iap⁵⁵	薯菜	
+白花菜	pak2 fa1 coi4	pʰak⁵⁵ fa³³⁵ tsʰɔi⁵³	白花菜	
+雷公根	lui2 gung1 gin1	lui¹³ kuŋ³³⁵ kin³³⁵	雷公根	
+路边青	lu4 ben1 ciang1	lu⁵³ pɛn³³⁵ tsʰiaŋ³³⁵		做凉茶的草
+臭草	ciu4 cau3	tsʰiu⁵³ tsʰau²¹		
+田基黄	ten2 gi1 vong2	tʰɛn¹³ ki³³⁵ vɔŋ¹³		
+塘角鱼草	tong2 gok1 ngh2 cau3	tʰɔŋ¹³ kɔk²² ŋ̇¹³ tsʰau²¹		
+五色花	ngh3 thet1 fa1	ŋ̇²¹ θɛt²² fa³³⁵		
+地胆头	ti4 dam3 teu2	tʰi⁵³ tam²¹ tʰɛu¹³		
+假麻甲	ga3 ma2 gap1	ka²¹ ma¹³ kap²²		
+嚗果	bak2 go3	pak⁵⁵ kɔ²¹		植物，果实可做玩具子弹
+牛尾果	nziu2 mui1 go3	ȵiu¹³ mui³³⁵ kɔ²¹		果实可吃
+牛㜣果	nziu2 nen4 go3	ȵiu¹³ nɛn⁵³ kɔ²¹		果实可吃
+盐酸拍	jam2 thon1 pak1	iam¹³ θɔn³³⁵ pʰak²²		果实咸，可吃
+早禾果	zau3 vo2 go3	tsau²¹ vɔ¹³ kɔ²¹		果实可吃
+爆芽郎	bau4 nga2 long2	pau⁵³ ŋa¹³ lɔŋ¹³		果实可吃
+灯钩捏	den1 geu1 net1	tɛn³³⁵ kɛu³³⁵ nɛt²²		荆棘
+镬盖捏	vok2 goi4 net1	vɔk⁵⁵ kɔi⁵³ nɛt²²		荆棘
+黄霜捏	vong2 thong1 net1	vɔŋ¹³ θɔŋ³³⁵ nɛt²²		荆棘
+狗儿树	geu3 r su4	kɛu²¹ ŋ̇⁰ su⁵³		
+油柑树	jiu2 gam1 su4	iu¹³ kam³³⁵ su⁵³		
+大油柑	tai4 jiu2 gam1	tʰai⁵³ iu¹³ kam³³⁵		
+香胶树	song1 gau1 su4	sɔŋ³³⁵ kau³³⁵ su⁵³		
+水杨梅	sui3 jong2 moi2	sui²¹ iɔŋ¹³ mɔi¹³		
+硬饭头	ngang4 fan4 teu2	ŋaŋ⁵³ fan⁵³ tʰɛu¹³		
+甘果儿	gam1 gon3 r	kam³³⁵ kɔn²¹ ŋ̇⁰		
+苏芒	thw1 mong2	θɿ³³⁵ mɔŋ¹³		
+芒头	mong2 teu2	mɔŋ¹³ tʰɛu¹³		牛草，叶有锯齿形边缘，锋利
+树苗	su4 miau2	su⁵³ miau¹³	树苗	
+树眼	su4 ngan3	su⁵³ ŋan²¹	树节疤	
+杉树捏	cam4 su4 net1	tsʰam⁵³ su⁵³ nɛt²²	杉针	
+桑树果儿	thong1 su4 gon3 r	θɔŋ³³⁵ su⁵³ kɔn²¹ ŋ̇⁰	桑葚儿	
+桑叶	thong1 jap2	θɔŋ³³⁵ iap⁵⁵	桑叶	
+捏梗	net1 gang3	nɛt²² kaŋ²¹	荆条	
+桐油果	tung2 jiu2 go3	tʰuŋ¹³ iu¹³ kɔ²¹	桐子	
+苦楝果	fu3 len4 go4	fu²¹ lɛn⁵³ kɔ⁵³	苦楝子	
+桉树	qon1 su4	ɔn³³⁵ su⁵³	桉树	
+扇树	sen4 su4	sɛn⁵³ su⁵³		葵树
+锥子树	zui1 zw3 su4	tsui³³⁵ tsɿ²¹ su⁵³		
+榄儿树	lam3 r su4	lam²¹ ṃ⁰ su⁵³		
+木禄果	muk1 luk2 go3	muk²² luk⁵⁵ kɔ²¹		
+更榕果	gang1 jung2 go3	kaŋ³³⁵ iuŋ¹³ kɔ²¹		
+百基树	bak1 gi1 su4	pak²² ki³³⁵ su⁵³		叶小，分支多，喜事常用，有吉利义
+桂树	gui4 su4	kui⁵³ su⁵³		
+泥竹	nai2 zuk1	nai¹³ tsuk²²		
+葡萄树	pu2 tau2 su4	pʰu¹³ tʰau¹³ su⁵³		
+榄角树	lam3 gok1 su4	lam²¹ kɔk²² su⁵³		
+牛脚果树	nziu2 giok1 go3 su4	ȵiu¹³ kiɔk²² kɔ²¹ su⁵³		
+枫树叶	fung1 su4 jap2	fuŋ³³⁵ su⁵³ iap⁵³	枫叶	
+木棉花	muk1 men2 fa1	muk²² mɛn¹³ fa³³⁵	木棉花	
+洗手果	the3 siu3 go3	θɛ²¹ siu²¹ kɔ²¹	洗手果	
+洗手树	the3 siu3 su4	θɛ²¹ siu²¹ su⁵³		
+篾拍	met2 pak1	mɛt⁵⁵ pʰak²²	篾片	
+篾囊	met2 nong2	mɛt⁵⁵ nɔŋ¹³	篾黄	
+篾青	met2 ciang1	mɛt⁵⁵ tsʰiaŋ³³⁵	篾片青	
+苹果	pin2 go3	pʰin¹³ kɔ²¹	苹果	
+枣子	zau3 zw3	tsau²¹ tsɿ²¹	枣儿	
+枣儿	zau3 r	tsau²¹ ŋ̇⁰	枣儿	
+红枣	fung2 zau3	fuŋ¹³ tsau²¹	红枣	
+乌枣	vu1 zau3	vu³³⁵ tsau²¹	黑枣	
+龙眼果	lung2 ngan3 go3	luŋ¹³ ŋan²¹ kɔ²¹	龙眼	
+龙眼干	lung2 ngan3 gon1	luŋ¹³ ŋan²¹ kɔn³³⁵	龙眼干	
+龙眼肉	lung2 ngan3 nzuk1	luŋ¹³ ŋan²¹ ȵuk²²	龙眼肉	
+龙眼核	lung2 ngan3 fut2	luŋ¹³ ŋan²¹ fut⁵⁵	龙眼核	
+荔果	lai4 go3	lai⁵³ kɔ²¹	荔枝	
+荔果干	lai4 go3 gon1	lai⁵³ kɔ²¹ kɔn³³⁵	荔枝干	
+芒果	mong1 go3	mɔŋ³³⁵ kɔ²¹	芒果	
+菠萝	bo1 lo2	pɔ³³⁵ lɔ¹³	菠萝	
+木菠萝	muk1 bo1 lo2	muk²² pɔ³³⁵ lɔ¹³	菠萝蜜	
+榄儿	lam3 r	lam²¹ ṃ⁰	橄榄	
+黄皮果	vong2 pi2 go3	vɔŋ¹³ pʰi¹³ kɔ²¹	黄皮	
+无花果	vu2 fa1 go3	vu¹³ fa³³⁵ kɔ²¹	无花果	
+万寿果	van4 siu4 go3	van⁵³ siu⁵³ kɔ²¹	万寿果	
+牛脚果	nziu2 giok1 go3	ȵiu¹³ kiɔk²² kɔ²¹		
+罗汉果	lo2 hon4 go3	lɔ¹³ hɔn⁵³ kɔ²¹	罗汉果	
+桂花	gui4 fa1	kui⁵³ fa³³⁵	桂花	
+菊花	kiuk1 fa1	kʰiuk²² fa³³⁵	菊花	
+梅花	moi2 fa1	mɔi¹³ fa³³⁵	梅花	
+桃花	tau2 fa1	tʰau¹³ fa³³⁵	桃花	
+玫瑰	moi2 gui4	mɔi¹³ kui⁵³	玫瑰	
+指甲花	siu3 gap1 fa1	siu²¹ kap²² fa³³⁵	凤仙花（指甲花）	
+莲藕叶	len2 ngau3 jap2	lɛn¹³ ŋau²¹ iap⁵⁵	荷叶	
+莲藕锤	len2 ngau3 cui2	lɛn¹³ ŋau²¹ tsʰui¹³	莲蓬	
+水仙花	sui3 then1 fa1	sui²¹ θɛn³³⁵ fa³³⁵	水仙花	
+茉莉花	mat2 li4 fa1	mat⁵⁵ li⁵³ fa³³⁵	茉莉花	
+含羞草	ham2 thiu1 cau3	ham¹³ θiu³³⁵ tsʰau²¹	含羞草	
+杜鹃花	tu4 gen1 fa1	tʰu⁵³ kɛn³³⁵ fa³³⁵	杜鹃花	
+万年青	van4 nzen2 ciang1	van⁵³ ȵɛn¹³ tsʰiaŋ³³⁵	万年青	
+美人蕉	mui1 nzin2 ziau1	mui³³⁵ ȵin¹³ tsiau³³⁵	美人蕉	
+仙人掌	then1 nzin2 zong3	θɛn³³⁵ ȵin¹³ tsɔŋ²¹	仙人掌	
+仙人球	then1 nzin2 kiu2	θɛn³³⁵ ȵin¹³ kʰiu¹³	仙人球	
+芦荟	lu2 fui4	lu¹³ fui⁵³	芦荟	
+蒲公英	pu2 gung1 jin1	pʰu¹³ kuŋ³³⁵ in³³⁵	蒲公英	
+痴头婆	ci1 teu2 po2	tsʰi³³⁵ tʰɛu¹³ pʰɔ¹³	苍耳子	
+苏茅根	thw1 mau2 gin1	θɿ³³⁵ mau¹³ kin³³⁵	茅根	
+苏茅	thw1 mau2	θɿ³³⁵ mau¹³	茅叶子	
+苏茅花	thw1 mau2 fa1	θɿ³³⁵ mau¹³ fa³³⁵	茅花	
+金针薯	gim1 zim1 su2	kim³³⁵ tsim³³⁵ su¹³		
+完身	von2 sin1	vɔn¹³ sin³³⁵	身体	
+头那	teu2 na2	tʰɛu¹³ na¹³	头（脑袋）	
+头那顶	teu2 na2 dang3	tʰɛu¹³ na¹³ taŋ²¹	头顶	
+额门头	ngak1 mun2 teu2	ŋak²² mun¹³ tʰɛu¹³	额头	
+脑心	nau3 thim1	nau²¹ θim³³⁵	脑门心（囟门）	
+脑浆	nau3 ziong1	nau²¹ tsiɔŋ³³⁵	脑髓	
+头发毛	teu2 fat1 mau1	tʰɛu¹³ fat²² mau³³⁵	头发	
+头髻	teu2 gi4	tʰɛu¹³ ki⁵³	髻（梳在头上的发）	
+鸡毛燕	gai1 mau1 jen4	kai³³⁵ mau³³⁵ iɛn⁵³		
+毛辫	mau1 pin1	mau³³⁵ pʰin³³⁵	辫子	
+双串	thung1 con4	θuŋ³³⁵ tsʰɔn⁵³		
+面钵	men4 bat1	mɛn⁵³ pat²²	脸	
+太阳穴	tai4 jong2 set2	tʰai⁵³ iɔŋ¹³ sɛt⁵⁵	太阳穴	
+面墩骨	men4 dun1 gut1	mɛn⁵³ tun³³⁵ kut²²	颧骨	
+面墩	men4 dun1	mɛn⁵³ tun³³⁵		
+酒杯窝	ziu3 bui1 vo1	tsiu²¹ pui³³⁵ vɔ³³⁵	酒窝	
+耳公	nzi3 gung1	ȵi²¹ kuŋ³³⁵	耳朵	
+耳垂儿	nzi3 cui2 r	ȵi²¹ tsʰui¹³ ṇ⁰	耳垂儿	
+眼皮	ngan3 pi2	ŋan²¹ pʰi¹³	眼皮	
+眼角	ngan3 gok1	ŋan²¹ kɔk²²	眼角	
+眼核	ngan3 fut2	ŋan²¹ fut⁵⁵	眼珠	
+眼珠仁	ngan3 zu1 jin2	ŋan²¹ tsu³³⁵ in¹³	瞳仁	
+眼眉毛	ngan3 mi2 mau1	ŋan²¹ mi¹³ mau³³⁵	眉毛	
+眼眨毛	ngan3 nzap1 mau1	ŋan²¹ ȵap²² mau³³⁵	睫毛	
+鼻公	pi4 gung1	pʰi⁵³ kuŋ³³⁵	鼻子	
+鼻梁	pi4 liong2	pʰi⁵³ liɔŋ¹³	鼻梁	
+鼻公窿	pi4 gung1 lung1	pʰi⁵³ kuŋ³³⁵ luŋ³³⁵	鼻孔	
+鼻公头儿	pi4 gung1 teu2 r	pʰi⁵³ kuŋ³³⁵ tʰɛu¹³ ŋ̇⁰		
+人中	nzin2 zung1	ȵin¹³ tsuŋ³³⁵	人中	
+嘴唇	zoi4 sun2	tsɔi⁵³ sun¹³	嘴唇	
+胡须	fu2 thi1	fu¹³ θi³³⁵	胡子	
+上高啱	song4 gau1 ngam1	sɔŋ⁵³ kau³³⁵ ŋam³³⁵		上颚
+下背啱	ha1 boi4 ngam1	ha³³⁵ pɔi⁵³ ŋam³³⁵		下颚
+牙齿	nga2 ci3	ŋa¹³ tsʰi²¹	牙齿	
+大牙	tai4 nga2	tʰai⁵³ ŋa¹³	大牙（臼牙）	
+老虎牙	lau3 fu3 nga2	lau²¹ fu²¹ ŋa¹³	犬牙	
+门牙	mun2 nga2	mun¹³ ŋa¹³	门牙	
+下耙	ha1 pa2	ha³³⁵ pʰa¹³	下巴	
+舌嫲	set2 ma2	sɛt⁵⁵ ma¹³	舌头	
+顶中	din3 zung1	tin²¹ tsuŋ³³⁵	小舌	
+舌苔	set2 toi2	sɛt⁵⁵ tʰɔi¹³	舌苔	
+喉咙	heu2 lung2	hɛu¹³ luŋ¹³	喉咙	
+喉咙梗	heu2 lung2 gang4	hɛu¹³ luŋ¹³ kaŋ⁵³	喉结	
+颈根	giang3 gin1	kiaŋ²¹ kin³³⁵	脖子	
+颈窝	giang3 vo1	kiaŋ²¹ vɔ³³⁵	后颈窝	
+肩头	gen1 teu2	kɛn³³⁵ tʰɛu¹³	肩膀	
+背瓢	boi4 nong2	pɔi⁵³ nɔŋ¹³	脊背（背部）	
+胸脯	sung1 pu2	suŋ³³⁵ pʰu¹³	胸脯	
+勒拆	lak2 cak1	lak⁵⁵ tsʰak²²	腋下	
+勒拆窝	lak2 cak1 vo1	lak⁵⁵ tsʰak²² vɔ³³⁵		
+㜣头	nen4 teu2	nɛn⁵³ tʰɛu¹³	奶头	
+肚胈	du3 pat2	tu²¹ pʰat⁵⁵	肚子（腹部）	
+肚脐	du3 ci2	tu²¹ tsʰi¹³	肚脐	
+肚脐办	du3 ci2 pan4	tu²¹ tsʰi¹³ pʰan⁵³	肚脐带	
+腰骨	jau1 gut1	iau³³⁵ kut²²	腰	
+手臂	siu3 bi4	siu²¹ pi⁵³	胳膊	
+手踭督	siu3 zang1 duk1	siu²¹ tsaŋ³³⁵ tuk²²	肘	
+手巴掌	siu3 ba1 zong3	siu²¹ pa³³⁵ tsɔŋ²¹	手掌	
+手背	siu3 boi4	siu²¹ pɔi⁵³	手背	
+手心	siu3 thim1	siu²¹ θim³³⁵	手心	
+手腕	siu3 von3	siu²¹ vɔn²¹	手腕	
+手纹	siu3 vun2	siu²¹ vun¹³	手纹	
+手儿头	siu3 r teu2	siu²¹ ŋ̇⁰ tʰɛu¹³	手指	
+手嫲公	siu3 ma2 gung1	siu²¹ ma¹³ kuŋ³³⁵	拇指	
+食指	sit2 zi3	sit⁵⁵ tsi²¹	食指	
+中指	zung1 zi3	tsuŋ³³⁵ tsi²¹	中指	
+无名指	vu2 miang2 zi3	vu¹³ miaŋ¹³ tsi²¹	无名指	
+手尾指儿	siu3 mui1 zing3 r	siu²¹ mui³³⁵ tsiŋ²¹ ṇ⁰	小指	
+手崽儿	siu3 zeng3 r	siu²¹ tsɛŋ²¹ ŋ̇⁰		
+多手儿	do1 siu3 r	tɔ³³⁵ siu²¹ ṇ⁰	叉子（六指儿）	
+手甲	siu3 gap1	siu²¹ kap²²	指甲	
+手印	siu3 jin4	siu²¹ in⁵³		
+手节	siu3 zet1	siu²¹ tsɛt²²	手指节	
+手儿罅	siu3 r la4	siu²¹ ŋ̇⁰ la⁵³		
+手桠	siu3 qa1	siu²¹ a³³⁵	指叉（虎口）	
+拳头	ken2 teu2	kʰɛn¹³ tʰɛu¹³	拳头	
+脚心	giok1 thim1	kiɔk²² θim³³⁵	脚心	
+脚背	giok1 boi4	kiɔk²² pɔi⁵³	脚背	
+脚底	giok1 dai3	kiɔk²² tai²¹		
+脚踭督	giok1 zang1 duk1	kiɔk²² tsaŋ³³⁵ tuk²²	脚后跟	
+脚眼	giok1 ngan3	kiɔk²² ŋan²¹	脚踝	
+脚趾	giok1 zi3	kiɔk²² tsi²¹	脚趾	
+膝头	thit1 teu2	θit²² tʰɛu¹³	膝盖	
+大髀	tai4 bi3	tʰai⁵³ pi²¹	大腿	
+脚㜣肉	giok1 nen4 nzuk1	kiɔk²² nɛn⁵³ ȵuk²²	腿肚子	
+屎窟	si3 fut1	si²¹ fut²²	屁股	
+屎窟窿	si3 fut1 lung1	si²¹ fut²² luŋ³³⁵	肛门	
+屎窟罅	si3 fut1 la4	si²¹ fut²² la⁵³		
+核卵	hak2 lon3	hak⁵⁵ lɔn²¹	阴囊	
+核仁儿	hak2 jin2 r	hak⁵⁵ in¹³ ṇ⁰	睾丸	
+大肠	tai4 cong2	tʰai⁵³ tsʰɔŋ¹³	大肠	
+小肠	thiau3 cong2	θiau²¹ tsʰɔŋ¹³	小肠	
+盲肠	mang2 cong2	maŋ¹³ tsʰɔŋ¹³	盲肠（岔肠）	
+尿泡	nzau4 piau4	ȵau⁵³ pʰiau⁵³	膀胱	
+肉水	nzuk1 sui3	ȵuk²² sui²¹	皮肤	
+寒毛	hon2 mau1	hɔn¹³ mau³³⁵	汗毛	
+骨头	gut1 teu2	kut²² tʰɛu¹³	骨头	
+骨浆	gut1 ziong4	kut²² tsiɔŋ⁵³	骨髓	
+骨节	gut1 zet1	kut²² tsɛt²²	骨节	
+掩肋骨	jam3 thak1 gut1	iam²¹ θak²² kut²²	肋骨	
+尾椎骨	mui1 zui1 gut1	mui³³⁵ tsui³³⁵ kut²²	脊椎骨	
+肩胛骨	gen1 gap1 gut1	kɛn³³⁵ kap²² kut²²	肩胛骨	
+眼泪水	ngan3 lui4 sui3	ŋan²¹ lui⁵³ sui²¹	眼泪	
+眼屎	ngan3 si3	ŋan²¹ si²¹	眼屎	
+耳屎	nzi3 si3	ȵi²¹ si²¹	耳屎	
+鼻水	pi4 sui3	pʰi⁵³ sui²¹	鼻涕	
+鼻膿	pi4 nung2	pʰi⁵³ nuŋ¹³		
+口水	heu3 sui3	hɛu²¹ sui²¹	口水	
+乌蝇屎	vu1 jin2 si3	vu³³⁵ in¹³ si²¹	雀斑	
+胎记	toi1 gi4	tʰɔi³³⁵ ki⁵³	记（皮肤上的青紫斑）	
+汗斑	hon4 ban1	hɔn⁵³ pan³³⁵	汗斑	
+胞衣	bau1 ji1	pau³³⁵ i³³⁵	胞衣	
+牛胞衣	nziu2 bau1 ji1	ȵiu¹³ pau³³⁵ i³³⁵		
+死佬	thi3 lau3	θi²¹ lau²¹	尸体	
+鸡肫皮	gai1 kin1 pi2	kai³³⁵ kʰin³³⁵ pʰi¹³		
+鸡嫲皮	gai1 ma2 pi2	kai³³⁵ ma¹³ pʰi¹³	鸡皮疙瘩（人寒冷时皮肤上起的疙瘩）	
+皱纹	nziu4 vun2	ȵiu⁵³ vun¹³	皱纹（脸上的皱纹）	
+单眼皮	dan1 ngan3 pi2	tan³³⁵ ŋan²¹ pʰi¹³	单眼皮	
+双眼皮	thung1 ngan3 pi2	θuŋ³³⁵ ŋan²¹ pʰi¹³	双眼皮	
+鼻翼	pi4 jit2	pʰi⁵³ it⁵⁵	鼻翅儿	
+牙床肉	nga2 cong2 nzuk1	ŋa¹³ tsʰɔŋ¹³ ȵuk²²	牙床	
+耳背	nzi3 boi4	ȵi²¹ pɔi⁵³	耳背	
+胡须佬	fu2 thi1 lau3	fu¹³ θi³³⁵ lau²¹		
+八字胡	bat1 thw4 fu2	pat²² θɿ⁵³ fu¹³	八字胡	
+手罅	siu3 la4	siu²¹ la⁵³	手指缝儿	
+鸭嫲蹄	qap1 ma2 tai2	ap²² ma¹³ tʰai¹³	鸭乸脚	
+鸭嫲脚	qap1 ma2 giok1	ap²² ma¹³ kiɔk²²		
+上祖公	song4 zw3 gung1	sɔŋ⁵³ tsɿ²¹ kuŋ³³⁵	祖先	
+阿公太	qa1 gung1 tai4	a³³⁵ kuŋ³³⁵ tʰai⁵³	曾祖父	
+阿婆太	qa1 po2 tai4	a³³⁵ pʰɔ¹³ tʰai⁵³	曾祖母	
+公白	gung1 pak2	kuŋ³³⁵ pʰak⁵⁵		呼称曾祖父的父亲
+婆白	po2 pak2	pʰɔ¹³ pʰak⁵⁵		呼称曾祖父的母亲
+阿公	qa1 gung1	a³³⁵ kuŋ³³⁵	祖父	
+阿婆	qa1 po2	a³³⁵ pʰɔ¹³	祖母	
+爷娘	ja2 qoi1	ia¹³ ɔi³³⁵	父母	
+阿叔	qa1 suk1	a³³⁵ suk²²	父亲	
+阿爸	qa1 ba1	a³³⁵ pa³³⁵	父亲	
+阿婺	qa1 me1	a³³⁵ mɛ³³⁵	母亲	
+阿嫂	qa1 thau3	a³³⁵ θau²¹	母亲	
+后来娘	heu4 loi2 qoi1	hɛu⁵³ lɔi¹³ ɔi³³⁵	后母	
+两公婆	liong3 gung1 po2	liɔŋ²¹ kuŋ³³⁵ pʰɔ¹³	夫妇	
+老公	lau3 gung1	lau²¹ kuŋ³³⁵	丈夫	
+老婆	lau3 po2	lau²¹ pʰɔ¹³	妻子	
+阿哥	qa1 go1	a³³⁵ kɔ³³⁵	哥哥	
+阿嫂儿	qa1 thau3 r	a³³⁵ θau²¹ ŋ̇⁰	嫂子	
+大嫂	tai4 thau3	tʰai⁵³ θau²¹		
+二嫂	nzi4 thau3	ȵi⁵³ θau²¹		按排辈
+老弟	lau3 tai1	lau²¹ tʰai³³⁵	弟弟	
+老弟老婆	lau3 tai1 lau3 po2	lau²¹ tʰai³³⁵ lau²¹ pʰɔ¹³	弟媳	
+子嫂	zw3 thau3	tsɿ²¹ θau²¹	妯娌	
+兄弟	sung1 ti4	suŋ³³⁵ tʰi⁵³	弟兄	
+姊妹	zi3 moi4	tsi²¹ mɔi⁵³	姊妹	
+阿姊	qa1 zi3	a³³⁵ tsi²¹	姐姐	
+姊夫	zi3 fu1	tsi²¹ fu³³⁵	姐夫	
+姐夫	zia3 fu1	tsia²¹ fu³³⁵	姐夫	
+老妹	lau3 moi4	lau²¹ mɔi⁵³	妹妹	
+妹夫	moi4 fu1	mɔi⁵³ fu³³⁵	妹夫	
+赖子	lai4 zw3	lai⁵³ tsɿ²¹	儿子	
+心舅	thim1 kiu1	θim³³⁵ kʰiu³³⁵	儿媳	
+妹子	moi4 zw3	mɔi⁵³ tsɿ²¹	女儿	
+婿郎	the4 long2	θɛ⁵³ lɔŋ¹³	女婿	
+赖妹	lai4 moi4	lai⁵³ mɔi⁵³	儿女	
+子女	zw3 ngh3	tsɿ²¹ ŋ̇²¹	儿女	
+晚崽	man1 ze3	man³³⁵ tsɛ²¹	么儿（最末的一个儿子）	
+晚妹	man1 moi4	man³³⁵ mɔi⁵³	么女	
+细妹	the4 moi4	θɛ⁵³ mɔi⁵³	么女	
+子孙	zw3 thun1	tsɿ²¹ θun³³⁵	子孙	
+孙子	thun1 zw3	θun³³⁵ tsɿ²¹	孙子	
+孙女儿	thun1 ngh3 r	θun³³⁵ ŋ̇²¹ ŋ̇⁰	孙女儿	
+雪子	thet1 zw3	θɛt²² tsɿ²¹	曾孙	
+阿伯	qa1 bak1	a³³⁵ pak²²	伯父	
+伯婺	bak1 me1	pak²² mɛ³³⁵	伯母	
+阿叔儿	qa1 suk1 r	a³³⁵ suk²² ŋ̇⁰	叔父	
+叔婺儿	suk1 meng1 r	suk²² mɛŋ³³⁵ ŋ̇⁰	叔母	
+侄儿	cit2 r	tsʰit⁵⁵ ṇ⁰	侄儿	
+侄女儿	cit2 ngh3 r	tsʰit⁵⁵ ŋ̇²¹ ṇ⁰	侄女儿	
+大姑	tai4 gu1	tʰai⁵³ ku³³⁵	姑母（父之姐）	
+阿姑	qa1 gu1	a³³⁵ ku³³⁵	姑母（父之妹）	
+大姑爷	tai4 gu1 ja2	tʰai⁵³ ku³³⁵ ia¹³	姑父（父姐之夫）	
+姑爷儿	gu1 jan2 r	ku³³⁵ ian¹³ ṇ⁰	姑父（父妹之夫）	
+大姨	tai4 ji2	tʰai⁵³ i¹³	姨母（母之姐）	
+阿姨儿	qa1 jng2 r	a³³⁵ iŋ¹³ ṇ⁰	姨母（母之妹）	
+大姨昌	tai4 ji2 cong1	tʰai⁵³ i¹³ tsʰɔŋ³³⁵	姨父（母姐之夫）	
+姨昌	ji2 cong1	i¹³ tsʰɔŋ³³⁵	姨父（母妹之夫）	
+姐公	zia3 gung1	tsia²¹ kuŋ³³⁵	外祖父	
+姐婆	zia3 po2	tsia²¹ pʰɔ¹³	外祖母	
+大舅	tai4 kiu1	tʰai⁵³ kʰiu³³⁵	舅父（母之兄）	
+舅爷	kiu1 ja2	kʰiu³³⁵ ia¹³	舅父（母之弟）	
+大舅婺	tai4 kiu1 me1	tʰai⁵³ kʰiu³³⁵ mɛ³³⁵	舅母	
+舅婺	kiu1 me1	kʰiu³³⁵ mɛ³³⁵	舅母（母弟之妻）	
+表哥	biau3 go1	piau²¹ kɔ³³⁵	表兄	
+表嫂	biau3 thau3	piau²¹ θau²¹	表嫂	
+外甥	ngoi4 thang1	ŋɔi⁵³ θaŋ³³⁵	外甥	
+外甥女	ngoi4 thang1 ngh3	ŋɔi⁵³ θaŋ³³⁵ ŋ̇²¹	外甥女	
+外孙	ngoi4 thun1	ŋɔi⁵³ θun³³⁵	外孙	
+外孙女	ngoi4 thun1 ngh3	ŋɔi⁵³ θun³³⁵ ŋ̇²¹	外孙女	
+家官爷	ga1 gon1 ja2	ka³³⁵ kɔn³³⁵ ia¹³	公公（夫之父）	
+家娘婆	ga1 nzong2 po2	ka³³⁵ ȵɔŋ¹³ pʰɔ¹³	婆婆（夫之母）	
+昌年佬	cong1 nzen2 lau3	tsʰɔŋ³³⁵ ȵɛn¹³ lau²¹	岳父	
+昌年婆	cong1 nzen2 po2	tsʰɔŋ³³⁵ ȵɛn¹³ pʰɔ¹³	岳母	
+契爷	ke4 ja2	kʰɛ⁵³ ia¹³	乾爹	
+契娘	ke4 qoi1	kʰɛ⁵³ ɔi³³⁵	乾妈	
+亲戚	cin1 cit1	tsʰin³³⁵ tsʰit²²	亲戚	
+亲家	cin1 ga1	tsʰin³³⁵ ka³³⁵	亲家（儿女亲家）	
+城市人	sang2 si1 nzin2	saŋ¹³ si³³⁵ ȵin¹³	城里人	
+乡巴佬	song1 ba1 lau3	sɔŋ³³⁵ pa³³⁵ lau²¹	乡巴佬	
+乡下人	song1 ha4 nzin2	sɔŋ³³⁵ ha⁵³ ȵin¹³	乡下人	
+外地人	ngoi4 ti4 nzin2	ŋɔi⁵³ tʰi⁵³ ȵin¹³	外地人	
+外国人	ngoi4 get1 nzin2	ŋɔi⁵³ kɛt²² ȵin¹³	外国人	
+子家人	zw3 ga1 nzin2	tsɿ²¹ ka³³⁵ ȵin¹³	自己人	
+子家夸人	zw3 ga1 ka1 nzin2	tsɿ²¹ ka³³⁵ kʰa³³⁵ ȵin¹³		
+外人	ngoi4 nzin2	ŋɔi⁵³ ȵin¹³	外人	
+同年	tung2 nzen2	tʰuŋ¹³ ȵɛn¹³	同庚	
+外行	ngoi4 hong2	ŋɔi⁵³ hɔŋ¹³	外行	
+内行	nui4 hong2	nui⁵³ hɔŋ¹³	内行	
+半桶水	ban4 tung3 sui3	pan⁵³ tʰuŋ²¹ sui²¹	半瓶醋（半桶水）	
+八婆	bat1 po2	pat²² pʰɔ¹³	三八婆、爱管闲事的女人	
+老板	lau3 ban3	lau²¹ pan²¹	老板	
+老板婆	lau3 ban3 po2	lau²¹ pan²¹ pʰɔ¹³	老板娘	
+房东	fong2 dung1	fɔŋ¹³ tuŋ³³⁵	房东	
+顾客	gu4 hak1	ku⁵³ hak²²	顾客	
+小贩	thiau3 fan4	θiau²¹ fan⁵³	小贩	
+剃头佬	tai4 teu2 lau3	tʰai⁵³ tʰɛu¹³ lau²¹	理发员	
+剃头师傅	tai4 teu2 thw1 fu4	tʰai⁵³ tʰɛu¹³ θɿ³³⁵ fu⁵³		
+轿夫佬	kiau4 fu1 lau3	kʰiau⁵³ fu³³⁵ lau²¹	轿夫	
+脚筋	giok1 gin1	kiɔk²² kin³³⁵	丫环	
+接生婆	ziap1 thang1 po2	tsiap²² θaŋ³³⁵ pʰɔ¹³	接生婆	
+和尚	vo2 song4	vɔ¹³ sɔŋ⁵³	和尚	
+尼姑	ni2 gu1	ni¹³ ku³³⁵	尼姑	
+继父	gi4 fu4	ki⁵³ fu⁵³	继父	
+外兄弟	ngoi4 sung1 ti4	ŋɔi⁵³ suŋ³³⁵ tʰi⁵³	内兄弟（妻之兄弟）	
+外哥	ngoi4 go1	ŋɔi⁵³ kɔ³³⁵	内兄	
+外老弟	ngoi4 lau3 tai1	ŋɔi⁵³ lau²¹ tʰai³³⁵	内弟	
+叔伯兄弟	suk1 bak1 sung1 ti4	suk²² pak²² suŋ³³⁵ tʰi⁵³	堂兄弟	
+亲家娘	cin1 ga1 qoi1	tsʰin³³⁵ ka³³⁵ ɔi³³⁵	亲家母	
+亲家爷	cin1 ga1 ja2	tsʰin³³⁵ ka³³⁵ ia¹³	亲家翁	
+阿婺夸	qa1 me1 ka1	a³³⁵ mɛ³³⁵ kʰa³³⁵	娘家	
+主人	zu3 nzin2	tsu²¹ ȵin¹³	主人	
+长辈	zong3 bui4	tsɔŋ²¹ pui⁵³	长辈	
+老辈	lau3 bui4	lau²¹ pui⁵³		
+同辈	tung2 bui4	tʰuŋ¹³ pui⁵³	平辈	
+晚辈	man1 bui4	man³³⁵ pui⁵³	晚辈	
+老儿	lau3 r	lau²¹ ŋ̇⁰	老翁	
+老㜷	lau3 me2	lau²¹ mɛ¹³	老太太	
+老姆儿	lau3 meng2 r	lau²¹ mɛŋ¹³ ŋ̇⁰		
+老人	lau3 nzin2	lau²¹ ȵin¹³	老人	
+大只人	tai4 zak1 nzin2	tʰai⁵³ tsak²² ȵin¹³	大人（成年人）	
+男子佬	nam2 zw3 lau3	nam¹³ tsɿ²¹ lau²¹	男人	
+𡜵娘嫲	bu1 nzong2 ma2	pu³³⁵ ȵɔŋ¹³ ma¹³	女人	
+后生	heu4 thang1	hɛu⁵³ θaŋ³³⁵	青年男子（未婚的）	
+妹儿	moi4 r	mɔi⁵³ ṇ⁰	青年女子（未婚的）	
+新娘公	thin1 nzong2 gung1	θin³³⁵ ȵɔŋ¹³ kuŋ³³⁵	新郎	
+新娘儿	thin1 nzong2 r	θin³³⁵ ȵɔŋ¹³ ŋ̇⁰	新娘儿	
+情人	cin2 nzin2	tsʰin¹³ ȵin¹³	情人	
+媒人	moi2 nzin2	mɔi¹³ ȵin¹³	媒人	
+百媒婆	bak1 moi2 po2	pak²² mɔi¹³ pʰɔ¹³		
+寡牯佬	ga3 gu3 lau3	ka²¹ ku²¹ lau²¹	单身汉	
+阿僬儿	qa1 ziau3 r	a³³⁵ tsiau²¹ ŋ̇⁰	婴儿	
+捡妹	giam3 moi4	kiam²¹ mɔi⁵³	养女	
+双生崽	thung1 thang1 ze3	θuŋ³³⁵ θaŋ³³⁵ tsɛ²¹	双生子	
+双生妹	thung1 thang1 moi4	θuŋ³³⁵ θaŋ³³⁵ mɔi⁵³		
+野崽	ja1 ze3	ia³³⁵ tsɛ²¹	私生子	
+寡母婆	ga3 mu1 po2	ka²¹ mu³³⁵ pʰɔ¹³	寡妇	
+孤寒崽	gu1 hon2 ze3	ku³³⁵ hɔn¹³ tsɛ²¹	孤儿	
+邻居	lin2 gi1	lin¹³ ki³³⁵	邻居	
+医师	ji1 thw1	i³³⁵ θɿ³³⁵	医生	
+先生	then1 thang1	θɛn³³⁵ θaŋ³³⁵	先生	
+校长	gau3 zong3	kau²¹ tsɔŋ²¹	校长	
+老师	lau3 thw1	lau²¹ θɿ³³⁵	老师	
+学生	hok2 thang1	hɔk⁵⁵ θaŋ³³⁵	学生	
+师傅	thw1 fu4	θɿ³³⁵ fu⁵³	师傅	
+徒弟	tu2 ti4	tʰu¹³ tʰi⁵³	徒弟	
+恩人	qen1 nzin2	ɛn³³⁵ ȵin¹³	恩人	
+仇人	siu2 nzin2	siu¹³ ȵin¹³	仇人	
+熟人	suk2 nzin2	suk⁵⁵ ȵin¹³	熟人	
+朋友	pen2 jiu1	pʰɛn¹³ iu³³⁵	朋友	
+敌人	tit2 nzin2	tʰit⁵⁵ ȵin¹³	敌人	
+长工	cong2 gung1	tsʰɔŋ¹³ kuŋ³³⁵	长工	
+短工	don3 gung1	tɔn²¹ kuŋ³³⁵	短工	
+雇农	gu4 nung2	ku⁵³ nuŋ¹³	雇农	
+贫农	pin2 nung2	pʰin¹³ nuŋ¹³	贫农	
+奴隶	nu2 ti4	nu¹³ tʰi⁵³	奴隶	
+地主	ti4 zu3	tʰi⁵³ tsu²¹	地主	
+匠人	thiong4 nzin2	θiɔŋ⁵³ ȵin¹³	匠人	
+木工佬	muk1 gung1 lau3	muk²² kuŋ³³⁵ lau²¹	木匠	
+银匠	nzun2 thiong4	ȵun¹³ θiɔŋ⁵³	银匠	
+石匠	sak2 thiong4	sak⁵⁵ θiɔŋ⁵³	石匠	
+打铁佬	da3 tet1 lau3	ta²¹ tʰɛt²² lau²¹	铁匠	
+补镬佬	bu3 vok2 lau3	pu²¹ vɔk⁵⁵ lau²¹	补锅匠	
+做先礼嘅人	zo4 then1 li1 ge3 nzin2	tsɔ⁵³ θɛn³³⁵ li³³⁵ kɛ²¹ ȵin¹³	商人	
+厨师	cu2 thw1	tsʰu¹³ θɿ³³⁵	厨师	
+厨手	cu2 siu3	tsʰu¹³ siu²¹		
+劏猪佬	tong1 zu1 lau3	tʰɔŋ³³⁵ tsu³³⁵ lau²¹	屠夫	
+屠坊佬	tu2 fong2 lau3	tʰu¹³ fɔŋ¹³ lau²¹		
+歌手	go1 siu3	kɔ³³⁵ siu²¹	歌手	
+猎人	liap2 nzin2	liap⁵⁵ ȵin¹³	猎人	
+掌牛阿僬儿	zong3 nziu2 qa1 ziau3 r	tsɔŋ²¹ ȵiu¹³ a³³⁵ tsiau²¹ ŋ̇⁰	牧童	
+乞儿佬	hat1 r lau3	hat²² ŋ̇⁰ lau²¹	乞丐	
+问食佬	mun4 sit2 lau3	mun⁵³ sit⁵³ lau²¹		
+闲佬	han1 lau3	han³³⁵ lau²¹		
+跛脚佬	bai1 giok1 lau3	pai³³⁵ kiɔk²² lau²¹	跛子	
+哑佬	qa3 lau3	a²¹ lau²¹	哑巴	
+盲眼佬	mang2 ngan3 lau3	maŋ¹³ ŋan²¹ lau²¹	瞎子	
+箍腰佬儿	keu1 jau1 lau3 r	kʰɛu³³⁵ iau³³⁵ lau²¹ ŋ̇⁰	驼子	年纪较大的
+耳聋佬	nzi3 lung1 lau3	ȵi²¹ luŋ³³⁵ lau²¹	聋子	
+傻佬	so2 lau3	sɔ¹³ lau²¹	傻子	
+三八货	tham1 bat1 fo4	θam³³⁵ pat²² fɔ⁵³		
+花面龟	fa1 men4 gui1	fa³³⁵ mɛn⁵³ kui³³⁵	麻子	
+发癫佬	bot1 den1 lau3	pɔt²² tɛn³³⁵ lau²¹	疯子	
+发癫嫲	bot1 den1 ma2	pɔt²² tɛn³³⁵ ma¹³	疯女	
+好人	hau3 nzin2	hau²¹ ȵin¹³	好人	
+坏人	fai4 nzin2	fai⁵³ ȵin¹³	坏人	
+犯人	fan4 nzin2	fan⁵³ ȵin¹³	犯人	
+鬼公	gui3 gung1	kui²¹ kuŋ³³⁵	鬼师（巫师）	
+鬼婆	gui3 po2	kui²¹ pʰɔ¹³	巫婆	
+仙婆	then1 po2	θɛn³³⁵ pʰɔ¹³		
+道佬儿	tau4 lau3 r	tʰau⁵³ lau²¹ ŋ̇⁰	道士（道公）	
+吹笛佬	cui1 tak2 lau3	tsʰui³³⁵ tʰak⁵⁵ lau²¹		吹唢呐的人
+土匪头	tu3 fui1 teu2	tʰu²¹ fui³³⁵ tʰɛu¹³	匪首	
+土匪	tu3 fui1	tʰu²¹ fui³³⁵	土匪	
+贼佬	cet2 lau3	tsʰɛt⁵⁵ lau²¹	强盗	
+白拈	pak2 nzam1	pʰak⁵⁵ ȵam³³⁵		集市以镊子偷钱的人
+撮人佬	cot1 nzin2 lau3	tsʰɔt²² ȵin¹³ lau²¹	骗子	
+财主佬	coi2 zu3 lau3	tsʰɔi¹³ tsu²¹ lau²¹	富翁	
+皇帝	vong2 di4	vɔŋ¹³ ti⁵³	皇帝	
+主席	zu3 cit2	tsu²¹ tsʰit⁵⁵	主席	
+总理	zung3 li1	tsuŋ²¹ li³³⁵	总理	
+部长	pu4 zong3	pʰu⁵³ tsɔŋ²¹	部长	
+省长	then3 zong3	θɛn²¹ tsɔŋ²¹	省长	
+书记	su1 gi4	su³³⁵ ki⁵³	书记	
+县长	jen4 zong3	iɛn⁵³ tsɔŋ²¹	县长	
+区长	ki1 zong3	kʰi³³⁵ tsɔŋ²¹	区长	
+乡长	song1 zong3	sɔŋ³³⁵ tsɔŋ²¹	乡长	
+社长	sa1 zong3	sa³³⁵ tsɔŋ²¹	社长	
+社员	sa1 jen2	sa³³⁵ iɛn¹³	社员	
+党员	dong3 jen2	tɔŋ²¹ iɛn¹³	党员	
+团员	ton2 jen2	tʰɔn¹³ iɛn¹³	团员	
+同志	tung2 zi4	tʰuŋ¹³ tsi⁵³	同志	
+干部	gon4 pu4	kɔn⁵³ pʰu⁵³	干部	
+当事人	dong1 thw4 nzin2	tɔŋ³³⁵ θɿ⁵³ ȵin¹³		
+群众	kiun2 zung4	kʰiun¹³ tsuŋ⁵³	群众	
+百姓	bak1 thiang4	pak²² θiaŋ⁵³	百姓	
+人民	nzin2 min2	ȵin¹³ min¹³	人民	
+工人	gung1 nzin2	kuŋ³³⁵ ȵin¹³	工人	
+农民	nung2 min2	nuŋ¹³ min¹³	农民	
+代表	toi4 biau3	tʰɔi⁵³ piau²¹	代表	
+模范	mu1 fan4	mu³³⁵ fan⁵³	模范	
+英雄	jin1 sung2	in³³⁵ suŋ¹³	英雄	
+屋夸	quk1 ka1	uk²² kʰa³³⁵	家	
+间巷	gan1 hong4	kan³³⁵ hɔŋ⁵³	房间	
+正间	zin4 gan1	tsin⁵³ kan³³⁵		
+学校	hok2 gau3	hɔk⁵⁵ kau²¹	学校	
+书房	su1 fong2	su³³⁵ fɔŋ¹³		
+礼堂	li1 tong2	li³³⁵ tʰɔŋ¹³	礼堂	
+课堂	ko4 tong2	kʰɔ⁵³ tʰɔŋ¹³	课堂	
+教室	gau4 sit1	kau⁵³ sit²²		
+办公室	pan4 gung1 sit1	pʰan⁵³ kuŋ³³⁵ sit²²	办公室	
+办公厅	pan4 gung1 tang1	pʰan⁵³ kuŋ³³⁵ tʰaŋ³³⁵		
+商店	song1 diam4	sɔŋ³³⁵ tiam⁵³	商店	
+铺头儿	pu4 teu2 r	pʰu⁵³ tʰɛu¹³ ŋ̇⁰		
+旅社	li1 sa1	li³³⁵ sa³³⁵	旅店	
+幼儿园	jiu4 ji2 jen2	iu⁵³ i¹³ iɛn¹³	托儿所	
+监牢	gam1 lau2	kam³³⁵ lau¹³	监狱	
+灶下	zau4 ha1	tsau⁵³ ha³³⁵	厨房	
+灶头	zau4 teu2	tsau⁵³ tʰɛu¹³	灶	
+灶门	zau4 mun2	tsau⁵³ mun¹³	灶口	
+灶眼	zau4 ngan3	tsau⁵³ ŋan²¹	灶眼	
+烟通	jen1 tung1	iɛn³³⁵ tʰuŋ³³⁵	烟囱	
+草屋	cau3 quk1	tsʰau²¹ uk²²	茅屋	
+粪缸	bun4 gong1	pun⁵³ kɔŋ³³⁵	厕所	
+灰屋	foi1 quk1	fɔi³³⁵ uk²²		
+粮食	liong2 sit2	liɔŋ¹³ sit⁵⁵	粮食	
+禾埕	vo2 tang2	vɔ¹³ tʰaŋ¹³	晒谷场	
+菜园	coi4 jen2	tsʰɔi⁵³ iɛn¹³	菜园	
+牛栏	nziu2 lan2	ȵiu¹³ lan¹³	牛圈	
+猪栏	zu1 lan2	tsu³³⁵ lan¹³	猪圈	
+鸡置	gai1 zi4	kai³³⁵ tsi⁵³	鸡圈（鸡埘）	
+鸡窦	gai1 deu4	kai³³⁵ tɛu⁵³	鸡窝	
+鸡冚	gai1 kem2	kai³³⁵ kʰɛm¹³	鸡罩子	
+雕儿窦	diau1 r deu4	tiau³³⁵ ŋ̇⁰ tɛu⁵³	鸟窝	
+蜜蜂笼	met2 fung1 lung2	mɛt⁵⁵ fuŋ³³⁵ luŋ¹³	蜂房	
+黄蜂窦	vong2 fung1 deu4	vɔŋ¹³ fuŋ³³⁵ tɛu⁵³		
+蚁公窦	ni1 gung1 deu4	ni³³⁵ kuŋ³³⁵ tɛu⁵³	蚂蚁窝	
+猪搚	zu1 lep1	tsu³³⁵ lɛp²²	猪笼	
+鸡搚	gai1 lep1	kai³³⁵ lɛp²²	鸡笼	
+雕儿笼	diau1 r lung2	tiau³³⁵ ŋ̇⁰ luŋ¹³	鸟笼	
+屋檐	quk1 jam2	uk²² iam¹³	屋檐	
+檐鸡	jam2 gai1	iam¹³ kai³³⁵		
+屋背	quk1 boi4	uk²² pɔi⁵³	屋背	
+屋栋顶	quk1 dung4 dang3	uk²² tuŋ⁵³ taŋ²¹	屋脊	
+作栋	zok1 dung4	tsɔk²² tuŋ⁵³		中间堆放的一列瓦
+大梁	tai4 liong2	tʰai⁵³ liɔŋ¹³		
+二梁	nzi4 liong2	ȵi⁵³ liɔŋ¹³		
+桁条	hang2 tiau2	haŋ¹³ tʰiau¹³	檩条	
+桷子	gok1 zw3	kɔk²² tsɿ²¹	椽子	
+围园	vui2 jen2	vui¹³ iɛn¹³	栅栏	
+模板	mu1 ban3	mu³³⁵ pan²¹	楼板	
+楼梯	leu2 toi1	lɛu¹³ tʰɔi³³⁵	楼梯	
+门鬼儿	mun2 gui3 r	mun¹³ kui²¹ ŋ̇⁰	门扣	
+门闩	mun2 con1	mun¹³ tsʰɔn³³⁵	门闩	
+门闩棍	mun2 con1 gun4	mun¹³ tsʰɔn³³⁵ kun⁵³		
+门槛	mun2 kiam1	mun¹³ kʰiam³³⁵	门槛	
+门脚	mun2 giok1	mun¹³ kiɔk²²		
+门头板	mun2 teu2 ban3	mun¹³ tʰɛu¹³ pan²¹		
+门蹄	mun2 tai2	mun¹³ tʰai¹³		
+门脚窿	mun2 giok1 lung1	mun¹³ kiɔk²² luŋ³³⁵		
+门瓜	mun2 ga1	mun¹³ ka³³⁵		
+门托顶	mun2 tok1 dang3	mun¹³ tʰɔk²² taŋ²¹		
+天井	ten1 ziang3	tʰɛn³³⁵ tsiaŋ²¹		
+门罅	mun2 la4	mun¹³ la⁵³	门缝	
+门板	mun2 ban3	mun¹³ pan²¹	门板	
+后门	heu4 mun4	hɛu⁵³ mun⁵³	后门	
+光窗	gong1 cung1	kɔŋ³³⁵ tsʰuŋ³³⁵	窗户	
+石灰	sak2 foi1	sak⁵⁵ fɔi³³⁵	石灰	
+火砖窑	fo3 zon1 jau2	fɔ²¹ tsɔn³³⁵ iau¹³	窑（砖窑）	
+树板墙	su4 ban3 thiong2	su⁵³ pan²¹ θiɔŋ¹³	木板墙	
+壁钉	biak1 dang1	piak²¹ taŋ³³⁵		
+泥墙	nai2 thiong2	nai¹³ θiɔŋ¹³	土墙	
+土坯	tu3 poi1	tʰu²¹ pʰɔi³³⁵	土坯	
+砖坯	zon1 poi1	tsɔn³³⁵ pʰɔi³³⁵	砖坯	
+瓦光	nga3 gong1	ŋa²¹ kɔŋ³³⁵	亮瓦	
+琉璃瓦	liu2 li2 nga3	liu¹³ li¹³ ŋa²¹	琉璃瓦	
+阳瓦	jong2 nga3	iɔŋ¹³ ŋa²¹	船瓦（朝上放的）	
+阴瓦	jim1 nga3	im³³⁵ ŋa²¹		朝下放的
+瓦槽	nga3 cau2	ŋa²¹ tsʰau¹³	瓦槽	
+检漏	giam3 leu4	kiam²¹ lɛu⁵³	检漏	
+灰尘	foi1 cin2	fɔi³³⁵ tsʰin¹³	灰尘	
+烂湴	lan4 pang4	lan⁵³ pʰaŋ⁵³	烂泥	
+塘泥	tong2 nai2	tʰɔŋ¹³ nai¹³	塘泥	
+火水	fo3 sui3	fɔ²¹ sui²¹	火油	
+汽油	si4 jiu2	si⁵³ iu¹³	汽油	
+沥青	lit2 ciang1	lit⁵⁵ tsʰiaŋ³³⁵	沥青	
+生石灰	thang1 sak2 foi1	θaŋ³³⁵ sak⁵⁵ fɔi³³⁵	生石灰（刚出窑的石灰）	
+石灰头	sak2 foi1 teu2	sak⁵⁵ fɔi³³⁵ tʰɛu¹³	石灰头（未烧透的石灰）	
+石灰蓬	sak2 foi1 pung1	sak⁵⁵ fɔi³³⁵ pʰuŋ³³⁵	熟石灰	
+石灰膏	sak2 foi1 gau1	sak⁵⁵ fɔi³³⁵ kau³³⁵	石灰膏	
+石灰窝	sak2 foi1 vo1	sak⁵⁵ fɔi³³⁵ vɔ³³⁵	石灰池	
+石灰窑	sak2 foi1 jau2	sak⁵⁵ fɔi³³⁵ iau¹³	石灰窑	
+装窑	zong1 jau2	tsɔŋ³³⁵ iau¹³	装窑	
+烧窑	sau1 jau2	sau³³⁵ iau¹³	烧窑	
+出窑	cut1 jau2	tsʰut²² iau¹³	出窑	
+铁路	tet1 lu4	tʰɛt²² lu⁵³	铁路	
+车路	ca1 lu4	tsʰa³³⁵ lu⁵³	公路	
+公路	gung1 lu4	kuŋ³³⁵ lu⁵³		
+岔路	ca4 lu4	tsʰa⁵³ lu⁵³	岔路	
+火车	fo3 ca1	fɔ²¹ tsʰa³³⁵	火车	
+汽车	si4 ca1	si⁵³ tsʰa³³⁵	汽车	
+单车	dan1 ca1	tan³³⁵ tsʰa³³⁵	自行车	
+牛车	nziu2 ca1	ȵiu¹³ tsʰa³³⁵	牛车	
+木车	muk1 ca1	muk²² tsʰa³³⁵		
+斗车	deu3 ca1	tɛu²¹ tsʰa³³⁵		
+车灵	ca1 lin2	tsʰa³³⁵ lin¹³	轮子	
+车髀	ca1 bi3	tsʰa³³⁵ pi²¹	车辕	
+木轮心	muk1 lun2 thim1	muk²² lun¹³ θim³³⁵	车辐（连接车辋和车毂的直条）	
+轴承	cuk2 sin2	tsʰuk⁵⁵ sin¹³	车轴	
+轮儿	leng1 r	lɛŋ³³⁵ ŋ̇⁰	车辋（车轮周围的框子）	
+沙杯	tha1 bui1	θa³³⁵ pui³³⁵	车毂	
+竹排	zuk1 pai2	tsuk²² pʰai¹³	筏子	
+木排	muk1 pai2	muk²² pʰai¹³		
+船蓬	son2 pung2	sɔn¹³ pʰuŋ¹³	船蓬	
+船桨	son2 ziong3	sɔn¹³ tsiɔŋ²¹	船桨	
+船篙	zuk1 gau1	tsuk²² kau³³⁵	船篙（撑船的竹筒）	
+飞机	fui1 gi1	fui³³⁵ ki³³⁵	飞机	
+城市	sang2 si1	saŋ¹³ si³³⁵	城市	
+城墙	sang2 thiong2	saŋ¹³ θiɔŋ¹³	城墙	
+壕沟	hau2 geu1	hau¹³ kɛu³³⁵	壕沟	
+城肚	sang2 du3	saŋ¹³ tu²¹	城内	
+城外	sang2 ngoi4	saŋ¹³ ŋɔi⁵³	城外	
+城门	sang2 mun2	saŋ¹³ mun¹³	城门	
+巷间儿	hong4 gan4 r	hɔŋ⁵³ kan⁵³ ṇ⁰	小巷子	
+乡村	song1 cun1	sɔŋ³³⁵ tsʰun³³⁵	乡村	
+大路	tai4 lu4	tʰai⁵³ lu⁵³	大路	
+泥路	nai2 lu4	nai¹³ lu⁵³	土路	
+石儿路	sak2 r lu4	sak⁵³ ŋ̇⁰ lu⁵³	石子路	
+柏油路	pak1 jiu2 lu4	pʰak²² iu¹³ lu⁵³	柏油路	
+水泥路	sui3 nai2 lu4	sui²¹ nai¹³ lu⁵³	水泥路	
+路唇边	lu4 sun2 ben1	lu⁵³ sun¹³ pɛn³³⁵	路边	
+大路唇	tai4 lu4 sun2	tʰai⁵³ lu⁵³ sun¹³		
+小路	thiau3 lu4	θiau²¹ lu⁵³	小路	
+牛梯路	nziu2 toi1 lu4	ȵiu¹³ tʰɔi³³⁵ lu⁵³	牛路（乡村里牛踩出的路）	
+铁轨	tet1 gui3	tʰɛt²² kui²¹	铁轨	
+火车站	fo3 ca1 cam4	fɔ²¹ tsʰa³³⁵ tsʰam⁵³	火车站	
+汽车站	si4 ca1 cam4	si⁵³ tsʰa³³⁵ tsʰam⁵³	汽车站	
+客车	hak1 ca1	hak²² tsʰa³³⁵	客车	
+货车	fo4 ca1	fɔ⁵³ tsʰa³³⁵	货车	
+公共汽车	gung1 kiung4 si4 ca1	kuŋ³³⁵ kʰiuŋ⁵³ si⁵³ tsʰa³³⁵	公共汽车	
+出租车	cut1 zw1 ca1	tsʰut²² tsɿ³³⁵ tsʰa³³⁵	出租车	
+小轿车	thiau3 kiau4 ca1	θiau²¹ kʰiau⁵³ tsʰa³³⁵	小轿车	
+消防车	thiau1 fong2 ca1	θiau³³⁵ fɔŋ¹³ tsʰa³³⁵	消防车	
+救护车	giu4 fu4 ca1	kiu⁵³ fu⁵³ tsʰa³³⁵	救护车	
+摩托车	mo1 tok1 ca1	mɔ³³⁵ tʰɔk²² tsʰa³³⁵	摩托车	
+三脚鸡	tham1 giok1 gai1	θam³³⁵ kiɔk²² kai³³⁵	三轮车	
+大车	tai4 ca1	tʰai⁵³ tsʰa³³⁵	大车	
+板车	ban3 ca1	pan²¹ tsʰa³³⁵	板车	
+鸡公车	gai1 gung1 ca1	kai³³⁵ kuŋ³³⁵ tsʰa³³⁵		独轮车
+院子	jen4 zw3	iɛn⁵³ tsɿ²¹	院子	
+围墙	vui2 thiong2	vui¹³ θiɔŋ¹³	院墙	
+横屋	vang2 quk1	vaŋ¹³ uk²²	厢房	
+客厅	hak1 tang1	hak²² tʰaŋ³³⁵	客厅	
+平房	pin2 fong2	pʰin¹³ fɔŋ¹³	平房	
+楼上	leu2 song4	lɛu¹³ sɔŋ⁵³	楼上	
+楼下	leu2 ha4	lɛu¹³ ha⁵³	楼下	
+楼梯底	leu2 toi1 dai3	lɛu¹³ tʰɔi³³⁵ tai²¹	楼梯下	
+阳台	jong2 toi2	iɔŋ¹³ tʰɔi¹³	阳台	
+屋顶	quk1 dang3	uk²² taŋ²¹	屋顶	
+横梁	vang2 liong2	vaŋ¹³ liɔŋ¹³	横梁	
+跳首	tiau4 siu3	tʰiau⁵³ siu²¹		
+仙桥	then1 kiau2	θɛn³³⁵ kʰiau¹³		
+镜屏	giang4 pin2	kiaŋ⁵³ pʰin¹³		
+棚顶	pang2 dang3	pʰaŋ¹³ taŋ²¹		
+二架棚	nzi4 ga4 pang2	ȵi⁵³ ka⁵³ pʰaŋ¹³		
+瓦镜	nga3 giang4	ŋa²¹ kiaŋ⁵³		
+狗窦	geu3 loi4	kɛu²¹ lɔi⁵³		大门旁的狗洞
+拖窿	to1 lung4	tʰɔ³³⁵ luŋ⁵³		
+凹墿	ngap1 dok1	ŋap²² tɔk²²	台阶儿	
+马蹄凹	ma1 tai2 ngap1	ma³³⁵ tʰai¹³ ŋap²²		
+天花板	ten1 fa1 ban3	tʰɛn³³⁵ fa³³⁵ pan²¹	天花板	
+走廊	zeu3 long2	tsɛu²¹ lɔŋ¹³	走廊	
+火炉	fo3 lu2	fɔ²¹ lu¹³	火炉	
+私塾	thw1 suk2	θɿ³³⁵ suk⁵⁵	私塾	
+禾寮	vo2 liau2	vɔ¹³ liau¹³		
+牛寮	nziu2 liau2	ȵiu¹³ liau¹³		
+茅苓屋	mau2 lem1 quk1	mau¹³ lɛm³³⁵ uk²²		
+单衫	dan1 tham1	tan³³⁵ θam³³⁵	单衣	
+棉衫	men2 tham1	mɛn¹³ θam³³⁵	棉衣	
+冷褂	lang1 ga4	laŋ³³⁵ ka⁵³		
+褂儿	gan4 r	kan⁵³ ṇ⁰	背心（衣服）	
+蓑衣	tho1 ji1	θɔ³³⁵ i³³⁵	蓑衣	
+衫领	tham1 liang1	θam³³⁵ liaŋ³³⁵	衣领	
+大襟衫	tai4 kim1 tham1	tʰai⁵³ kʰim³³⁵ θam³³⁵	大襟	
+细襟衫	the4 kim1 tham1	θɛ⁵³ kʰim³³⁵ θam³³⁵	小襟	
+衫袖	tham1 ciu4	θam³³⁵ tsʰiu⁵³	袖子	
+纽扣	neu3 keu4	nɛu²¹ kʰɛu⁵³	扣子（衣上的）	
+衫纽	tham1 neu3	θam³³⁵ nɛu²¹		
+骨纽	gut1 neu3	kut²² nɛu²¹		
+衫袋	tham1 toi4	θam³³⁵ tʰɔi⁵³	袋子（衣袋）	
+衫骨	tham1 gut1	θam³³⁵ kut²²	衣缝儿	
+大裤	tai4 fu4	tʰai⁵³ fu⁵³	裤子	
+裤头	fu4 teu2	fu⁵³ tʰɛu¹³	裤腰	
+裤欜	fu4 nong4	fu⁵³ nɔŋ⁵³	裤裆	
+裤筒	fu4 tung2	fu⁵³ tʰuŋ¹³	裤管（裤筒）	
+裤脚	fu4 giok1	fu⁵³ kiɔk²²	裤脚	
+裤榤	fu4 kak2	fu⁵³ kʰak⁵⁵	短裤（外裤，不过膝的）	
+内裤	nui4 fu4	nui⁵³ fu⁵³	裤衩（内裤）	
+开欜裤	hoi1 nong4 fu4	hɔi³³⁵ nɔŋ⁵³ fu⁵³	开裆裤	
+口水瓜	heu3 sui3 ga1	hɛu²¹ sui²¹ ka³³⁵		
+围裙	vui2 kiun2	vui¹³ kʰiun¹³	围裙	
+裤带	fu4 dai4	fu⁵³ tai⁵³	裤带	
+腰带	jau1 dai4	iau³³⁵ tai⁵³	腰带	
+皮带	pi2 dai4	pʰi¹³ tai⁵³		
+缠脚	cen2 giok1	tsʰɛn¹³ kiɔk²²	裹腿	
+补拿	bu3 na1	pu²¹ na³³⁵	补钉	
+胶鞋	gau1 hai2	kau³³⁵ hai¹³	胶鞋	
+草鞋	cau3 hai2	tsʰau²¹ hai¹³	草鞋	
+凉鞋	liong2 hai2	liɔŋ¹³ hai¹³	凉鞋	
+木屐	muk1 kiap2	muk²² kʰiap⁵⁵	木板鞋	
+鞋样	hai2 jong4	hai¹³ iɔŋ⁵³	鞋样	
+鞋面	hai2 men4	hai¹³ mɛn⁵³	鞋帮（斜面）	
+鞋底	hai2 dai3	hai¹³ tai²¹	鞋底	
+鞋模	hai2 mu1	hai¹³ mu³³⁵	鞋楦子	
+鞋踭	hai2 zang1	hai¹³ tsaŋ³³⁵	鞋后跟	
+手袜	siu3 mat1	siu²¹ mat²²	手套	
+花布	fa1 bu4	fa³³⁵ pu⁵³	花布	
+土布	tu3 bu4	tʰu²¹ pu⁵³	土布	
+斜面布	cia2 men4 bu4	tsʰia¹³ mɛn⁵³ pu⁵³	斜纹布	
+绸儿布	ciu2 r bu4	tsʰiu¹³ ŋ̇⁰ pu⁵³	绸子	
+花边	fa1 ben1	fa³³⁵ pɛn³³⁵	花边	
+麻布	ma2 bu4	ma¹³ pu⁵³	麻布	
+单被	dan1 pi1	tan³³⁵ pʰi³³⁵		
+棉被	men2 pi1	mɛn¹³ pʰi³³⁵	棉被	
+被面	pi1 men4	pʰi³³⁵ mɛn⁵³	被面	
+被套	pi1 tau4	pʰi³³⁵ tʰau⁵³	被里（被单）	
+手巾被	siu3 gin1 pi1	siu²¹ kin³³⁵ pʰi³³⁵		
+床单	cong2 dan1	tsʰɔŋ¹³ tan³³⁵	床单	
+枕头	zim3 teu2	tsim²¹ tʰɛu¹³	枕头	
+眠帐	min1 zong4	min³³⁵ tsɔŋ⁵³	蚊帐	
+大笠嫲	tai4 lip1 ma2	tʰai⁵³ lip²² ma¹³	斗笠	
+笠嫲	lip1 ma2	lip²² ma¹³		
+草帽	cau3 mau4	tsʰau²¹ mau⁵³		
+头巾	teu2 gin1	tʰɛu¹³ kin³³⁵	头巾	
+包袱	bau1 fuk2	pau³³⁵ fuk⁵⁵	包袱	
+揹带	bi4 dai4	pi⁵³ tai⁵³	背带（背小孩用的）	
+首饰	siu3 sit1	siu²¹ sit²²	首饰	
+戒指儿	gai4 zing3 r	kai⁵³ tsiŋ²¹ ṇ⁰	戒指儿	
+发簪	fat1 zang1	fat²² tsaŋ³³⁵	簪子	
+手轭	siu3 qak1	siu²¹ ak²²	手镯	
+手表	siu3 biau1	siu²¹ piau³³⁵	手表	
+颈链	giang3 len4	kiaŋ²¹ lɛn⁵³		
+耳环	nzi3 van2	ȵi²¹ van¹³	耳环	
+长命锁	cong2 miang4 tho3	tsʰɔŋ¹³ miaŋ⁵³ θɔ²¹		
+银浸	nzun2 zim4	ȵun¹³ tsim⁵³		妇女头上的发簪
+唐装	tong2 zong1	tʰɔŋ¹³ tsɔŋ³³⁵	唐装	
+西装	thi1 zong1	θi³³⁵ tsɔŋ³³⁵	西装	
+旗袍	ki2 pau2	kʰi¹³ pʰau¹³	旗袍	
+大衣	tai4 ji1	tʰai⁵³ i³³⁵	大衣	
+衬衫	cun4 tham1	tsʰun⁵³ θam³³⁵	衬衫	
+文化衫	vun2 fa4 tham1	vun¹³ fa⁵³ θam³³⁵	文化衫	
+连衣裙	len2 ji1 kiun2	lɛn¹³ i³³⁵ kʰiun¹³	连衣裙	
+手袖	siu3 ciu4	siu²¹ tsʰiu⁵³	袖套	
+表袋	biau1 toi4	piau³³⁵ tʰɔi⁵³	表袋	
+拖鞋	to1 hai2	tʰɔ³³⁵ hai¹³	拖鞋	
+棉鞋	men2 hai2	mɛn¹³ hai¹³	棉鞋	
+皮鞋	pi2 hai2	pʰi¹³ hai¹³	皮鞋	
+解放鞋	gai3 fong4 hai2	kai²¹ fɔŋ⁵³ hai¹³	解放鞋	
+布鞋	bu4 hai2	pu⁵³ hai¹³	布鞋	
+挟鞋	giap2 hai2	kiap⁵⁵ hai¹³	人字拖	
+水鞋	sui3 hai2	sui²¹ hai¹³	雨鞋	
+鞋带	hai2 dai4	hai¹³ tai⁵³	鞋带	
+短袜	don3 mat1	tɔn²¹ mat²²	短袜	
+鸭舌帽	qap1 set2 mau4	ap²² sɛt⁵⁵ mau⁵³	鸭舌帽	
+帽掩	mau4 jam3	mau⁵³ iam²¹	帽檐	
+铜锁	tung2 tho3	tʰuŋ¹³ θɔ²¹	百家锁	
+扣针	keu4 zim1	kʰɛu⁵³ tsim³³⁵	别针	
+尿布	nzau4 bu4	ȵau⁵³ pu⁵³	尿布	
+手帕	siu3 pak1	siu²¹ pʰak²²	手绢	
+围巾	vui2 gin1	vui¹³ kin³³⁵	围巾	
+老花镜	lau3 fa1 giang4	lau²¹ fa³³⁵ kiaŋ⁵³	老花镜	
+太阳镜	tai4 jong2 giang4	tʰai⁵³ iɔŋ¹³ kiaŋ⁵³	太阳镜	
+放大镜	fong4 tai4 giang4	fɔŋ⁵³ tʰai⁵³ kiaŋ⁵³	放大镜	
+移遮骨	ji2 za1 gut1	i¹³ tsa³³⁵ kut²²	伞骨	
+移遮柄	ji2 za1 biang4	i¹³ tsa³³⁵ piaŋ⁵³	伞柄	
+水衣	sui3 ji1	sui²¹ i³³⁵	雨衣	
+电子表	ten4 zw3 biau1	tʰɛn⁵³ tsɿ²¹ piau³³⁵	电子表	
+海碗	hoi3 von3	hɔi²¹ vɔn²¹	大碗（海碗）	
+碗柜	von3 kui4	vɔn²¹ kʰui⁵³	碗柜	
+碗栈	von3 can4	vɔn²¹ tsʰan⁵³		
+箸筒	cu4 tung2	tsʰu⁵³ tʰuŋ¹³	筷筒（用竹筒或瓷做的）	
+饭匙	fan4 si2	fan⁵³ si¹³	饭勺子	
+饭勺	fan4 sok2	fan⁵³ sɔk⁵⁵	饭勺子	
+瓢羹	piau2 gang1	pʰiau¹³ kaŋ³³⁵	饭勺子	
+铜勺	tung2 sok2	tʰuŋ¹³ sɔk⁵⁵	粥勺子	
+镬头	vok2 teu2	vɔk⁵⁵ tʰɛu¹³	锅（炒菜）	
+蒲生	pu2 thang1	pʰu¹³ θaŋ³³⁵	鼎锅（煮饭的）	
+铝锅	li1 go1	li³³⁵ kɔ³³⁵	铝锅	
+砂锅	tha1 go1	θa³³⁵ kɔ³³⁵	砂锅	
+镬铲	vok2 can3	vɔk⁵⁵ tsʰan²¹	锅铲	
+铁圈	tet1 ken1	tʰɛt²² kʰɛn³³⁵	锅圈（垫锅用的）	
+锅架	go1 ga4	kɔ³³⁵ ka⁵³	锅架子	
+铁猫儿	tet1 miau4 r	tʰɛt²² miau⁵³ ŋ̇⁰	三角架（支锅用）	
+火钵	fo3 bat1	fɔ²¹ pat²²	火盆	
+火吹筒	fo3 cui1 tung2	fɔ²¹ tsʰui³³⁵ tʰuŋ¹³	吹火筒	
+灰趟	foi1 tong4	fɔi³³⁵ tʰɔŋ⁵³		清理灶里灰用的工具
+火甲	fo3 gap1	fɔ²¹ kap²²		烧火用
+柴劈	cai2 piak1	tsʰai¹³ pʰiak²²	劈柴（劈好的柴）	
+茶壶	ca2 fu2	tsʰa¹³ fu¹³	茶壶	
+茶罂	ca2 qang1	tsʰa¹³ aŋ³³⁵		
+钵头	bat1 teu2	pat²² tʰɛu¹³	钵	
+宾盘	bin1 pan2	pin³³⁵ pʰan¹³	盘子	
+盘儿	pan2 r	pʰan¹³ ṇ⁰		小盘子
+勺嫲	sok2 ma2	sɔk⁵⁵ ma¹³	瓢儿（水瓢）	
+酒饭罂	ziu3 fan4 qang1	tsiu²¹ fan⁵³ aŋ³³⁵	瓮（一种肚大口小的坛子）	
+罂煲	qang1 bau1	aŋ³³⁵ pau³³⁵		
+酒煲儿	ziu3 bau1 r	tsiu²¹ pau³³⁵ ŋ̇⁰		小酒罐
+三斤煲	tham1 gin1 bau1	θam³³⁵ kin³³⁵ pau³³⁵		
+油罂	jiu2 qang1	iu¹³ aŋ³³⁵		
+盐煲	jam2 bau1	iam¹³ pau³³⁵		
+双耳煲	thung1 nzi3 bau1	θuŋ³³⁵ ȵi²¹ pau³³⁵		
+㜣罂	nen4 qang1	nɛn⁵³ aŋ³³⁵	坛	
+水缸	sui3 gong1	sui²¹ kɔŋ³³⁵	水缸	
+饭甑	fan4 zen4	fan⁵³ tsɛn⁵³	甑子	
+蒸笼	zin1 lung2	tsin³³⁵ luŋ¹³		
+树盆	su4 pun2	su⁵³ pʰun¹³	木盆	
+面盆	men4 pun2	mɛn⁵³ pʰun¹³	脸盆	
+铜盆	tung2 pun2	tʰuŋ¹³ pʰun¹³		
+脚盆	giok1 pun2	kiɔk²² pʰun¹³		
+秧盆	jong1 pun2	iɔŋ³³⁵ pʰun¹³		
+桶箍	tung3 keu1	tʰuŋ²¹ kʰɛu³³⁵	箍儿（桶箍）	
+桶底	tung3 dai3	tʰuŋ²¹ tai²¹	底儿	
+桶督	tung3 duk1	tʰuŋ²¹ tuk²²		
+簸箕	boi4 gi1	pɔi⁵³ ki³³⁵	大簸箕	
+箩盖	lo2 goi4	lɔ¹³ kɔi⁵³		
+插箕	cap1 gi1	tsʰap²² ki³³⁵	筲箕（洗菜盛物用）	
+糠筛	hong1 thi1	hɔŋ³³⁵ θi³³⁵	筛子	
+米筛	mi3 thi1	mi²¹ θi³³⁵		
+谷筛	guk1 thi1	kuk²² θi³³⁵	筛子（大孔的）	
+箩斗	lo4 deu3	lɔ⁵³ tɛu²¹	箩斗（筛米粉等用）	
+禾坪	vo2 piang1	vɔ¹³ pʰiaŋ³³⁵	晒席（晒谷子等用）	
+树兜	su4 deu1	su⁵³ tɛu³³⁵	木槽（喂牲口用）	
+潲兜	thau4 deu1	θau⁵³ tɛu³³⁵	猪槽	
+猪兜	zu1 deu1	tsu³³⁵ tɛu³³⁵		
+石兜	sak2 deu1	sak⁵⁵ tɛu³³⁵	石槽（喂牲口用）	
+菜刀	coi4 dau1	tsʰɔi⁵³ tau³³⁵	菜刀	
+尖刀	ziam1 dau1	tsiam³³⁵ tau³³⁵	尖刀	
+剃头刀	tai4 teu2 dau1	tʰai⁵³ tʰɛu¹³ tau³³⁵	剃头刀	
+刀口	dau1 heu3	tau³³⁵ hɛu²¹	刀刃（刀口）	
+刀尖	dau1 ziam1	tau³³⁵ tsiam³³⁵	刀尖	
+刀尾	dau1 mui1	tau³³⁵ mui³³⁵		
+刀背	dau1 boi4	tau³³⁵ pɔi⁵³	刀背	
+刀鞘	dau1 thiau1	tau³³⁵ θiau³³⁵	刀鞘	
+刀柄	dau1 biang4	tau³³⁵ piaŋ⁵³	刀把（刀柄）	
+砧板	zen1 ban3	tsɛn³³⁵ pan²¹	砧板	
+书台	su1 toi2	su³³⁵ tʰɔi¹³		
+长凳	cong2 den4	tsʰɔŋ¹³ tɛn⁵³	长凳	
+马凳	ma1 den4	ma³³⁵ tɛn⁵³		
+墩头	dun1 teu2	tun³³⁵ tʰɛu¹³	木墩（作凳子用）	
+椅儿	jng3 r	iŋ²¹ ŋ̇⁰	椅子	
+竹凳	zuk1 den4	tsuk²² tɛn⁵³		
+竹椅儿	zuk1 jng3 r	tsuk²² iŋ²¹ ŋ̇⁰		
+树凳	su4 den4	su⁵³ tɛn⁵³		
+梁梯	liong2 toi1	liɔŋ¹³ tʰɔi³³⁵	梯子（能够移动的）	
+眠床	min2 cong2	min¹³ tsʰɔŋ¹³	床	
+大柜	tai4 kui4	tʰai⁵³ kʰui⁵³	柜子	
+柜儿	kui4 r	kʰui⁵³ ṇ⁰		
+拖斗	to1 deu3	tʰɔ³³⁵ tɛu²¹	抽屉	
+盒儿	hap2 r	hap⁵⁵ ṃ⁰	盒子	
+篮儿	lam2 r	lam¹³ ṃ⁰	提篮（小竹篮）	
+菜篮	coi4 lam2	tsʰɔi⁵³ lam¹³		
+竹筒	zuk1 tung2	tsuk²² tʰuŋ¹³	竹筒	
+米筒	mi2 tung2	mi¹³ tʰuŋ¹³	米筒	
+米升	mi3 sin1	mi²¹ sin³³⁵	米筒	
+扫把	thau4 ba3	θau⁵³ pa²¹	扫帚	
+竹扫把	zuk1 thau4 ba3	tsuk²² θau⁵³ pa²¹	竹扫帚	
+麻包	ma2 bau1	ma¹³ pau³³⁵	麻袋	
+眼镜	ngan3 giang4	ŋan²¹ kiaŋ⁵³	眼镜	
+玻璃	bo1 li1	pɔ³³⁵ li³³⁵	玻璃	
+手巾	siu3 gin1	siu²¹ kin³³⁵	毛巾	
+葵扇	kui2 sen4	kʰui¹³ sɛn⁵³		
+移遮	ji2 za1	i¹³ tsa³³⁵	伞	
+洋遮	jong2 za1	iɔŋ¹³ tsa³³⁵	伞	
+鞋扫	hai2 thau4	hai¹³ θau⁵³	刷子	
+衫扫	tham1 thau4	θam³³⁵ θau⁵³		
+麻线	ma2 then4	ma¹³ θɛn⁵³	麻线	
+丝线	thi1 then4	θi³³⁵ θɛn⁵³	丝线	
+带儿	dai4 r	tai⁵³ ṇ⁰	带子	
+剪刀	zen3 dau1	tsɛn²¹ tau³³⁵	剪子	
+棕索	zung1 thok1	tsuŋ³³⁵ θɔk²²	棕绳	
+黄麻索	vong2 ma2 thok1	vɔŋ¹³ ma¹³ θɔk²²	麻绳	
+打死结	da3 thi3 git1	ta²¹ θi²¹ kit²²	死结（死纥缝）	
+马蹄结	ma1 tai2 git1	ma³³⁵ tʰai¹³ kit²²	活结	
+烟筒	jen1 tung2	iɛn³³⁵ tʰuŋ¹³	烟斗（旱烟斗）	
+烟筒儿	jen1 tung2 r	iɛn³³⁵ tʰuŋ¹³ ŋ̇⁰		
+水烟筒	sui3 jen1 tung2	sui²¹ iɛn³³⁵ tʰuŋ¹³	水烟筒	
+烟袋	jen1 toi4	iɛn³³⁵ tʰɔi⁵³	烟袋	
+烟包	jen1 bau1	iɛn³³⁵ pau³³⁵		
+烟盒	jen1 hap2	iɛn³³⁵ hap⁵⁵		
+火充	fo3 cung1	fɔ²¹ tsʰuŋ³³⁵	火笼（烤火用）	
+火柴	fo3 cai2	fɔ²¹ tsʰai¹³	火柴	
+灯筒	den1 tung2	tɛn³³⁵ tʰuŋ¹³	灯筒	
+电灯	ten4 den1	tʰɛn⁵³ tɛn³³⁵	电灯	
+汽灯	si4 den1	si⁵³ tɛn³³⁵	汽灯	
+灯草	den1 cau3	tɛn³³⁵ tsʰau²¹	灯草	
+灯笼	den1 lung2	tɛn³³⁵ luŋ¹³	灯笼	
+灯罩	den1 zau4	tɛn³³⁵ tsau⁵³	灯罩	
+蜡烛	lap2 zuk1	lap⁵⁵ tsuk²²	蜡烛	
+黄腊	vong2 lap2	vɔŋ¹³ lap⁵⁵	黄腊	
+撑棍	cang4 gun4	tsʰaŋ⁵³ kun⁵³	拐杖	
+竹篙	zuk1 gau1	tsuk²² kau³³⁵	竹竿	
+秤星	cin4 thin1	tsʰin⁵³ θin³³⁵	秤星	
+秤砣	cin4 to2	tsʰin⁵³ tʰɔ¹³	秤锤（秤砣）	
+称盘	cin4 pan2	tsʰin⁵³ pʰan¹³	称盘	
+秤杆	cin4 gon3	tsʰin⁵³ kɔn²¹	秤杆	
+秤钩	cin4 geu1	tsʰin⁵³ kɛu³³⁵	秤钩	
+秤砣索	cin4 to2 thok1	tsʰin⁵³ tʰɔ¹³ θɔk²²	秤索	
+厘顶秤	li2 din3 cin4	li¹³ tin²¹ tsʰin⁵³	戥子	
+锁头	tho3 teu2	θɔ²¹ tʰɛu¹³	锁	
+锁匙	tho3 si2	θɔ²¹ si¹³	钥匙	
+酒汲	ziu3 gep1	tsiu²¹ kɛp²²	酒提子	
+油汲	jiu2 gep1	iu¹³ kɛp²²		
+漏斗	leu4 deu3	lɛu⁵³ tɛu²¹	漏斗	
+油漏	jiu2 leu4	iu¹³ lɛu⁵³		
+马鞍	ma1 qon1	ma³³⁵ ɔn³³⁵	鞍子（马鞍子）	
+马镫	ma1 den1	ma³³⁵ tɛn³³⁵	马镫	
+马索	ma1 thok1	ma³³⁵ θɔk²²	缰绳	
+马笼头	ma1 lung2 teu2	ma³³⁵ luŋ¹³ tʰɛu¹³	马衔（马嚼子）	
+牛嘴篓	nziu2 zoi4 lui1	ȵiu¹³ tsɔi⁵³ lui³³⁵	牛嘴笼	
+牛索	nziu2 thok1	ȵiu¹³ θɔk²²	牛绳（牛索）	
+牛鼻件	nziu2 pi4 ken4	ȵiu¹³ pʰi⁵³ kʰɛn⁵³	牛鼻环	
+办笼	pan4 lung2	pʰan⁵³ luŋ¹³	牛鼻索	
+牛轭	nziu2 qak1	ȵiu¹³ ak²²	牛轭	
+弓箭	giung1 zen4	kiuŋ³³⁵ tsɛn⁵³	弓	
+射箭	sa4 zen4	sa⁵³ tsɛn⁵³		
+射箭索	sa4 zen4 thok1	sa⁵³ tsɛn⁵³ θɔk²²	弓弦	
+红缨枪	fung2 jin1 ciong1	fuŋ¹³ in³³⁵ tsʰiɔŋ³³⁵	矛	
+白尾	pak2 mui1	pʰak⁵⁵ mui³³⁵	矛	
+马子	ma1 zw3	ma³³⁵ tsɿ²¹	子弹	
+火粉枪	fo3 fun3 ciong1	fɔ²¹ fun²¹ tsʰiɔŋ³³⁵	鸟枪（火药弹）	
+铁沙	tet1 tha1	tʰɛt²² θa³³⁵	铁沙（打猎用）	
+火涩	fo3 giap1	fɔ²¹ kiap²²	火帽（鸟枪发火用）	
+水桶	sui3 tung3	sui²¹ tʰuŋ²¹	水桶	
+饭桶	fan4 tung3	fan⁵³ tʰuŋ²¹	饭桶	
+潲桶	thau4 tung3	θau⁵³ tʰuŋ²¹	潲桶	
+屎桶	si3 tung3	si²¹ tʰuŋ²¹	屎桶	
+尿桶	nzau4 tung3	ȵau⁵³ tʰuŋ²¹	尿桶	
+箍桶	ku1 tung3	kʰu³³⁵ tʰuŋ²¹	箍桶	
+桶箍	tung3 ku1	tʰuŋ²¹ kʰu³³⁵	桶箍	
+胶桶	gau1 tung3	kau³³⁵ tʰuŋ²¹	胶桶	
+桶耳	tung3 nzi3	tʰuŋ²¹ ȵi²¹	桶耳	
+桶索	tung3 thok1	tʰuŋ²¹ θɔk²²	桶索	
+桶吊	tung3 diau4	tʰuŋ²¹ tiau⁵³		
+衫柜	tham1 kui4	θam³³⁵ kʰui⁵³	衣柜	
+书柜	su1 kui4	su³³⁵ kʰui⁵³	书柜	
+鞋柜	hai2 kui4	hai¹³ kʰui⁵³	鞋柜	
+保险柜	bau3 sam3 kui4	pau²¹ sam²¹ kʰui⁵³	保险柜	
+办公台	pan4 gung1 toi2	pʰan⁵³ kuŋ³³⁵ tʰɔi¹³	办公桌	
+八仙台	bat1 then1 toi2	pat²² θɛn³³⁵ tʰɔi¹³	八仙台	
+台盆	toi2 pun2	tʰɔi¹³ pʰun¹³		
+饭台	fan4 toi2	fan⁵³ tʰɔi¹³	饭桌	
+台布	toi2 bu4	tʰɔi¹³ pu⁵³	桌布	
+椅便	ji3 pen4	i²¹ pʰɛn⁵³	椅子背	
+高长凳	gau1 cong2 den4	kau³³⁵ tsʰɔŋ¹³ tɛn⁵³		
+矮长凳	qai3 cong2 den4	ai²¹ tsʰɔŋ¹³ tɛn⁵³		
+凳崽儿	den4 ze3 r	tɛn⁵³ tsɛ²¹ ṇ⁰	小板凳儿	
+床凳	cong2 den4	tsʰɔŋ¹³ tɛn⁵³	床凳（架床板用的长凳）	
+明床板	min2 cong2 ban3	min¹³ tsʰɔŋ¹³ pan²¹	铺板（床板）	
+明床栏	min2 cong2 lan1	min¹³ tsʰɔŋ¹³ lan³³⁵	床拼	
+架床	ga4 cong2	ka⁵³ tsʰɔŋ¹³	架床	
+沙发床	tha1 fat1 cong2	θa³³⁵ fat²² tsʰɔŋ¹³	沙发床	
+帐簾	zong4 liam2	tsɔŋ⁵³ liam¹³		
+眠帐竹	min1 zong4 zuk1	min³³⁵ tsɔŋ⁵³ tsuk²²	蚊帐杆	
+眠帐钩	min1 zong4 geu1	min³³⁵ tsɔŋ⁵³ kɛu³³⁵	蚊帐钩	
+垫被	tiam4 pi1	tʰiam⁵³ pʰi³³⁵	褥子（垫被）	
+草席	cau3 ciak2	tsʰau²¹ tsʰiak⁵⁵	草席	
+竹席	zuk1 ciak2	tsuk²² tsʰiak⁵⁵	竹席	
+枕套	zim3 tau4	tsim²¹ tʰau⁵³	枕套	
+枕头芯	zim3 teu2 thim1	tsim²¹ tʰɛu¹³ θim³³⁵	枕头芯	
+晒衫架	thai4 tham1 ga4	θai⁵³ θam³³⁵ ka⁵³	晾衣架	
+暖壶	non1 fu2	nɔn³³⁵ fu¹³	暖水瓶	
+茶煲	ca2 bau1	tsʰa¹³ pau³³⁵		
+茶箩	ca2 lo2	tsʰa¹³ lɔ¹³		旧时用于茶保温的用具
+火造棍	fo3 cau4 gun4	fɔ²¹ tsʰau⁵³ kun⁵³	通条（通炉子的）	
+锑锅	toi1 go1	tʰɔi³³⁵ kɔ³³⁵		铝锅
+锑锅盖	toi1 go1 goi4	tʰɔi³³⁵ kɔ³³⁵ kɔi⁵³	锅盖	
+镬盖	vok2 goi4	vɔk⁵⁵ kɔi⁵³		
+茶杯	ca2 bui1	tsʰa¹³ pui³³⁵	茶杯（瓷的带把儿的）	
+玻璃杯	bo1 li1 bui1	pɔ³³⁵ li³³⁵ pui³³⁵	玻璃杯	
+大宾盘	tai4 bin1 pan2	tʰai⁵³ pin³³⁵ pʰan¹³	大碟	
+味碟	mui4 tiap2	mui⁵³ tʰiap⁵⁵	味碟	
+酒杯	ziu3 bui1	tsiu²¹ pui³³⁵	酒杯	
+酒壶	ziu3 fu2	tsiu²¹ fu¹³	酒壶	
+酒罂	ziu3 qang1	tsiu²¹ aŋ³³⁵	酒坛子	
+油缸	jiu2 gong1	iu¹³ kɔŋ³³⁵		
+盐罂	jam2 qang1	iam¹³ aŋ³³⁵		
+盐缸	jam2 gong1	iam¹³ kɔŋ³³⁵		
+刀嫲	dau1 ma2	tau³³⁵ ma¹³		切菜刀
+劏猪刀	tong1 zu1 dau1	tʰɔŋ³³⁵ tsu³³⁵ tau³³⁵	杀猪刀	
+水果刀	sui3 go3 dau1	sui²¹ kɔ²¹ tau³³⁵	水果刀	
+刀儿	dau1 r	tau³³⁵ ŋ̇⁰	小刀	
+刀崽儿	dau1 zeng3 r	tau³³⁵ tsɛŋ²¹ ŋ̇⁰		
+锑桶	toi1 tung3	tʰɔi³³⁵ tʰuŋ²¹	锑桶（提水、洗澡用）	
+洗身桶	the3 sin1 tung3	θɛ²¹ sin³³⁵ tʰuŋ²¹		
+洗碗布	the3 von3 bu4	θɛ²¹ vɔn²¹ pu⁵³	洗碗布	
+草角	cau3 gok1	tsʰau²¹ kɔk²²		厨房内放柴火的地方
+火烘棚	fo3 vun4 pang2	fɔ²¹ vun⁵³ pʰaŋ¹³		厨房内灶台上方的搁架
+泥刀	nai2 dau1	nai¹³ tau³³⁵	瓦刀（砖刀）	
+趟批	tong4 pai1	tʰɔŋ⁵³ pʰai³³⁵	灰批	
+灰批	foi1 pai1	fɔi³³⁵ pʰai³³⁵		
+吊砣	diau4 to2	tiau⁵³ tʰɔ¹³	吊砣	
+胡须刀	fu2 thi1 dau1	fu¹³ θi³³⁵ tau³³⁵	胡须刀	
+飞剪	fui1 zen3	fui³³⁵ tsɛn²¹	推子（飞剪）	
+木梳	muk1 tho1	muk²² θɔ³³⁵	木梳	
+牛角梳	nziu2 gok1 tho1	ȵiu¹³ kɔk²² θɔ³³⁵	牛角梳	
+熨斗	tong4 deu3	tʰɔŋ⁵³ tɛu²¹	熨斗	
+衣车	ji1 ca1	i³³⁵ tsʰa³³⁵	缝纫机	
+洗面水	the3 men4 sui3	θɛ²¹ mɛn⁵³ sui²¹	洗脸水	
+洗身盆	the3 sin1 pun2	θɛ²¹ sin³³⁵ pʰun¹³	澡盆	
+香枧	song1 gan3	sɔŋ³³⁵ kan²¹	香皂	
+洗衫粉	the3 tham1 fun3	θɛ²¹ θam³³⁵ fun²¹	洗衣粉	
+火水灯	fo3 sui3 den1	fɔ²¹ sui²¹ tɛn³³⁵	煤油灯	
+马灯	ma1 den1	ma³³⁵ tɛn³³⁵		
+灯心	den1 thim1	tɛn³³⁵ θim³³⁵	灯心	
+手提包	siu3 ti2 bau1	siu²¹ tʰi¹³ pau³³⁵	手提包	
+钱包	cen2 bau1	tsʰɛn¹³ pau³³⁵	钱包	
+望远镜	mong4 jen3 giang4	mɔŋ⁵³ iɛn²¹ kiaŋ⁵³	望远镜	
+衣车针	ji1 ca1 zim1	i³³⁵ tsʰa³³⁵ tsim³³⁵	车针	
+针鼻	zim1 pi4	tsim³³⁵ pʰi⁵³	针鼻儿（针上引线的孔）	
+针尖	zim1 ziam1	tsim³³⁵ tsiam³³⁵	针尖	
+线头	then4 teu2	θɛn⁵³ tʰɛu¹³		
+耳挖	nzi3 vet1	ȵi²¹ vɛt²²	耳挖子	
+洗衫板	the3 tham1 ban3	θɛ²¹ θam³³⁵ pan²¹	洗衣板儿	
+纸扇	zi3 sen4	tsi²¹ sɛn⁵³	纸扇	
+大便纸	tai4 pen4 zi3	tʰai⁵³ pʰɛn⁵³ tsi²¹	手纸	
+犁壁	lai2 biak1	lai¹³ piak²²	犁镜（犁铧上方的弯板）	
+犁辕	lai2 jen2	lai¹³ iɛn¹³	犁弯	
+犁头	lai2 teu2	lai¹³ tʰɛu¹³	犁头	
+犁尾	lai2 mui1	lai¹³ mui³³⁵		
+犁办刀	lai2 pan4 dau1	lai¹³ pʰan⁵³ tau³³⁵		
+犁脚	lai2 giok1	lai¹³ kiɔk²²		
+牛藤	nziu2 ten2	ȵiu¹³ tʰɛn¹³		
+锹掰	ciau1 bai1	tsʰiau³³⁵ pai³³⁵	锹	
+谷耙	guk1 ka2	kuk²² kʰa¹³	谷耙	
+九齿耙	giu3 ci3 pa2	kiu²¹ tsʰi²¹ pʰa¹³	钉耙	
+趟耙	tong4 pa2	tʰɔŋ⁵³ pʰa¹³		收拢稻谷的工具
+趟儿	tong4 r	tʰɔŋ⁵³ ŋ̇⁰		
+大趟耙	tai4 tong4 pa2	tʰai⁵³ tʰɔŋ⁵³ pʰa¹³		
+手扶儿	siu3 fun2 r	siu²¹ fun¹³ ṇ⁰	拖拉机	
+手拖	siu3 to1	siu²¹ tʰɔ³³⁵	拖拉机	
+中拖	zung1 to1	tsuŋ³³⁵ tʰɔ³³⁵	拖拉机	
+锄头	co2 teu2	tsʰɔ¹³ tʰɛu¹³	锄头	
+齿锄	ci3 co2	tsʰi²¹ tsʰɔ¹³	齿锄	
+鎒儿	nap1 r	nap²² ṃ⁰		小锄子
+水车	sui3 ca1	sui²¹ tsʰa³³⁵	水车（靠水力转动的筒车）	
+光斗	gong1 deu3	kɔŋ³³⁵ tɛu²¹	戽斗	
+龙骨车	lung2 gut1 ca1	luŋ¹³ kut²² tsʰa³³⁵	水车（龙骨车）	
+潘桶	pan1 tung3	pʰan³³⁵ tʰuŋ²¹	打谷桶	
+辘轴	luk2 cuk2	luk⁵⁵ tsʰuk⁵⁵		平整水田的农具
+禾架	vo2 ga4	vɔ¹³ ka⁵³		
+担边	dam4 ben1	tam⁵³ pɛn³³⁵	扁担	
+粪箕	bun4 gi1	pun⁵³ ki³³⁵	粪箕	
+米箩	mi3 lo2	mi²¹ lɔ¹³		
+箩隔	lo2 gak1	lɔ¹³ kak²²		
+禾落	vo2 lok2	vɔ¹³ lɔk⁵⁵		挑禾用具
+草杠	cau3 gong4	tsʰau²¹ kɔŋ⁵³		
+风柜	fung1 kui4	fuŋ³³⁵ kʰui⁵³	风车（扇谷子用）	
+铡刀	cet1 dau1	tsʰɛt²² tau³³⁵	铡刀	
+柴刀	cai2 dau1	tsʰai¹³ tau³³⁵	柴刀	
+镰子	liam2 zw3	liam¹³ tsɿ²¹	镰刀	
+禾撩	vo2 liau1	vɔ¹³ liau³³⁵	禾叉（叉稻子等用）	
+石磨	sak2 mo4	sak⁵⁵ mɔ⁵³	磨（工具）	
+石碾	sak2 len4	sak⁵⁵ lɛn⁵³	碾子	
+碓杆	doi4 gon3	tɔi⁵³ kɔn²¹	碓杆	
+碓埳	doi4 ham3	tɔi⁵³ ham²¹	碓窝	
+舂埳	zung1 ham3	tsuŋ³³⁵ ham²¹	臼	
+舂埳棍	zung1 ham3 gun4	tsuŋ³³⁵ ham²¹ kun⁵³	木杵	
+纺棉车	piong1 men2 ca1	pʰiɔŋ³³⁵ mɛn¹³ tsʰa³³⁵	纺车	
+纺纱车	piong1 tha1 ca1	pʰiɔŋ³³⁵ θa³³⁵ tsʰa³³⁵		
+织布机	zit1 bu4 gi1	tsit²² pu⁵³ ki³³⁵	织布机	
+飙梭	biau1 tho1	piau³³⁵ θɔ³³⁵	梭子	
+繀筒	je4 tung2	iɛ⁵³ tʰuŋ¹³	卷纱的竹筒（放在梭子里）	
+繀鼓儿	je4 gun3 r	iɛ⁵³ kun²¹ ṇ⁰		竹筒上卷的纱线
+纱到	tha1 dau4	θa³³⁵ tau⁵³		织布卷纱用具
+冻线	dung4 then4	tuŋ⁵³ θɛn⁵³		织布的引线
+鱼叉	ngh2 ca1	ŋ̇¹³ tsʰa³³⁵	鱼叉	
+浮筒儿	feu2 tung2 r	fɛu¹³ tʰuŋ¹³ ŋ̇⁰	浮子（浮标）	
+三角叉	tham1 gok1 ca1	θam³³⁵ kɔk²² tsʰa³³⁵	叉子	
+钓鞭	diau4 bin1	tiau⁵³ pin³³⁵	钓鱼竿	
+钓钩	diau4 geu1	tiau⁵³ kɛu³³⁵	鱼钩	
+䉂儿	lui3 r	lui²¹ ṇ⁰	鱼篓	小
+鱼网	ngh2 mong3	ŋ̇¹³ mɔŋ²¹	鱼网（撒网）	
+拦江网	lan2 gong1 mong3	lan¹³ kɔŋ³³⁵ mɔŋ²¹	鱼网（长形）	
+花窿	fa1 lung1	fa³³⁵ luŋ³³⁵		
+河狗	ho2 geu3	hɔ¹³ kɛu²¹		口大
+虾格儿	ha2 gak2 r	ha¹³ kak⁵⁵ ŋ̇⁰		捞鱼虾的竹编工具
+扁笸	ben3 lap1	pɛn²¹ lap²²		扁形的竹织鱼笼
+䉂公	lui3 gung1	lui²¹ kuŋ³³⁵		鱼篓
+痴筒	ci1 tung2	tsʰi³³⁵ tʰuŋ¹³		竹筒放粘物，捕鸟工具
+树槌	su4 cui2	su⁵³ tsʰui¹³	大木锤（打桩用）	
+打夯	da3 hang1	ta²¹ haŋ³³⁵	砸夯	
+斧头	bu3 teu2	pu²¹ tʰɛu¹³	斧头	
+手斧儿	siu3 bun3 r	siu²¹ pun²¹ ṇ⁰		
+潜锹	ciam2 ciau1	tsʰiam¹³ tsʰiau³³⁵		挖淮山的小锄
+锯铗	gi4 giap2	ki⁵³ kiap⁵⁵		开锯路的工具
+钻儿	zon4 r	tsɔn⁵³ ṇ⁰	锥子	
+顶指儿	din3 zin3 r	tin²¹ tsin²¹ ṇ⁰		针线活用具
+锯桃	gi4 tau2	ki⁵³ tʰau¹³	锉刀	
+批摥	pai1 tong4	pʰai³³⁵ tʰɔŋ⁵³		墙壁粉刷用具
+木马	muk1 ma1	muk²² ma³³⁵	木马（木匠用的三角支架）	
+墨斗	met2 deu3	mɛt⁵⁵ tɛu²¹	墨斗	
+墨斗线	met2 deu3 then4	mɛt⁵⁵ tɛu²¹ θɛn⁵³	墨线（墨斗的线）	
+捼刀石	no2 dau1 sak2	nɔ¹³ tau³³⁵ sak⁵⁵	磨刀石	
+铁锤	tet1 cui2	tʰɛt²² tsʰui¹³	锤子	
+铁砧	tet1 zen1	tʰɛt²² tsɛn³³⁵	铁砧	
+铁钳	tet1 kiam2	tʰɛt²² kʰiam¹³	钳子	
+老虎钳	lau3 fu3 kiam2	lau²¹ fu²¹ kʰiam¹³		
+火钳	fo3 kiam2	fɔ²¹ kʰiam¹³	火钳	
+蛇挟	sa2 giap2	sa¹³ kiap⁵⁵		捕蛇的工具
+风箱	fung1 thiong1	fuŋ³³⁵ θiɔŋ³³⁵	风箱	
+铁线	tet1 then4	tʰɛt²² θɛn⁵³	铁线	
+铁链	tet1 len4	tʰɛt²² lɛn⁵³	铁链	
+锁链	tho3 len4	θɔ²¹ lɛn⁵³		
+树板	su4 ban3	su⁵³ pan²¹	板子	
+木屑	muk1 thet1	muk²² θɛt²²	木屑	
+树糠	su4 hong1	su⁵³ hɔŋ³³⁵		
+刨花	pau2 fa1	pʰau¹³ fa³³⁵	刨花	
+竹糠	zuk1 hong1	tsuk²² hɔŋ³³⁵	锯末	
+榫头	thun3 teu2	θun²¹ tʰɛu¹³	榫子	
+楔儿	then3 r	θɛn²¹ ṇ⁰		小颗的楔子
+机器	gi1 si4	ki³³⁵ si⁵³	机器	
+谷仓	guk1 cong1	kuk²² tsʰɔŋ³³⁵	谷仓（存放粮食的器具）	
+竹磨	zuk1 mo4	tsuk²² mɔ⁵³	砻	
+钉磨	dang1 mo4	taŋ³³⁵ mɔ⁵³		木制
+磨盘	mo4 pan2	mɔ⁵³ pʰan¹³	磨盘	
+磨顶	mo4 dang3	mɔ⁵³ taŋ²¹	磨顶	
+磨窿	mo4 lung1	mɔ⁵³ luŋ³³⁵	磨窿	
+磨手	mo4 siu3	mɔ⁵³ siu²¹	磨把	
+磨耳	mo4 nzi3	mɔ⁵³ ȵi²¹	磨耳（插磨把的地方）	
+磨槽	mo4 cau2	mɔ⁵³ tsʰau¹³	磨槽	
+磨底	mo4 dai3	mɔ⁵³ tai²¹	磨底	
+磨钩	mo4 geu1	mɔ⁵³ kɛu³³⁵		
+磨心	mo4 thim1	mɔ⁵³ θim³³⁵		
+石磨口	sak2 mo4 heu3	sak⁵³ mɔ⁵³ hɛu²¹		
+㧡担	kai1 dam1	kʰai³³⁵ tam³³⁵	挑担子	
+耘田棍	jun2 ten2 gun4	iun¹³ tʰɛn¹³ kun⁵³	薅田棍	
+刮麻凳	gat1 ma2 den4	kat²² ma¹³ tɛn⁵³	刮麻凳	
+草钩	cau3 geu1	tsʰau²¹ kɛu³³⁵	草钩	
+打谷机	da3 guk1 gi1	ta²¹ kuk²² ki³³⁵		
+禾杠	vo2 gong4	vɔ¹³ kɔŋ⁵³		
+攞筢	la3 pa2	la²¹ pʰa¹³		耙草用具
+草带	cau3 dai4	tsʰau²¹ tai⁵³		
+钩镰	geu1 liam2	kɛu³³⁵ liam¹³		
+铜仙	tung2 then1	tʰuŋ¹³ θɛn³³⁵	铜板（铜元）	
+工钱	gung1 cen2	kuŋ³³⁵ tsʰɛn¹³	工钱	
+工分	gung1 fun1	kuŋ³³⁵ fun³³⁵	工分	
+工资	gung1 zw1	kuŋ³³⁵ tsɿ³³⁵	工资	
+先礼	then1 li1	θɛn³³⁵ li³³⁵	生意	
+价钱	ga4 cen2	ka⁵³ tsʰɛn¹³	价钱	
+银行	nzun2 hong2	ȵun¹³ hɔŋ¹³	银行	
+利息	li4 thit1	li⁵³ θit²²	利息	
+铅笔	jen2 bit1	iɛn¹³ pit²²	铅笔	
+水笔	sui3 bit1	sui²¹ pit²²	自来水笔	
+墨水	met2 sui3	mɛt⁵⁵ sui²¹	墨水（钢笔墨水）	
+墨盘	met2 pan2	mɛt⁵⁵ pʰan¹³	砚台	
+浆糊	ziong1 fu2	tsiɔŋ³³⁵ fu¹³	浆糊	
+图画	tu2 fa4	tʰu¹³ fa⁵³	图画	
+对子	dui4 zw3	tui⁵³ tsɿ²¹	对联	
+通书	tung1 su1	tʰuŋ³³⁵ su³³⁵	历书	
+电话	ten4 va4	tʰɛn⁵³ va⁵³	电话	
+算盘	thon4 pan2	θɔn⁵³ pʰan¹³	算盘	
+印儿	jang4 r	iaŋ⁵³ ŋ̇⁰	谜语	
+山歌	than1 go1	θan³³⁵ kɔ³³⁵	山歌	
+民歌	min2 go1	min¹³ kɔ³³⁵	民歌	
+情歌	cin2 go1	tsʰin¹³ kɔ³³⁵	情歌	
+跳舞	tiau4 vu3	tʰiau⁵³ vu²¹	舞蹈	
+电影	ten4 jang3	tʰɛn⁵³ iaŋ²¹	电影	
+古儿	gun3 r	kun²¹ ŋ̇⁰	故事	
+牌儿	peng1 r	pʰɛŋ³³⁵ ŋ̇⁰	扑克牌	
+厌盐逸	jam4 jam2 jat1	iam⁵³ iam¹³ iat²²	秋千	
+内盐逸	nui4 jam2 jat1	nui⁵³ iam¹³ iat²²		
+纸鹞	zi3 jau4	tsi²¹ iau⁵³	风筝	
+时辰钟	si2 sin2 zung1	si¹³ sin¹³ tsuŋ³³⁵	钟（时钟）	
+铃儿	lang2 r	laŋ¹³ ŋ̇⁰	铃（一般的摇铃）	
+喇叭	la1 ba1	la³³⁵ pa³³⁵	喇叭	
+口琴	heu3 kim2	hɛu²¹ kʰim¹³	口弦	
+蚕钗	cam2 ce1	tsʰam¹³ tsʰɛ³³⁵	钹（乐器）	
+铜鼓	tung2 gu3	tʰuŋ¹³ ku²¹	铜鼓（历史文物）	
+鼓棍	gu3 gun4	ku²¹ kun⁵³	鼓棒	
+二胡	nzi4 fu2	ȵi⁵³ fu¹³	二胡	
+二弦	nzi4 sen2	ȵi⁵³ sɛn¹³	二胡	
+横箫	vang2 thiau1	vaŋ¹³ θiau³³⁵	笛子	
+鸡儿	gai1 r	kai³³⁵ ŋ̇⁰	哨子	
+世界	si4 gai4	si⁵³ kai⁵³	世界	
+国家	get1 ga1	kɛt²² ka³³⁵	国	
+中国	zung1 get1	tsuŋ³³⁵ kɛt²²	中国	
+自治区	cw4 ci4 ki1	tsʰɿ⁵³ tsʰi⁵³ kʰi³³⁵	自治区	
+村寨	cun1 cai4	tsʰun³³⁵ tsʰai⁵³	村寨	
+首都	siu3 du1	siu²¹ tu³³⁵	京城（首都）	
+北京	bet1 gin1	pɛt²² kin³³⁵	北京	
+民族	min2 cuk2	min¹³ tsʰuk⁵⁵	民族	
+汉族	hon4 cuk2	hɔn⁵³ tsʰuk⁵⁵	汉族	
+壮族	zong4 cuk2	tsɔŋ⁵³ tsʰuk⁵⁵	僮族	
+布依族	bu4 ji1 cuk2	pu⁵³ i³³⁵ tsʰuk⁵⁵	布依族	
+侗族	tung2 cuk2	tʰuŋ¹³ tsʰuk⁵⁵	侗族	
+水族	sui3 cuk2	sui²¹ tsʰuk⁵⁵	水族	
+仫佬族	mu1 lau3 cuk2	mu³³⁵ lau²¹ tsʰuk⁵⁵	仫佬族	
+毛难族	mau1 nan2 cuk2	mau³³⁵ nan¹³ tsʰuk⁵⁵	毛难族	
+傣族	dai3 cuk2	tai²¹ tsʰuk⁵⁵	傣族	
+黎族	lai2 cuk2	lai¹³ tsʰuk⁵⁵	黎族	
+苗族	miau2 cuk2	miau¹³ tsʰuk⁵⁵	苗族	
+瑶族	jau2 cuk2	iau¹³ tsʰuk⁵⁵	瑶族	
+仡佬族	hat1 lau3 cuk2	hat²² lau²¹ tsʰuk⁵⁵	仡佬族	
+京族	gin1 cuk2	kin³³⁵ tsʰuk⁵⁵	京族	
+仙人	then1 nzin2	θɛn³³⁵ ȵin¹³	仙人	
+土地公	tu3 ti4 gung1	tʰu²¹ tʰi⁵³ kuŋ³³⁵	土地公	
+社头伯公	sa1 teu2 bak1 gung1	sa³³⁵ tʰɛu¹³ pak²² kuŋ³³⁵		
+妖怪	jau1 gai4	iau³³⁵ kai⁵³	妖怪	
+魂魄	fun2 pak1	fun¹³ pʰak²²	魂魄	
+菩萨	po2 that1	pʰɔ¹³ θat²²	菩萨	
+观音	gon1 jim1	kɔn³³⁵ im³³⁵		
+庙屋	miau4 quk1	miau⁵³ uk²²	庙	
+石碑	sak2 bi1	sak⁵⁵ pi³³⁵	碑	
+咒语	ziu4 ni1	tsiu⁵³ ni³³⁵	咒语	
+鸡钱	gai1 cen2	kai³³⁵ tsʰɛn¹³	纸钱（迷信用品）	
+香炉钵	song1 lu2 bat1	sɔŋ³³⁵ lu¹³ pat²²	香炉	
+纸炮	zi3 pau4	tsi²¹ pʰau⁵³	爆竹	
+风俗	fung1 cuk2	fuŋ³³⁵ tsʰuk⁵⁵	风俗	
+生日	thang1 nzit1	θaŋ³³⁵ ȵit²²	生日	
+八字	bat1 thw4	pat²² θɿ⁵³	八字（生辰八字）	
+拣日子	gan3 nzit1 zw3	kan²¹ ȵit²² tsɿ²¹	择日	
+看日子	kon4 nzit1 zw3	kʰɔn⁵³ ȵit²² tsɿ²¹		
+看人	kon4 nzin2	kʰɔn⁵³ ȵin¹³	相亲	
+年纪	nzen2 gi3	ȵɛn¹³ ki²¹	年龄	
+聘金	pin3 gim1	pʰin²¹ kim³³⁵	聘礼	
+去礼	si4 li1	si⁵³ li³³⁵		
+下羹水	ha4 gang1 sui3	ha⁵³ kaŋ³³⁵ sui²¹		选定日子后通知女家
+酒期	ziu3 ki2	tsiu²¹ kʰi¹³	喜期（如结婚的日子）	
+喜酒	si3 ziu3	si²¹ tsiu²¹	喜酒	
+嫁妆	ga4 zong1	ka⁵³ tsɔŋ³³⁵	嫁妆	
+花轿	fa1 kiau4	fa³³⁵ kʰiau⁵³	花轿	
+交杯酒	gau1 bui1 ziu3	kau³³⁵ pui³³⁵ tsiu²¹	交杯酒	
+带有身嘅奔娘嫲	dai4 jiu1 sin1 ge3 bun1 nzong2 ma2	tai⁵³ iu³³⁵ sin³³⁵ kɛ²¹ pun³³⁵ ȵɔŋ¹³ ma¹³	孕妇	
+拜三朝	bai4 tham1 zau1	pai⁵³ θam³³⁵ tsau³³⁵	三朝（小孩儿生下三天才能见外人）	
+碓岁	doi4 thoi4	tɔi⁵³ θɔi⁵³	对岁（周岁）	
+办十二朝	pan4 sip2 nzi4 zau1	pʰan⁵³ sip⁵⁵ ȵi⁵³ tsau³³⁵		
+头胎	teu2 toi1	tʰɛu¹³ tʰɔi³³⁵	头胎	
+佛堂	fut2 tong2	fut⁵⁵ tʰɔŋ¹³	佛堂	
+金元宝	gim1 jen2 bau3	kim³³⁵ iɛn¹³ pau²¹	元宝（纸折的）	
+冥币	men2 bi4	mɛn¹³ pi⁵³	金银纸	
+阴币	jim1 bi4	im³³⁵ pi⁵³		
+宝儿	bau3 r	pau²¹ ŋ̇⁰		金银状的纸钱
+老天爷	lau3 ten1 ja2	lau²¹ tʰɛn³³⁵ ia¹³	老天爷	
+灶姆儿	zau4 meng2 r	tsau⁵³ mɛŋ¹³ ŋ̇⁰	灶王爷	
+土地庙	tu3 ti4 miau4	tʰu²¹ tʰi⁵³ miau⁵³	土地庙	
+关帝庙	gan1 di4 miau4	kan³³⁵ ti⁵³ miau⁵³	关帝庙	
+城隍庙	sang2 vong2 miau4	saŋ¹³ vɔŋ¹³ miau⁵³	城隍庙	
+纸宝蜡烛香	zi3 bau3 lap2 zuk1 song1	tsi²¹ pau²¹ lap⁵⁵ tsuk²² sɔŋ³³⁵	香枝蜡烛	
+烧香	sau1 song1	sau³³⁵ sɔŋ³³⁵	烧香	
+求签	kiu2 ciam1	kʰiu¹³ tsʰiam³³⁵	求签	
+做法事	zo4 fat1 thw4	tsɔ⁵³ fat²² θɿ⁵³	做道场	
+看风水	kon4 fung1 sui3	kʰɔn⁵³ fuŋ³³⁵ sui²¹	看风水	
+祈福	si3 fuk1	si²¹ fuk²²	许愿	
+祈福	ki2 fuk1	kʰi¹³ fuk²²	许愿	
+还福	van2 fuk1	van¹³ fuk²²	还愿	
+跨火钵	kia2 fo3 bat1	kʰia¹³ fɔ²¹ pat²²	跨火盆	
+陪房妹儿	pui2 fong2 moi4 r	pʰui¹³ fɔŋ¹³ mɔi⁵³ ṇ⁰	姐妹团	
+送嫁娘	thung4 ga4 nzong2	θuŋ⁵³ ka⁵³ ȵɔŋ¹³	送嫁娘	
+电猪石	ten4 zu1 sak2	tʰɛn⁵³ tsu³³⁵ sak⁵⁵	伴郎	
+发冷	bot1 lang1	pɔt²² laŋ³³⁵	疟疾	
+发痰火	bot1 tam2 fo3	pɔt²² tʰam¹³ fɔ²¹	痨病（肺病）	
+屙痢肚	qo1 li4 du3	ɔ³³⁵ li⁵³ tu²¹	痢疾	
+屙飙	qo1 biau1	ɔ³³⁵ piau³³⁵		
+胃痛	vui4 tung4	vui⁵³ tʰuŋ⁵³	胃病（心口痛）	
+发瘟	bot1 vun1	pɔt²² vun³³⁵	瘟疫	
+天花	ten1 fa1	tʰɛn³³⁵ fa³³⁵	天花	
+出麻	cut1 ma2	tsʰut²² ma¹³	麻疹	
+水痘	sui3 teu4	sui²¹ tʰɛu⁵³	水痘	
+黄瘼	vong2 meu1	vɔŋ¹³ mɛu³³⁵	黄疸病	
+发水肿	bot1 sui3 zung3	pɔt²² sui²¹ tsuŋ²¹	水肿病	
+流产	liu2 than3	liu¹³ θan²¹	流产（指人）	
+出痧	cut1 tha1	tsʰut²² θa³³⁵	痧症	
+发麻疯	bot1 ma2 fung1	pɔt²² ma¹³ fuŋ³³⁵	麻疯	
+发酒疯	bot1 ziu3 fung1	pɔt²² tsiu²¹ fuŋ³³⁵	酒疯	
+发羊癫	bot1 jong2 den1	pɔt²² iɔŋ¹³ tɛn³³⁵	癫痫	
+疳积	gam1 zit1	kam³³⁵ tsit²²	疳积	
+发鸡盲	bot1 gai1 mang2	pɔt²² kai³³⁵ maŋ¹³	夜盲	
+发抽筋	bot1 ciu1 gin1	pɔt²² tsʰiu³³⁵ kin³³⁵	抽筋症	
+伤口	song1 heu3	sɔŋ³³⁵ hɛu²¹	伤口	
+烂疤	lan4 ba1	lan⁵³ pa³³⁵	疤	
+结厣	get1 jam3	kɛt²² iam²¹		
+发财	bot1 coi2	pɔt²² tsʰɔi¹³	疮	
+贡脓	gung4 nung2	kuŋ⁵³ nuŋ¹³	脓	
+发癣	bot1 then3	pɔt²² θɛn²¹	癣	
+萝卜脚	lo2 pet2 giok1	lɔ¹³ pʰɛt⁵⁵ kiɔk²²	冻疮	
+萝卜手	lo2 pet2 siu3	lɔ¹³ pʰɛt⁵⁵ siu²¹		
+发瘌痢	bot1 lat1 li2	pɔt²² lat²² li¹³	癞痢头	
+鸡屎堆	gai1 si3 doi1	kai³³⁵ si²¹ tɔi³³⁵		
+热痱	nzet2 mui4	ȵɛt⁵⁵ mui⁵³	痱子	
+发癞渣	bot1 lai4 za1	pɔt²² lai⁵³ tsa³³⁵		
+老鼠疠	lau3 cu3 lak2	lau²¹ tsʰu²¹ lak⁵⁵	九子痒（淋巴结核，又名“老鼠疠”）	
+鱼鳞痣	ngh2 lin1 zi4	ŋ̇¹³ lin³³⁵ tsi⁵³		
+鸡眼	gai1 ngan3	kai³³⁵ ŋan²¹	鸡眼（手脚上长的硬皮，有痛感）	
+璞磟	buk2 luk2	puk⁵⁵ luk⁵⁵	疙瘩	
+怒肉	nu4 nzuk1	nu⁵³ ȵuk²²	翳子（眼病）	
+发青更	bot1 ciang1 gang4	pɔt²² tsʰiaŋ³³⁵ kaŋ⁵³		
+龅牙	pau4 nga2	pʰau⁵³ ŋa¹³	龅牙（突出唇外的牙齿）	
+罯血	qam3 set1	am²¹ sɛt²²	瘀血	
+药膏	jok2 gau1	iɔk⁵⁵ kau³³⁵	膏药	
+药房	jok2 fong2	iɔk⁵⁵ fɔŋ¹³	药房	
+医院	ji1 jen4	i³³⁵ iɛn⁵³	医院	
+留医	liu2 ji1	liu¹³ i³³⁵	住院	
+打脉	da3 mak1	ta²¹ mak²²	号脉	
+药单	jok1 dan1	iɔk³³⁵ tan³³⁵	偏方儿	
+执药	zap2 jok2	tsap⁵⁵ iɔk⁵⁵	抓药	
+捡药	giam3 jok2	kiam²¹ iɔk⁵⁵	买药	
+药引	jok2 jin3	iɔk⁵⁵ in²¹	药引	
+药煲	jok2 bau1	iɔk⁵⁵ pau³³⁵	药罐	
+煲药	bau1 jok2	pau³³⁵ iɔk⁵⁵	煎药	
+药片	jok2 pen3	iɔk⁵⁵ pʰɛn²¹	药片	
+药粉	jok2 fun3	iɔk⁵⁵ fun²¹	药面儿	
+吊针	diau4 zim1	tiau⁵³ tsim³³⁵	输液	
+打针	da3 zim1	ta²¹ tsim³³⁵	扎针	
+打干针	da3 gon1 zim1	ta²¹ kɔn³³⁵ tsim³³⁵	针灸	
+角风	gok1 fung1	kɔk²² fuŋ³³⁵	拔火罐子	
+刮痧	gat1 tha1	kat²² θa³³⁵	刮痧	
+中暑	zung4 cu3	tsuŋ⁵³ tsʰu²¹	中暑	
+上火	song1 fo3	sɔŋ³³⁵ fɔ²¹	上火	
+腰骨痛	jau1 gut1 tung4	iau³³⁵ kut²² tʰuŋ⁵³	腰痛	
+腰骨胀	jau1 gut1 zong4	iau³³⁵ kut²² tsɔŋ⁵³	腰胀	
+晕车	fun2 ca1	fun¹³ tsʰa³³⁵	晕车	
+晕船	fun2 son2	fun¹³ sɔn¹³	晕船	
+肝炎	gon1 jam2	kɔn³³⁵ iam¹³	肝炎	
+肺炎	pui4 jam2	pʰui⁵³ iam¹³	肺炎	
+阑尾炎	lam4 mui1 jam2	lam⁵³ mui³³⁵ iam¹³	阑尾炎	
+发痨瘦	bot1 lau2 theu4	pɔt²² lau¹³ θɛu⁵³	痨病	
+出血	cut1 set1	tsʰut²² sɛt²²	出血	
+红肿	fung2 zung3	fuŋ¹³ tsuŋ²¹	红肿	
+散胆黄	than4 dam3 vong2	θan⁵³ tam²¹ vɔŋ¹³	黄疸	
+腮腺炎	thoi1 then4 jam2	θɔi³³⁵ θɛn⁵³ iam¹³	腮腺炎	
+脚癣	giok1 then3	kiɔk²² θɛn²¹	脚癣	
+肉粒	nzuk1 nap2	ȵuk²² nap⁵⁵	粉刺	
+单追	dan1 zui1	tan³³⁵ tsui³³⁵	一只眼	
+独眼龙	tuk2 ngan3 lung2	tʰuk⁵⁵ ŋan²¹ luŋ¹³		
+近视眼	kiun4 si4 ngan3	kʰiun⁵³ si⁵³ ŋan²¹	近视眼	
+甚视眼	sim4 si4 ngan3	sim⁵³ si⁵³ ŋan²¹		
+摄舐眼	sap2 se1 ngan3	sap⁵⁵ sɛ³³⁵ ŋan²¹		
+远视眼	jen3 si4 ngan3	iɛn²¹ si⁵³ ŋan²¹	远视眼	
+老花眼	lau3 fa1 ngan3	lau²¹ fa³³⁵ ŋan²¹	老花眼	
+笪眼	ca3 ngan3	tsʰa²¹ ŋan²¹	斗鸡眼儿	
+打雕眼	da3 diau1 ngan3	ta²¹ tiau³³⁵ ŋan²¹		类似用枪打鸟瞄准时形状的双眼
+中风	zung1 fung1	tsuŋ³³⁵ fuŋ³³⁵	中风	
+痀腰	keu1 jau1	kʰɛu³³⁵ iau³³⁵	罗锅儿	
+食物	sit2 vut2	sit⁵⁵ vut⁵⁵	食物	
+璞米	pok1 mi3	pʰɔk²² mi²¹	糙米	
+熟米	suk2 mi3	suk⁵⁵ mi²¹	精米（白米）	
+沾米	zam1 mi3	tsam³³⁵ mi²¹	粳米（不黏的米）	
+糯米	no4 mi3	nɔ⁵³ mi²¹	糯米	
+糯米饭	no4 mi3 fan4	nɔ⁵³ mi²¹ fan⁵³	糯米饭	
+米粉	mi3 fun3	mi²¹ fun²¹	米粉（米粉条）	
+饭汤	fan4 tong1	fan⁵³ tʰɔŋ³³⁵	米汤	
+饭𤊶	fan4 lat1	fan⁵³ lat²²	锅巴	
+食昼	sit2 ziu4	sit⁵⁵ tsiu⁵³	午饭	
+食朝	sit2 zau1	sit⁵⁵ tsau³³⁵	早饭	
+食夜	sit2 ja4	sit⁵⁵ ia⁵³	晚饭	
+面粉	men4 fun3	mɛn⁵³ fun²¹	面粉	
+面条	men4 tiau2	mɛn⁵³ tʰiau¹³	面条	
+粉碎	fun3 thui4	fun²¹ θui⁵³	粉末（面儿）	
+油餈	jiu2 ci2	iu¹³ tsʰi¹³	糍粑	
+米粽	mi3 zung4	mi²¹ tsuŋ⁵³	粽子	
+灰水粽	foi1 sui3 zung4	fɔi³³⁵ sui²¹ tsuŋ⁵³		
+饼儿	biang3 r	piaŋ²¹ ŋ̇⁰	饼子	
+水圆粄儿	sui3 jen2 ban3 r	sui²¹ iɛn¹³ pan²¹ ṇ⁰	汤圆（元宵）	
+鸡头粄	gai1 teu2 ban3	kai³³⁵ tʰɛu¹³ pan²¹		不规则的水圆
+糖完	tong2 van2	tʰɔŋ¹³ van¹³		过年常做的油炸食物
+米花	mi3 fa1	mi²¹ fa³³⁵	米花糖	
+酸菜	thon1 coi4	θɔn³³⁵ tsʰɔi⁵³	酸菜	
+包粟羹	bau1 thuk1 gang1	pau³³⁵ θuk²² kaŋ³³⁵		
+牛肉	nziu2 nzuk1	ȵiu¹³ ȵuk²²	牛肉	
+牛腩	nziu2 nam2	ȵiu¹³ nam¹³	牛腩（牛腹部的肉）	
+猪肉	zu1 nzuk1	tsu³³⁵ ȵuk²²	猪肉	
+腊肉	lap2 nzuk1	lap⁵⁵ ȵuk²²	腊肉	
+肥肉	pui2 nzuk1	pʰui¹³ ȵuk²²	肥肉	
+瘦肉	theu4 nzuk1	θɛu⁵³ ȵuk²²	瘦肉	
+冻肉	dung4 nzuk1	tuŋ⁵³ ȵuk²²		
+植物油	cit2 vut2 jiu2	tsʰit⁵⁵ vut⁵⁵ iu¹³	植物油	
+豆油	teu4 jiu2	tʰɛu⁵³ iu¹³		
+车油	ca2 jiu2	tsʰa¹³ iu¹³		衣车油
+菜油	coi4 jiu2	tsʰɔi⁵³ iu¹³		
+牛油	nziu2 jiu2	ȵiu¹³ iu¹³	牛羊油	
+羊油	jong2 jiu2	iɔŋ¹³ iu¹³		
+猪油	zu1 jiu2	tsu³³⁵ iu¹³	猪油	
+网油	mong3 jiu2	mɔŋ²¹ iu¹³	网油（肠油）	
+猪板油	zu1 ban3 jiu2	tsu³³⁵ pan²¹ iu¹³	板油	
+油渣	jiu2 za1	iu¹³ tsa³³⁵	油渣	
+晒油	thai4 jiu2	θai⁵³ iu¹³	酱油	
+酸醋	thon1 thw4	θɔn³³⁵ θɿ⁵³	醋	
+烧酒	sau1 ziu3	sau³³⁵ tsiu²¹	酒（烧酒）	
+甜酒	tiam2 ziu3	tʰiam¹³ tsiu²¹	甜酒	
+酒饼	ziu3 biang3	tsiu²¹ piaŋ²¹	酒曲（酒饼）	
+酒糟	ziu3 zau1	tsiu²¹ tsau³³⁵	酒糟	
+白糖	pak2 tong2	pʰak⁵⁵ tʰɔŋ¹³	白糖	
+黄糖	vong2 tong2	vɔŋ¹³ tʰɔŋ¹³	红糖	
+红糖	fung2 tong2	fuŋ¹³ tʰɔŋ¹³		
+冰糖	ben1 tong2	pɛn³³⁵ tʰɔŋ¹³	冰糖	
+蜜糖	met2 tong2	mɛt⁵⁵ tʰɔŋ¹³	蜂蜜	
+豆腐	teu4 fu4	tʰɛu⁵³ fu⁵³	豆腐	
+豆腐渣	teu4 fu4 za1	tʰɛu⁵³ fu⁵³ tsa³³⁵	豆渣	
+豆豉	teu4 si4	tʰɛu⁵³ si⁵³	豆豉	
+春白	cun1 pak2	tsʰun³³⁵ pʰak⁵⁵	蛋白	
+春黄	cun1 vong2	tsʰun³³⁵ vɔŋ¹³	蛋黄	
+春壳	cun1 hok1	tsʰun³³⁵ hɔk²²	蛋壳	
+茶叶	ca2 jap2	tsʰa¹³ iap⁵⁵	茶叶	
+烟仔儿	jen1 zai3 r	iɛn³³⁵ tsai²¹ ṇ⁰	烟	
+烟丝	jen1 thi1	iɛn³³⁵ θi³³⁵		
+沸水	bui4 sui3	pui⁵³ sui²¹	开水	
+细糠	the4 hong1	θɛ⁵³ hɔŋ³³⁵	细糠	
+幼糠	jiu4 hong1	iu⁵³ hɔŋ³³⁵		
+二糠	nzi4 hong1	ȵi⁵³ hɔŋ³³⁵	粗糠（谷壳）	
+糠头	hong1 teu2	hɔŋ³³⁵ tʰɛu¹³		
+饲料	cw2 liau4	tsʰɿ¹³ liau⁵³	饲料	
+剩饭	jin4 fan4	in⁵³ fan⁵³	剩饭	
+旧饭	kiu4 fan4	kʰiu⁵³ fan⁵³		
+燶饭	nung1 fan4	nuŋ³³⁵ fan⁵³	燶饭	
+臭燶饭	ciu4 nung1 fan4	tsʰiu⁵³ nuŋ³³⁵ fan⁵³	(饭)煳	
+臭馊	ciu4 theu1	tsʰiu⁵³ θɛu³³⁵	(饭)馊	
+白粥	pak2 zuk1	pʰak⁵⁵ tsuk²²	白粥	
+肉粥	nzuk1 zuk1	ȵuk²² tsuk²²	肉粥	
+凉粽	liong2 zung4	liɔŋ¹³ tsuŋ⁵³	凉粽	
+年糕	nzen2 gau1	ȵɛn¹³ kau³³⁵	年糕	
+发粄	fat1 ban3	fat²² pan²¹	发糕	
+马蹄糕	ma1 tai2 gau1	ma³³⁵ tʰai¹³ kau³³⁵	马蹄糕	
+芋头糕	vu4 teu2 gau1	vu⁵³ tʰɛu¹³ kau³³⁵	芋头糕	
+手隔糕	siu3 gak1 gau1	siu²¹ kak²² kau³³⁵		
+油条	jiu2 tiau2	iu¹³ tʰiau¹³	油条	
+烧饼	sau1 biang3	sau³³⁵ piaŋ²¹	烧饼	
+咸卷	ham2 gen3	ham¹³ kɛn²¹	花卷	
+云吞	jun2 tun1	iun¹³ tʰun³³⁵	馄饨	
+蛋糕	tan4 gau1	tʰan⁵³ kau³³⁵	蛋糕	
+月饼	nzet2 biang3	ȵɛt⁵⁵ piaŋ²¹	月饼	
+饼干	biang3 gon1	piaŋ²¹ kɔn³³⁵	饼干	
+福寿饼	fuk1 siu4 biang3	fuk²² siu⁵³ piaŋ²¹	福寿饼	
+肉片	nzuk1 pen3	ȵuk²² pʰɛn²¹	肉片	
+肉丝	nzuk1 thi1	ȵuk²² θi³³⁵	肉丝	
+肉碎	nzuk1 thui4	ȵuk²² θui⁵³	肉末	
+肉丸	nzuk1 jen2	ȵuk²² iɛn¹³	肉丸	
+肉蛋	nzuk1 tan4	ȵuk²² tʰan⁵³		
+猪脚	zu1 giok1	tsu³³⁵ kiɔk²²	猪蹄	
+前脚	cen2 giok1	tsʰɛn¹³ kiɔk²²	猪前腿	
+后脚	heu4 giok1	hɛu⁵³ kiɔk²²	猪后腿	
+猪蹀儿	zu1 diap1 r	tsu³³⁵ tiap²² ṃ⁰	蹄尖	
+后腿肉	heu4 tui3 nzuk1	hɛu⁵³ tʰui²¹ ȵuk²²	后腿肉	
+隔山肉	gak1 than1 nzuk1	kak²² θan³³⁵ ȵuk²²	隔山肉	
+五花肉	ngh3 fa1 nzuk1	ŋ̇²¹ fa³³⁵ ȵuk²²	五花肉	
+软腰肉	nzon1 jau1 nzuk1	ȵɔn³³⁵ iau³³⁵ ȵuk²²		
+牛脷	nziu2 li4	ȵiu¹³ li⁵³	牛舌头	
+猪脷	zu1 li4	tsu³³⁵ li⁵³	猪舌头	
+肚货	du3 fo4	tu²¹ fɔ⁵³	下水	
+下水	ha4 sui3	ha⁵³ sui²¹		
+牛下水	nziu2 ha4 sui3	ȵiu¹³ ha⁵³ sui²¹	牛下水	
+猪下水	zu1 ha4 sui3	tsu³³⁵ ha⁵³ sui²¹	猪下水	
+猪湿	zu1 sip1	tsu³³⁵ sip²²	猪肝	
+猪腰	zu1 jau1	tsu³³⁵ iau³³⁵	猪腰	
+猪大肠	zu1 tai4 cong2	tsu³³⁵ tʰai⁵³ tsʰɔŋ¹³	猪大肠	
+粉肠	fun3 tong2	fun²¹ tʰɔŋ¹³	粉肠	
+猪肚	zu1 du3	tsu³³⁵ tu²¹	猪肚	
+大肠	tai4 du3	tʰai⁵³ tu²¹		
+小肚儿	thiau3 dun3 r	θiau²¹ tun²¹ ṇ⁰	猪尿泡	
+排骨	pai2 gut1	pʰai¹³ kut²²	排骨	
+猪尾	zu1 mui1	tsu³³⁵ mui³³⁵	猪尾	
+牛肚	nziu2 du3	ȵiu¹³ tu²¹	牛肚	
+牛湿	nziu2 sip1	ȵiu¹³ sip²²	牛肝	
+鸡下水	gai1 ha4 sui3	kai³³⁵ ha⁵³ sui²¹	鸡杂	
+鸡湿	gai1 sip1	kai³³⁵ sip²²	鸡肝	
+鸭湿	qap1 sip1	ap²² sip²²	鸭肝	
+鸡忘记	gai1 mong4 gi4	kai³³⁵ mɔŋ⁵³ ki⁵³	鸡忘记	
+鸡髀	gai1 bi3	kai³³⁵ pi²¹	鸡腿	
+鸡脚	gai1 giok1	kai³³⁵ kiɔk²²	鸡脚	
+鸡屎窟	gai1 si3 fut1	kai³³⁵ si²¹ fut²²	鸡屁股	
+鸡尾椎	gai1 mui1 zui1	kai³³⁵ mui³³⁵ tsui³³⁵		鸡屁股，指称范围较大
+鸡颈	gai1 giang3	kai³³⁵ kiaŋ²¹	鸡脖子	
+白斩鸡	pak2 zam3 gai1	pʰak⁵⁵ tsam²¹ kai³³⁵	白斩鸡	
+盐焗鸡	jam2 kiuk2 gai1	iam¹³ kʰiuk⁵⁵ kai³³⁵	盐焗鸡	
+白斩鸭	pak2 zam3 qap1	pʰak⁵⁵ tsam²¹ ap²²	白斩鸭	
+柠檬鸭	nen2 mung2 qap1	nɛn¹³ muŋ¹³ ap²²	柠檬鸭	
+烧鸭	sau1 qap1	sau³³⁵ ap²²	烧鸭	
+烧鹅	sau1 ngo2	sau³³⁵ ŋɔ¹³	烧鹅	
+烧猪	sau1 zu1	sau³³⁵ tsu³³⁵	烧猪	
+叉烧	ca1 sau1	tsʰa³³⁵ sau³³⁵	叉烧	
+扣肉	keu4 nzuk1	kʰɛu⁵³ ȵuk²²	扣肉	
+红烧肉	fung2 sau1 nzuk1	fuŋ¹³ sau³³⁵ ȵuk²²	红烧肉	
+红肉	fung2 nzuk1	fuŋ¹³ ȵuk²²		喜宴常做，与扣肉配双
+肉饼	nzuk1 biang3	ȵuk²² piaŋ²¹	肉饼	
+鱼脑	ngh2 nau3	ŋ̇¹³ nau²¹	鱼脑	
+鱼头	ngh2 teu2	ŋ̇¹³ tʰɛu¹³	鱼头	
+鱼腩	ngh2 nam2	ŋ̇¹³ nam¹³	鱼腩	
+鱼肉	ngh2 nzuk1	ŋ̇¹³ ȵuk²²	鱼肉	
+鱼丸	ngh2 jen2	ŋ̇¹³ iɛn¹³	鱼丸	
+鱼肚	ngh2 du3	ŋ̇¹³ tu²¹	鱼肚	
+猪红	zu1 fung2	tsu³³⁵ fuŋ¹³	猪血	
+牛红	nziu2 fung2	ȵiu¹³ fuŋ¹³	牛血	
+鸡红	gai1 fung2	kai³³⁵ fuŋ¹³	鸡血	
+鸭红	qap1 fung2	ap²² fuŋ¹³	鸭血	
+荷包蛋	ho2 bau1 tan4	hɔ¹³ pau³³⁵ tʰan⁵³	荷包蛋	
+蛋羹	tan4 gang1	tʰan⁵³ kaŋ³³⁵	蛋羹	
+咸鸡春	ham2 gai1 cun1	ham¹³ kai³³⁵ tsʰun³³⁵	咸鸡蛋	
+咸鸭春	ham2 qap1 cun1	ham¹³ ap²² tsʰun³³⁵	咸鸭蛋	
+香肠	song1 cong2	sɔŋ³³⁵ tsʰɔŋ¹³	香肠	商店卖的红色、细根
+腊鸭	lap2 qap1	lap⁵⁵ ap²²	腊鸭	
+腊肠	lap2 cong2	lap⁵⁵ tsʰɔŋ¹³	腊肠	自制
+咸鱼	ham2 ngh2	ham¹³ ŋ̇¹³	咸鱼	
+火腿	fo3 tui3	fɔ²¹ tʰui²¹	火腿	
+素菜	thw4 coi4	θɿ⁵³ tsʰɔi⁵³	素菜	
+肉菜	nzuk1 coi4	ȵuk²² tsʰɔi⁵³	荤菜	
+咸菜	ham2 coi4	ham¹³ tsʰɔi⁵³	咸菜	
+头菜	teu2 coi4	tʰɛu¹³ tsʰɔi⁵³	头菜	
+酸笋	thon1 thun3	θɔn³³⁵ θun²¹	酸笋	
+榨菜	za4 coi4	tsa⁵³ tsʰɔi⁵³	榨菜	
+豆腐皮	teu4 fu4 pi2	tʰɛu⁵³ fu⁵³ pʰi¹³	豆腐皮	
+腐竹	fu4 zuk1	fu⁵³ tsuk²²	腐竹	
+豆腐饼	teu4 fu4 biang3	tʰɛu⁵³ fu⁵³ piaŋ²¹		
+豆浆	teu4 ziong1	tʰɛu⁵³ tsiɔŋ³³⁵	豆浆	
+粉丝	fun3 thi1	fun²¹ θi³³⁵	粉丝	
+凉粉	liong2 fun3	liɔŋ¹³ fun²¹	凉粉	
+凉粉草	liong2 fun3 cau3	liɔŋ¹³ fun²¹ tsʰau²¹	凉粉草	
+白木耳	pak2 muk1 nzi3	pʰak⁵⁵ muk²² ȵi²¹	银耳	
+海带	hoi3 dai4	hɔi²¹ tai⁵³	海带	
+鸡油	gai1 jiu2	kai³³⁵ iu¹³	鸡油	
+地豆油	ti4 teu4 jiu2	tʰi⁵³ tʰɛu⁵³ iu¹³	花生油	
+芝麻油	zi1 ma2 jiu2	tsi³³⁵ ma¹³ iu¹³	芝麻油	
+料酒	liau4 ziu3	liau⁵³ tsiu²¹	料酒	
+葡萄酒	pu2 tau2 ziu3	pʰu¹³ tʰau¹³ tsiu²¹	葡萄酒	
+米酒	mi3 ziu3	mi²¹ tsiu²¹	米酒	
+烟叶	jen1 jap2	iɛn³³⁵ iap⁵⁵	烟叶	
+烟骨	jen1 gut1	iɛn³³⁵ kut²²	烟骨（烟叶的脉络）	
+火鸡	fo3 gai1	fɔ²¹ kai³³⁵	打火机	
+火鸡儿	fo3 gai1 r	fɔ²¹ kai³³⁵ ṇ⁰		
+烟灰	jen1 foi1	iɛn³³⁵ fɔi³³⁵	烟灰	
+烟纸	jen1 zi3	iɛn³³⁵ tsi²¹	烟纸	
+青菜味	ciang1 coi4 mui4	tsʰiaŋ³³⁵ tsʰɔi⁵³ mui⁵³	清汤、青菜汤	
+肉汤	nzuk1 tong1	ȵuk²² tʰɔŋ³³⁵	高汤	
+肚胈鳃	du3 pat2 thai2	tu²¹ pʰat⁵⁵ θai¹³	肚寡（没油水，饿得快）	
+颜色	ngan2 thet1	ŋan¹³ θɛt²²	颜色	
+花纹	fa1 vun2	fa³³⁵ vun¹³	花纹	
+记号	gi4 hau4	ki⁵³ hau⁵³	记号	
+点儿	diam3 r	tiam²¹ ṃ⁰	点儿（白点，黑点）	
+垃圾	lap1 thap1	lap²² θap²²	垃圾	
+爆罅	bau4 la4	pau⁵³ la⁵³		
+脚印	giok1 jang4	kiɔk²² iaŋ⁵³	脚印	
+揞紧耳公讲	qem1 gin3 nzi3 gung1 gong3	ɛm³³⁵ kin²¹ ȵi²¹ kuŋ³³⁵ kɔŋ²¹	耳语	
+声音	sang1 jim1	saŋ³³⁵ im³³⁵	声音	
+应声	jin4 sang1	in⁵³ saŋ³³⁵	回声	
+发梦	bot1 mung4	pɔt²² muŋ⁵³	梦	
+讲梦话	gong3 mung4 va4	kɔŋ²¹ muŋ⁵³ va⁵³	梦话	
+嘒嘒	fe2 fe4	fɛ¹³ fɛ⁵³	口哨	象声词
+东西	dung1 thi1	tuŋ³³⁵ θi³³⁵	东西（物）	
+手艺	siu3 nzi4	siu²¹ ȵi⁵³	手艺	
+工夫	gung1 fu1	kuŋ³³⁵ fu³³⁵	工作	
+工作	gung1 zok1	kuŋ³³⁵ tsɔk²²		
+坏事	fai4 thw4	fai⁵³ θɿ⁵³	坏事	
+道理	tau4 li1	tʰau⁵³ li³³⁵	道理	
+理由	li1 jiu2	li³³⁵ iu¹³	道理	
+脾气	pi2 si4	pʰi¹³ si⁵³	脾气	
+惯势	gan4 se4	kan⁵³ sɛ⁵³	习惯	
+记性	gi4 thin4	ki⁵³ θin⁵³	记性	
+总路线	zung3 lu4 then4	tsuŋ²¹ lu⁵³ θɛn⁵³	总路线	
+人民公社	nzin2 min2 gung1 sa1	ȵin¹³ min¹³ kuŋ³³⁵ sa³³⁵	人民公社	
+共产党	kiung4 than3 dong3	kʰiuŋ⁵³ θan²¹ tɔŋ²¹	共产党	
+共产主义	kiung4 than3 zu3 nzi4	kʰiuŋ⁵³ θan²¹ tsu²¹ ȵi⁵³	共产主义	
+社会主义	sa1 fui4 zu3 nzi4	sa³³⁵ fui⁵³ tsu²¹ ȵi⁵³	社会主义	
+资本主义	zw1 bun3 zu3 nzi4	tsɿ³³⁵ pun²¹ tsu²¹ ȵi⁵³	资本主义	
+工人阶级	gung1 nzin2 gai1 kip1	kuŋ³³⁵ ȵin¹³ kai³³⁵ kʰip²²	工人阶级	
+共青团	kiung4 ciang1 ton2	kʰiuŋ⁵³ tsʰiaŋ³³⁵ tʰɔn¹³	共青团	
+政治	zin4 ci4	tsin⁵³ tsʰi⁵³	政治	
+经济	gin1 zi4	kin³³⁵ tsi⁵³	经济	
+文化	vun2 fa4	vun¹³ fa⁵³	文化	
+教育	gau4 juk1	kau⁵³ iuk²²	教育	
+卫生	vui3 thang1	vui²¹ θaŋ³³⁵	卫生	
+政府	zin4 fu3	tsin⁵³ fu²¹	政府	
+革命	gak1 min4	kak²² min⁵³	革命	
+运动	jun4 tung4	iun⁵³ tʰuŋ⁵³	运动	
+政策	zin4 cak1	tsin⁵³ tsʰak²²	政策	
+民主	min2 zu3	min¹³ tsu²¹	民主	
+自由	cw4 jiu2	tsʰɿ⁵³ iu¹³	自由	
+和平	fo2 pin2	fɔ¹³ pʰin¹³	和平	
+平等	pin2 den3	pʰin¹³ tɛn²¹	平等	
+企业	ki1 nzap2	kʰi³³⁵ ȵap⁵⁵	企业	
+工业	gung1 nzap2	kuŋ³³⁵ ȵap⁵⁵	工业	
+工厂	gung1 cong3	kuŋ³³⁵ tsʰɔŋ²¹	工厂	
+技术	ki2 sut2	kʰi¹³ sut⁵⁵	技术	
+利益	li4 jit1	li⁵³ it²²	利益	
+整风	zin3 fung1	tsin²¹ fuŋ³³⁵	整风	
+态度	tai4 tu4	tʰai⁵³ tʰu⁵³	态度	
+经验	gin1 nzam4	kin³³⁵ ȵam⁵³	经验	
+计划	ge4 vak2	kɛ⁵³ vak⁵⁵	计划	
+意见	ji4 gen4	i⁵³ kɛn⁵³	意见	
+困难	kun4 nan2	kʰun⁵³ nan¹³	困难	
+错误	cok1 mu4	tsʰɔk²² mu⁵³	错误	
+缺点	ket1 diam3	kʰɛt²² tiam²¹	缺点	
+优点	jiu2 diam3	iu¹³ tiam²¹	优点	
+任务	nzim4 mu4	ȵim⁵³ mu⁵³	任务	
+办法	pan4 fat1	pʰan⁵³ fat²²	办法	
+证据	zin4 ki3	tsin⁵³ kʰi²¹	证据	
+报告	bau4 gau4	pau⁵³ kau⁵³	报告	
+觉悟	gok1 mu4	kɔk²² mu⁵³	觉悟	
+思想	thw1 thiong3	θɿ³³⁵ θiɔŋ²¹	思想	
+成分	sin2 fun4	sin¹³ fun⁵³	成分	
+国庆节	get1 kin4 zet1	kɛt²² kʰin⁵³ tsɛt²²	国庆节	
+儿童节	ji2 tung2 zet1	i¹³ tʰuŋ¹³ tsɛt²²	儿童节	
+元旦	jen2 dan4	iɛn¹³ tan⁵³	元旦	
+立场	lip2 cong2	lip⁵⁵ tsʰɔŋ¹³	立场	
+问题	mun4 ti2	mun⁵³ tʰi¹³	问题	
+成绩	sin2 zit1	sin¹³ tsit²²	成绩	
+水利	sui3 li4	sui²¹ li⁵³	水利	
+试验田	si4 nzam4 ten2	si⁵³ ȵam⁵³ tʰɛn¹³	试验田	
+托儿所	tok1 ji2 tho3	tʰɔk²² i¹³ θɔ²¹	托儿所	
+科学	ko1 hok2	kʰɔ³³⁵ hɔk⁵⁵	科学	
+卫星	vui3 thin1	vui²¹ θin³³⁵	卫星	
+火箭	fo3 zen4	fɔ²¹ tsɛn⁵³	火箭	
+甲伙	gap1 fo3	kap²² fɔ²¹	合伙	
+招牌	zau1 pai2	tsau³³⁵ pʰai¹³	招牌	
+广告	gong3 gau4	kɔŋ²¹ kau⁵³	广告	
+铺面	pu4 men4	pʰu⁵³ mɛn⁵³	铺面	
+摆摊	bai3 tan1	pai²¹ tʰan³³⁵	摆摊	
+大排档	tai4 pai2 dong4	tʰai⁵³ pʰai¹³ tɔŋ⁵³	大排档	
+布店	bu4 diam4	pu⁵³ tiam⁵³	布店	
+丝绸店	thi1 ciu2 diam4	θi³³⁵ tsʰiu¹³ tiam⁵³	丝绸店	
+百货	bak1 fo4	pak²² fɔ⁵³	百货店	
+杂货店	cap2 fo4 diam4	tsʰap⁵⁵ fɔ⁵³ tiam⁵³	杂货店	
+日杂店	nzit1 cap2 diam4	ȵit²² tsʰap⁵⁵ tiam⁵³	日杂店	
+粮店	liong2 diam4	liɔŋ¹³ tiam⁵³	粮店	
+米店	mi3 diam4	mi²¹ tiam⁵³		
+缸瓦铺	gong1 nga3 pu4	kɔŋ³³⁵ ŋa²¹ pʰu⁵³	瓷器店	
+书店	su1 diam4	su³³⁵ tiam⁵³	书店	
+理发店	li1 fat1 diam4	li³³⁵ fat²² tiam⁵³	理发店	
+猪肉摊	zu1 nzuk1 tan1	tsu³³⁵ ȵuk²² tʰan³³⁵	肉铺	
+油坊	jiu2 fong2	iu¹³ fɔŋ¹³	油坊	
+开业	hoi1 nzap2	hɔi³³⁵ ȵap⁵⁵	开业	
+停业	tin2 nzap2	tʰin¹³ ȵap⁵⁵	停业	
+搕斗	kep1 deu3	kʰɛp²² tɛu²¹	倒闭	
+开价	hoi1 ga4	hɔi³³⁵ ka⁵³	开价	
+还价	van2 ga4	van¹³ ka⁵³	还价	
+讲价	gong3 ga4	kɔŋ²¹ ka⁵³	谈价钱	
+分钱	bun1 cen2	pun³³⁵ tsʰɛn¹³	付钱	
+找散纸	zau3 than3 zi3	tsau²¹ θan²¹ tsi²¹	找钱	
+好生意	hau3 thang1 ji4	hau²¹ θaŋ³³⁵ i⁵³	买卖好	
+好先礼	hau3 then1 li1	hau²¹ θɛn³³⁵ li³³⁵		
+冇有生意	mau2 jiu1 thang1 ji4	mau¹³ iu³³⁵ θaŋ³³⁵ i⁵³	买卖清淡	
+得转本	det1 zon3 bun3	tɛt²² tsɔn²¹ pun²¹	保本	
+亏本	kui1 bun3	kʰui³³⁵ pun²¹	亏本	
+舌本	set2 bun3	sɛt⁵⁵ pun²¹		
+定钱	tin4 cen2	tʰin⁵³ tsʰɛn¹³	押金	
+做得过	zo4 det1 go4	tsɔ⁵³ tɛt²² kɔ⁵³	划算	
+大爽	tai4 thong3	tʰai⁵³ θɔŋ²¹	大擤	
+开销	hoi1 thiau1	hɔi³³⁵ θiau³³⁵	开销（帐目、度量衡）	
+收帐	siu1 zong4	siu³³⁵ tsɔŋ⁵³	收帐	
+出帐	cut1 zong4	tsʰut²² tsɔŋ⁵³	出帐	
+欠帐	kiam4 zai4	kʰiam⁵³ tsai⁵³	欠帐	
+赖帐	lai4 zong4	lai⁵³ tsɔŋ⁵³	赖帐	
+烂帐	lan4 zong4	lan⁵³ tsɔŋ⁵³	烂帐	
+发票	fat1 piau4	fat²² pʰiau⁵³	发票	
+收据	siu1 ki3	siu³³⁵ kʰi²¹	收据	
+存款	cun2 kan3	tsʰun¹³ kʰan²¹	存款	
+大张纸	tai4 zong1 zi3	tʰai⁵³ tsɔŋ³³⁵ tsi²¹	整钱	
+散纸	than3 zi3	θan²¹ tsi²¹	零钱	
+一分纸	jit1 fun1 zi3	it²² fun³³⁵ tsi²¹	一分钱	
+一角纸	jit1 gok1 zi3	it²² kɔk²² tsi²¹	一角钱	
+一蚊纸	jit1 mun1 zi3	it²² mun³³⁵ tsi²¹	一块钱	
+十蚊纸	sip2 mun1 zi3	sip⁵⁵ mun³³⁵ tsi²¹	十块钱	
+百蚊纸	bak1 mun1 zi3	pak²² mun³³⁵ tsi²¹	一百块钱	
+天平	ten1 piang2	tʰɛn³³⁵ pʰiaŋ¹³	天平	
+磅秤	bong3 cin4	pɔŋ²¹ tsʰin⁵³	磅秤	
+秤盘索	cin4 pan2 thok1	tsʰin⁵³ pʰan¹³ θɔk²²	秤盘索	
+头纽	teu2 neu3	tʰɛu¹³ nɛu²¹	头脑	
+二纽	nzi4 neu3	ȵi⁵³ nɛu²¹	二脑	
+过秤	go4 cin4	kɔ⁵³ tsʰin⁵³	过秤	
+过磅	go4 bong3	kɔ⁵³ pɔŋ²¹	过磅	
+秤尾翘	cin4 mui1 get2	tsʰin⁵³ mui³³⁵ kɛt⁵⁵	(称物时)称尾高	
+秤砣跌	cin4 to2 det1	tsʰin⁵³ tʰɔ¹³ tɛt²²	(称物时)称尾低	
+够秤	geu4 cin4	kɛu⁵³ tsʰin⁵³	够秤	
+打斧头	da3 bu3 teu2	ta²¹ pu²¹ tʰɛu¹³	打斧头（私下截留余款）	
+去学校	si4 hok2 gau3	si⁵³ hɔk⁵⁵ kau²¹	上学、适龄去读书	
+放朝	fong4 zau1	fɔŋ⁵³ tsau³³⁵	放学	中午
+放夜	fong4 ja4	fɔŋ⁵³ ia⁵³		下午
+偷走	teu1 zeu3	tʰɛu³³⁵ tsɛu²¹	逃学	
+旷课	kong4 ko4	kʰɔŋ⁵³ kʰɔ⁵³	旷课	
+全托	con2 tok1	tsʰɔn¹³ tʰɔk²²	全托（周末才回家）	
+半托	ban4 tok1	pan⁵³ tʰɔk²²	半托（晚上回家）	
+学费	hok2 fui4	hɔk⁵⁵ fui⁵³	学费	
+暑假	cu3 ga3	tsʰu²¹ ka²¹	暑假	
+寒假	hon2 ga3	hɔn¹³ ka²¹	寒假	
+上课	song1 ko4	sɔŋ³³⁵ kʰɔ⁵³	上课	
+下课	ha1 ko4	ha³³⁵ kʰɔ⁵³	下课	
+讲台	gong3 toi2	kɔŋ²¹ tʰɔi¹³	讲台	
+黑板	het1 ban3	hɛt²² pan²¹	黑板	
+粉笔	fun3 bit1	fun²¹ pit²²	粉笔	
+黑板擦	het1 ban3 cat1	hɛt²² pan²¹ tsʰat²²	板擦	
+点名簿	diam3 miang2 pu1	tiam²¹ miaŋ¹³ pʰu³³⁵	点名册	
+花名册	fa1 miang2 cak1	fa³³⁵ miaŋ¹³ tsʰak²²		
+惯尺	gan4 cak1	kan⁵³ tsʰak²²	戒尺	
+书包	su1 bau1	su³³⁵ pau³³⁵	书包	
+笔记簿	bit1 gi4 pu1	pit²² ki⁵³ pʰu³³⁵	笔记本	
+书本	su1 bun3	su³³⁵ pun²¹	课本	
+胶擦	gau1 cat1	kau³³⁵ tsʰat²²	橡皮	
+笔盒	bit1 hap2	pit²² hap⁵⁵	笔盒	
+铅笔刀	jen2 bit1 dau1	iɛn¹³ pit²² tau³³⁵	铅笔刀	
+圆规	jen2 kui1	iɛn¹³ kʰui³³⁵	圆规	
+三角板	tham1 gok1 ban3	θam³³⁵ kɔk²² pan²¹	三角板	
+作文簿	zok1 vun2 pu1	tsɔk²² vun¹³ pʰu³³⁵	作文本	
+算术簿	thon4 sut2 pu1	θɔn⁵³ sut⁵⁵ pʰu³³⁵	算术簿	
+大字本	tai4 thw4 bun3	tʰai⁵³ θɿ⁵³ pun²¹	大字本	
+宣纸	then1 zi3	θɛn³³⁵ tsi²¹	宣纸	
+占水	zam4 sui3	tsam⁵³ sui²¹	渗（指墨水透过纸）	
+毛笔	mau1 bit1	mau³³⁵ pit²²	毛笔	
+笔塔	bit1 tap1	pit²² tʰap²²	笔帽	
+笔筒	bit1 tung2	pit²² tʰuŋ¹³	笔筒	
+蜡笔	lap2 bit1	lap⁵⁵ pit²²	蜡笔	
+读书人	tuk2 su1 nzin2	tʰuk⁵⁵ su³³⁵ ȵin¹³	读书人	
+知书识礼	di1 su1 sit1 li1	ti³³⁵ su³³⁵ sit²² li³³⁵	知书识墨	
+识字嘅	sit1 thw4 ge3	sit²² θɿ⁵³ kɛ²¹	识字的	
+冇识字嘅	mau2 sit1 thw4 ge3	mau¹³ sit²² θɿ⁵³ kɛ²¹	不识字的	
+读书	tuk2 su1	tʰuk⁵⁵ su³³⁵	读书	
+温习	vun1 thip2	vun³³⁵ θip⁵⁵	温书	
+默写	met2 thia3	mɛt⁵⁵ θia²¹	默书	
+听写	tang1 thia3	tʰaŋ³³⁵ θia²¹	听写	
+语文	nzi1 vun2	ȵi³³⁵ vun¹³	语文	
+算术	thon4 sut2	θɔn⁵³ sut⁵⁵	算术	
+生字	thang1 thw4	θaŋ³³⁵ θɿ⁵³	生字	
+作文	zok1 vun2	tsɔk²² vun¹³	作文	
+日记	nzit1 gi4	ȵit²² ki⁵³	日记	
+考场	kau3 cong2	kʰau²¹ tsʰɔŋ¹³	考场	
+考试	kau3 si4	kʰau²¹ si⁵³	考试	
+第一名	ti4 jit1 miang2	tʰi⁵³ it²² miaŋ¹³	头名	
+尾名	mui1 miang2	mui³³⁵ miaŋ¹³	末名	
+毕业	bit1 nzap2	pit²² ȵap⁵⁵	毕业	
+肄业	thi4 nzap2	θi⁵³ ȵap⁵⁵	肄业	
+文凭	vun2 pang2	vun¹³ pʰaŋ¹³	文凭	
+字帖	thw4 tiap1	θɿ⁵³ tʰiap²²	字帖	
+临帖	lim2 tiap1	lim¹³ tʰiap²²	临帖	
+写白水字	thia3 pak2 sui3 thw4	θia²¹ pʰak⁵⁵ sui²¹ θɿ⁵³	写白字	
+漏字	leu4 thw4	lɛu⁵³ θɿ⁵³	掉字	
+草稿	cau3 gau3	tsʰau²¹ kau²¹	草稿	
+打草稿	da3 cau3 gau3	ta²¹ tsʰau²¹ kau²¹	起稿子	
+一点	jit1 diam3	it²² tiam²¹	一点	
+一横	jit1 vang2	it²² vaŋ¹³	一横	
+一竖	jit1 su4	it²² su⁵³	一竖	
+一撇	jit1 pet1	it²² pʰɛt²²	一撇	
+一捺	jit1 nat1	it²² nat²²	一捺	
+一勾	jit1 geu1	it²² kɛu³³⁵	一勾	
+一挑	jit1 tiau1	it²² tʰiau³³⁵	一挑	
+一划	jit1 vak2	it²² vak⁵⁵	一画	
+偏旁	pen1 pong2	pʰɛn³³⁵ pʰɔŋ¹³	偏旁儿	
+单人旁	dan1 nzin2 pong2	tan³³⁵ ȵin¹³ pʰɔŋ¹³	立人儿(亻)	
+双人旁	thung1 nzin2 pong2	θuŋ³³⁵ ȵin¹³ pʰɔŋ¹³	双立人儿(彳)	
+方框旁	fong1 kang1 pong2	fɔŋ³³⁵ kʰaŋ³³⁵ pʰɔŋ¹³	四框栏儿(囗)	
+宝盖头	bau3 goi4 teu2	pau²¹ kɔi⁵³ tʰɛu¹³	宝盖儿(宀)	
+假宝盖	ga3 bau3 goi4	ka²¹ pau²¹ kɔi⁵³	秃宝盖儿(冖)	
+竖心旁	su4 thim1 pong2	su⁵³ θim³³⁵ pʰɔŋ¹³	竖心旁(忄)	
+硬狗耳	ngang4 geu3 nzi3	ŋaŋ⁵³ kɛu²¹ ȵi²¹	单耳刀儿(卩)	
+狗耳旁	geu3 nzi3 pong2	kɛu²¹ ȵi²¹ pʰɔŋ¹³	双耳刀儿(阝)	
+左狗耳	zo3 geu3 nzi3	tsɔ²¹ kɛu²¹ ȵi²¹	左耳刀儿(阝)	
+右狗耳	jiu4 geu3 nzi3	iu⁵³ kɛu²¹ ȵi²¹	右耳刀儿(阝)	
+反文旁	fan3 vun2 pong2	fan²¹ vun¹³ pʰɔŋ¹³	反文旁(攵)	
+提土旁	ti2 tu3 pong2	tʰi¹³ tʰu²¹ pʰɔŋ¹³	提土旁	
+竹枝头	zuk1 zi1 teu2	tsuk²² tsi³³⁵ tʰɛu¹³	竹字头儿	
+火字旁	fo3 thw4 pong2	fɔ²¹ θɿ⁵³ pʰɔŋ¹³	火字旁	
+四点底	thi4 diam3 dai3	θi⁵³ tiam²¹ tai²¹	四点(灬)	
+三点水	tham1 diam3 sui3	θam³³⁵ tiam²¹ sui²¹	三点水(氵)	
+两点水	liong3 diam3 sui3	liɔŋ²¹ tiam²¹ sui²¹	两点水(冫)	
+病床边	piang4 cong2 ben1	pʰiaŋ⁵³ tsʰɔŋ¹³ pɛn³³⁵	病旁儿(疒)	
+走之底	zeu3 zi1 dai3	tsɛu²¹ tsi³³⁵ tai²¹	走之儿(辶)	
+扭丝旁	niu3 thi1 pong2	niu²¹ θi³³⁵ pʰɔŋ¹³	绞丝旁(纟)	
+提手旁	ti2 siu3 pong2	tʰi¹³ siu²¹ pʰɔŋ¹³	提手旁(扌)	
+草字头	cau3 thw4 teu2	tsʰau²¹ θɿ⁵³ tʰɛu¹³	草字头(艹)	
+踢鸡毛燕儿	tiak1 gai1 mau1 jen4 r	tʰiak²² kai³³⁵ mau³³⁵ iɛn⁵³ ṇ⁰	踢毽儿（游戏、玩具）	
+打石儿	da3 sak2 r	ta²¹ sak⁵⁵ ŋ̇⁰	抓子儿	
+弹榄角核	dek2 lam3 gok1 fut2	tɛk⁵⁵ lam²¹ kɔk²² fut⁵⁵	弹球儿	
+打水撇	da3 sui3 pet1	ta²¹ sui²¹ pʰɛt²²	打水飘儿	
+撇水撇	pet1 sui3 pet1	pʰɛt²² sui²¹ pʰɛt²²		
+跳飞机	tiau4 fui1 gi1	tʰiau⁵³ fui³³⁵ ki³³⁵	跳房子	
+跳绳	tiau4 sun2	tʰiau⁵³ sun¹³	跳绳	
+搒掹	bang1 man4	paŋ³³⁵ man⁵³	拔河	
+搒缆	bang1 lam4	paŋ³³⁵ lam⁵³		
+匽伏儿	biang4 puk2 r	piaŋ⁵³ pʰuk⁵⁵ ŋ̇⁰	躲迷藏	
+跳双杠	tiau4 thung1 gong4	tʰiau⁵³ θuŋ³³⁵ kɔŋ⁵³	跳双杠	
+碾铁圈	len4 tet1 ken1	lɛn⁵³ tʰɛt²² kʰɛn³³⁵	滚铁环	
+打胶箭	da3 gau1 zen4	ta²¹ kau³³⁵ tsɛn⁵³	打弹弓	
+教杰落	gau4 ket2 lok2	kau⁵³ kʰɛt⁵⁵ lɔk⁵⁵	打砣螺	
+挑绳	tiau1 sun2	tʰiau³³⁵ sun¹³	翻绳	
+石头剪刀布	sak2 teu2 zen3 dau1 bu4	sak⁵⁵ tʰɛu¹³ tsɛn²¹ tau³³⁵ pu⁵³	拳槌包剪	
+不倒翁	but1 dau3 jung1	put²² tau²¹ iuŋ³³⁵	不倒翁	
+牌九	pai2 giu3	pʰai¹³ kiu²¹	牌九	
+麻雀	ma2 ziok1	ma¹³ tsiɔk²²	麻将	
+落注	lok2 zu4	lɔk⁵⁵ tsu⁵³	压宝	
+烧纸炮	sau1 zi3 pau4	sau³³⁵ tsi²¹ pʰau⁵³	放鞭炮	
+烟花	jen1 fa1	iɛn³³⁵ fa³³⁵	烟火	
+杰炮	ket2 pau4	kʰɛt⁵⁵ pʰau⁵³	火柴炮	
+杰炮儿	ket2 pau4 r	kʰɛt⁵⁵ pʰau⁵³ ŋ̇⁰		
+水唧筒	sui3 zet2 tung2	sui²¹ tsɛt⁵⁵ tʰuŋ¹³	唧水筒	
+嚗筒儿	bak2 tung2 r	pak⁵⁵ tʰuŋ¹³ ŋ̇⁰	噼啪筒	
+影相	jang3 thiang4	iaŋ²¹ θiaŋ⁵³	照像	
+象棋	thiong4 ki2	θiɔŋ⁵³ kʰi¹³	象棋	
+作棋	zok1 ki2	tsɔk²² kʰi¹³	下棋	
+老师	lau3 thai4	lau²¹ θai⁵³	帅	
+坐上	co1 song1	tsʰɔ³³⁵ sɔŋ³³⁵	坐上	
+坐下	co1 ha1	tsʰɔ³³⁵ ha³³⁵	坐落	
+坐出	co1 cut1	tsʰɔ³³⁵ tsʰut²²	坐出	
+梗马脚	kang4 ma1 giok1	kʰaŋ⁵³ ma³³⁵ kiɔk²²	绊马脚	
+立中炮出马	lip2 zung1 pau4 cut1 ma1	lip⁵⁵ tsuŋ³³⁵ pʰau⁵³ tsʰut²² ma³³⁵	中攻炮，马来罩	
+壅卒	qung3 zut1	uŋ²¹ tsut²²	拱卒	
+卒过河当车使	zut1 go4 ho2 dong1 gi1 thw3	tsut²² kɔ⁵³ hɔ¹³ tɔŋ³³⁵ ki³³⁵ θɿ²¹	卒思过河当车使	
+起士	si3 thw4	si²¹ θɿ⁵³	上士	
+落士	lok2 thw4	lɔk⁵⁵ θɿ⁵³	落士	
+飞象	fui1 thiong4	fui³³⁵ θiɔŋ⁵³	飞象	
+落象	lok2 thiong4	lɔk⁵⁵ θiɔŋ⁵³	落象	
+将军	ziong1 giun1	tsiɔŋ³³⁵ kiun³³⁵	将军	
+和棋	fo2 ki2	fɔ¹³ kʰi¹³	和棋	
+围棋	vui2 ki2	vui¹³ kʰi¹³	围棋	
+乌子	vu1 zw3	vu³³⁵ tsɿ²¹	黑子	
+白子	pak2 zw3	pʰak⁵⁵ tsɿ²¹	白子	
+军棋	giun1 ki2	kiun³³⁵ kʰi¹³	军棋	
+飞行棋	fui1 hang2 ki2	fui³³⁵ haŋ¹³ kʰi¹³	飞行棋	
+跳棋	tiau4 ki2	tʰiau⁵³ kʰi¹³	跳棋	
+打牌儿	da3 peng1 r	ta²¹ pʰɛŋ³³⁵ ŋ̇⁰	打扑克	
+大王	tai4 vong2	tʰai⁵³ vɔŋ¹³	大王	
+细王	the4 vong2	θɛ⁵³ vɔŋ¹³	小王	
+二王	nzi4 vong2	ȵi⁵³ vɔŋ¹³	小王	
+烟儿	jen1 r	iɛn³³⁵ ṇ⁰	烟崽（扑克牌的 A）	
+嫲儿	man2 r	man¹³ ṇ⁰	扑克牌的 Q	
+觅督	met1 duk1	mɛt²² tuk²²	红桃	
+榄角	lam3 gok1	lam²¹ kɔk²²	方片	
+同花顺	tung2 fa1 sun4	tʰuŋ¹³ fa³³⁵ sun⁵³	同花	
+打上游	da3 song4 jiu2	ta²¹ sɔŋ⁵³ iu¹³	压大（争上游）	
+打六十	da3 luk1 sip2	ta²¹ luk²² sip⁵⁵	打百分	
+打升级	da3 sin1 kip1	ta²¹ sin³³⁵ kʰip²²	打拖拉机	
+打七五	da3 cit1 ngh3	ta²¹ tsʰit²² ŋ̇²¹	打七鬼	
+贡牌	gung4 pai2	kuŋ⁵³ pʰai¹³		
+赔牌	poi2 pai2	pʰɔi¹³ pʰai¹³		
+打仰铲	da3 ngong1 can3	ta²¹ ŋɔŋ³³⁵ tsʰan²¹	仰泳	
+打水鼓	da3 sui3 gu3	ta²¹ sui²¹ ku²¹	自由泳	
+踩水	cai3 sui3	tsʰai²¹ sui²¹		
+沕水	mi4 sui3	mi⁵³ sui²¹	潜水	
+打球	da3 kiu2	ta²¹ kʰiu¹³	打球	
+打球赛	da3 kiu2 thai4	ta²¹ kʰiu¹³ θai⁵³	赛球	
+台球	toi2 kiu2	tʰɔi¹³ kʰiu¹³	乒乓球	
+光拍	gong1 pak1	kɔŋ³³⁵ pʰak²²	光板	
+海棉拍	hoi3 men2 pak1	hɔi²¹ mɛn¹³ pʰak²²	海棉拍	
+篮球	lam2 kiu2	lam¹³ kʰiu¹³	篮球	
+排球	pai2 kiu2	pʰai¹³ kʰiu¹³	排球	
+足球	zuk1 kiu2	tsuk²² kʰiu¹³	足球	
+羽毛球	ji1 mau1 kiu2	i³³⁵ mau³³⁵ kʰiu¹³	羽毛球	
+淘汰	tau2 tai4	tʰau¹³ tʰai⁵³	淘汰（出局）	
+打输	da3 su1	ta²¹ su³³⁵	打败	
+跳远	tiau4 jen3	tʰiau⁵³ iɛn²¹	跳远	
+跳高	tiau4 gau1	tʰiau⁵³ kau³³⁵	跳高	
+打太极拳	da3 tai4 kit2 ken2	ta²¹ tʰai⁵³ kʰit⁵⁵ kʰɛn¹³	打太极拳	
+做气功	zo4 si4 gung1	tsɔ⁵³ si⁵³ kuŋ³³⁵	做气功	
+翻困斗	fan1 kun4 deu3	fan³³⁵ kʰun⁵³ tɛu²¹	空翻	
+倒立	dau3 lip2	tau²¹ lip⁵⁵	倒立	
+舞狮子	mu3 thw1 zw3	mu²¹ θɿ³³⁵ tsɿ²¹	舞狮子	
+舞龙	mu3 lung2	mu²¹ luŋ¹³	舞龙	
+踩竹脚	cai3 zuk1 giok1	tsʰai²¹ tsuk²² kiɔk²²	踩高跷	
+舞剑	mu3 giam4	mu²¹ kiam⁵³	舞剑	
+扭秧歌	niu3 jong1 go1	niu²¹ iɔŋ³³⁵ kɔ³³⁵	扭秧歌	
+打腰鼓	da3 jau1 gu3	ta²¹ iau³³⁵ ku²¹	打腰鼓	
+说书	sot1 su1	sɔt²² su³³⁵	说书	
+木头戏	muk1 teu2 si4	muk²² tʰɛu¹³ si⁵³	木偶戏	
+皮影戏	pi2 jang3 si4	pʰi¹³ iaŋ²¹ si⁵³	皮影戏	
+戏剧	si4 git1	si⁵³ kit²²	戏剧	
+京剧	gin1 git1	kin³³⁵ kit²²	京剧	
+大戏	tai4 si4	tʰai⁵³ si⁵³	粤剧	
+粤曲	jet2 kiuk1	iɛt⁵⁵ kʰiuk²²	粤曲	
+桂剧	gui4 git1	kui⁵³ kit²²	邕剧	
+话剧	va4 git1	va⁵³ kit²²	话剧	
+戏院	si4 jen4	si⁵³ iɛn⁵³	戏院	
+戏台	si4 toi2	si⁵³ tʰɔi¹³	戏台	
+演员	jen3 jen2	iɛn²¹ iɛn¹³	演员	
+演员	jin2 jen2	in¹³ iɛn¹³	演员	
+戏班佬	si4 ban1 lau3	si⁵³ pan³³⁵ lau²¹		
+花脸	fa1 liam4	fa³³⁵ liam⁵³	花脸	
+小丑	thiau3 ciu3	θiau²¹ tsʰiu²¹	小丑	
+老生	lau3 thang1	lau²¹ θaŋ³³⁵	老生	
+小生	thiau3 thang1	θiau²¹ θaŋ³³⁵	小生	
+武生	vu1 thang1	vu³³⁵ θaŋ³³⁵	武生	
+刀马旦	dau1 ma1 dan4	tau³³⁵ ma³³⁵ tan⁵³	刀马旦	
+老旦	lau3 dan4	lau²¹ tan⁵³	老旦	
+青衣	ciang1 ji1	tsʰiaŋ³³⁵ i³³⁵	青衣	
+花旦	fa1 dan4	fa³³⁵ tan⁵³	花旦	
+小旦	thiau3 dan4	θiau²¹ tan⁵³	小旦	
+鬼面壳	gui3 men4 hok1	kui²¹ mɛn⁵³ hɔk²²	面具	
+天朦朦光	ten1 mung1 mung1 gong1	tʰɛn³³⁵ muŋ³³⁵ muŋ³³⁵ kɔŋ³³⁵	破晓	
+天光	ten1 gong1	tʰɛn³³⁵ kɔŋ³³⁵	天亮	
+落岭	lok2 liang1	lɔk⁵⁵ liaŋ³³⁵	落（太阳落）	
+夜麻	la2 ma2	la¹³ ma¹³	薄暮（天快黑）	
+暗断	qam4 ton1	am⁵³ tʰɔn³³⁵		
+天狗食日	ten1 geu3 sit2 nzit1	tʰɛn³³⁵ kɛu²¹ sit⁵⁵ ȵit²²	日蚀	
+天狗食月	ten1 geu3 sit2 nzet2	tʰɛn³³⁵ kɛu²¹ sit⁵⁵ ȵɛt⁵⁵	月蚀	
+雷劈	lui2 piak1	lui¹³ pʰiak²²	雷击	
+火蛇眨	fo3 sa2 jap2	fɔ²¹ sa¹³ iap⁵⁵	打闪	
+落水	lok2 sui3	lɔk⁵⁵ sui²¹	下雨	
+出大风	cut1 tai4 fung1	tsʰut²² tʰai⁵³ fuŋ³³⁵	刮风	
+浸死	zim4 thi3	tsim⁵³ θi²¹	淹死	
+搒长	bang1 cong2	paŋ³³⁵ tsʰɔŋ¹³	伸长	
+爆味	bau4 mui4	pau⁵³ mui⁵³	皲裂	
+爆肩公	bau4 gen1 gung1	pau⁵³ kɛn³³⁵ kuŋ³³⁵		
+铺铺散	pia1 pia1 than3	pʰia³³⁵ pʰia³³⁵ θan²¹	散（辫子散）	
+梗稳	kang4 vun3	kʰaŋ⁵³ vun²¹	绊住	
+絯倒	kai3 dau3	kʰai²¹ tau²¹		
+梗倒	kang4 dau3	kʰaŋ⁵³ tau²¹		脚绊到东西
+挭倒	gang4 dau3	kaŋ⁵³ tau²¹		脚踢到东西
+浮面	feu2 men4	fɛu¹³ mɛn⁵³	浮（浮在水面）	
+沉底	cim2 dai3	tsʰim¹³ tai²¹	沉（沉到水低）	
+捩捩转	lit1 lit1 zon3	lit²² lit²² tsɔn²¹	旋转	
+出烟	cut1 jen1	tsʰut²² iɛn³³⁵	冒烟	
+火烧屋	fo3 sau1 quk1	fɔ²¹ sau³³⁵ uk²²	着火、房子着火了	
+火烧岭	fo3 sau1 liang1	fɔ²¹ sau³³⁵ liaŋ³³⁵	烧（野火烧山）	
+爆炸	pau4 za4	pʰau⁵³ tsa⁵³	爆炸（地雷爆炸了）	
+光头勺	gong1 teu2 sok2	kɔŋ³³⁵ tʰɛu¹³ sɔk⁵⁵	秃（头秃了）	
+停鲜	tin2 then1	tʰin¹³ θɛn³³⁵	沉淀	
+颠倒	diam1 dau4	tiam³³⁵ tau⁵³	颠倒（筷子颠倒了）	
+四边摆	thi4 ben1 bai3	θi⁵³ pɛn³³⁵ pai²¹	摆动	
+发霉	bot1 moi1	pɔt²² mɔi³³⁵	发霉	
+黦绝绝	mut1 cet2 cet2	mut²² tsʰɛt⁵⁵ tsʰɛt⁵⁵	糟（衣服太旧而变成不结实了）	
+脱色	tot1 thet1	tʰɔt²² θɛt²²	褪色	
+掌屋	zong3 quk1	tsɔŋ²¹ uk²²	守（狗守门）	
+拂尾	fit2 mui1	fit⁵⁵ mui³³⁵	摇尾（狗摇尾）	
+着虫	cok2 cung2	tsʰɔk⁵⁵ tsʰuŋ¹³	蛀（虫蛀木头）	
+骨哚	gut1 dok2	kut²² tɔk⁵⁵	叫（母鸡下蛋时叫）	
+赞去赞转	zan4 si4 zan4 zon3	tsan⁵³ si⁵³ tsan⁵³ tsɔn²¹	打滚	
+喑水	qam4 sui3	am⁵³ sui²¹	泡水（水牛泡水）	
+暗湴	qam4 pan4	am⁵³ pʰan⁵³	滚泥（水牛滚泥）	
+打交	da3 gau1	ta²¹ kau³³⁵	打架（牛打架）	
+寸壳	cun4 hok1	tsʰun⁵³ hɔk²²	蜕壳（蝉脱壳）	
+寸皮	cun4 pi2	tsʰun⁵³ pʰi¹³	脱皮	
+褪皮	tun4 pi2	tʰun⁵³ pʰi¹³		
+结网	get1 mong3	kɛt²² mɔŋ²¹	结网（蜘蛛结网）	
+结窦	get1 deu4	kɛt²² tɛu⁵³	做窝（鸟儿做窝）	
+到草	dau4 cau3	tau⁵³ tsʰau²¹	反刍（牛反刍）	
+走寥	zeu3 lau4	tsɛu²¹ lau⁵³	发情	
+起生	si3 thang1	si²¹ θaŋ³³⁵		
+菰窦	pu4 deu4	pʰu⁵³ tɛu⁵³	抱窝（鸡抱窝）	
+爆芽	bau4 nga2	pau⁵³ ŋa¹³	发芽（种子发芽）	
+蜕芽	tun4 nga2	tʰun⁵³ ŋa¹³	发芽	
+寸芽	cun4 nga2	tsʰun⁵³ ŋa¹³		
+打花	da3 fa1	ta²¹ fa³³⁵	开花	
+成果	sang2 go3	saŋ¹³ kɔ²¹	结果	
+冇係	mau2 he4	mau¹³ hɛ⁵³	不是（这不是我的）	
+冇有	mau2 jiu1	mau¹³ iu³³⁵	没有（我没有书）	
+转来	zon3 loi2	tsɔn²¹ lɔi¹³	回来	
+转去	zon3 si4	tsɔn²¹ si⁵³	回去	
+出来	cut1 loi2	tsʰut²² lɔi¹³	出来	
+出去	cut1 si4	tsʰut²² si⁵³	出去	
+落来	lok2 loi2	lɔk⁵⁵ lɔi¹³	进来	
+落去	lok2 si4	lɔk⁵⁵ si⁵³	进去	
+上来	song1 loi2	sɔŋ³³⁵ lɔi¹³	上来	
+上去	song1 si4	sɔŋ³³⁵ si⁵³	上去	
+下来	ha1 loi2	ha³³⁵ lɔi¹³	下来	
+下去	ha1 si4	ha³³⁵ si⁵³	下去	
+到下儿	dau4 han4 r	tau⁵³ han⁵³ ṇ⁰	将要（我将要走了）	
+应当	jin1 dong1	in³³⁵ tɔŋ³³⁵	应当	
+应该	jin1 goi1	in³³⁵ kɔi³³⁵	应该	
+你来得冇	nzi2 loi2 det1 mau2	ȵi¹³ lɔi¹³ tɛt²² mau¹³	能（你能来吗）	
+记得	gi4 det1	ki⁵³ tɛt²²	记得	
+大忘神	tai4 mong4 sin2	tʰai⁵³ mɔŋ⁵³ sin¹³	忘记	
+心痛	thim1 tung4	θim³³⁵ tʰuŋ⁵³	心疼（心疼自己的东西）	
+高兴	gau1 sin4	kau³³⁵ sin⁵³	高兴	
+欢喜	fon1 si3	fɔn³³⁵ si²¹		
+合心水	hap2 thim1 sui3	hap⁵⁵ θim³³⁵ sui²¹	满意	
+眼热	ngan3 nzet2	ŋan²¹ ȵɛt⁵⁵	嫉妒	
+舍得	sa3 det1	sa²¹ tɛt²²	舍得	
+大舍	tai4 sa3	tʰai⁵³ sa²¹	舍得	
+发恶	bot1 qok1	pɔt²² ɔk²²	发怒	
+焗气	guk2 si3	kuk⁵⁵ si²¹	气（气坏了）	
+惊跳	giang1 tiau4	kiaŋ³³⁵ tʰiau⁵³	惊跳	
+怕丑	pa4 ciu3	pʰa⁵³ tsʰiu²¹	害羞	
+冇面	mau2 men4	mau¹³ mɛn⁵³	丢脸	
+发愁	bot1 theu2	pɔt²² θɛu¹³	发愁	
+痛苦	tung4 ku3	tʰuŋ⁵³ kʰu²¹	痛苦	
+后悔	heu4 fui3	hɛu⁵³ fui²¹	后悔	
+反鬼	fan3 gui3	fan²¹ kui²¹	反悔	
+灰心	foi1 thim1	fɔi³³⁵ θim³³⁵	灰心	
+留心	liu2 thim1	liu¹³ θim³³⁵	留心	
+担心	dam1 thim1	tam³³⁵ θim³³⁵	担心	
+要紧	jau4 gin3	iau⁵³ kin²¹	着急	
+可怜	ko3 len2	kʰɔ²¹ lɛn¹³	可怜	
+可惜	ko3 thit1	kʰɔ²¹ θit²²	可惜	
+心服	thim1 fuk2	θim³³⁵ fuk⁵⁵	心服	
+佩服	pui4 fuk2	pʰui⁵³ fuk⁵⁵	佩服	
+尊敬	zun1 gin4	tsun³³⁵ kin⁵³	尊敬	
+忍耐	nzun1 nai4	ȵun³³⁵ nai⁵³	忍耐	
+忍受	nzun1 siu4	ȵun³³⁵ siu⁵³	忍受	
+发病	bot1 piang4	pɔt²² pʰiaŋ⁵³	生病	
+浪倒	long4 dau3	lɔŋ⁵³ tau²¹	着凉（受冷）	
+发烧	fat1 sau1	fat²² sau³³⁵	发烧	
+发热	fat1 nzet2	fat²² ȵɛt⁵⁵		
+咧㜣	le4 nen4	lɛ⁵³ nɛn⁵³	吐奶（小孩吐奶）	
+头那晕	teu2 na2 fun2	tʰɛu¹³ na¹³ fun¹³	晕（头晕）	
+冇知人事	mau2 di1 nzin2 thw4	mau¹³ ti³³⁵ ȵin¹³ θɿ⁵³	昏迷	
+抽筋	ciu1 gin1	tsʰiu³³⁵ kin³³⁵	抽筋	
+发颤风	bot1 tan2 fung1	pɔt²² tʰan¹³ fuŋ³³⁵	抽搐（抽风）	
+气紧	si4 gin3	si⁵³ kin²¹	喘	
+肚胈坏	du3 pat2 fai4	tu²¹ pʰat⁵⁵ fai⁵³		
+出天花	cut1 ten1 fa1	tsʰut²² tʰɛn³³⁵ fa³³⁵	出天花	
+递倒	ce4 dau3	tsʰɛ⁵³ tau²¹	传染	
+眼花	ngan3 fa1	ŋan²¹ fa³³⁵	眼花	
+受伤	siu4 song1	siu⁵³ sɔŋ³³⁵	受伤	
+发癫	bot1 den1	pɔt²² tɛn³³⁵	发疯（神经失常）	
+过位	go4 vui4	kɔ⁵³ vui⁵³	（委婉说法	
+冇在	mau2 coi1	mau¹³ tsʰɔi³³⁵	（委婉说法	
+转老屋	zon3 lau3 quk1	tsɔn²¹ lau²¹ uk²²	（委婉说法	
+少年亡	sau4 nzen2 mong2	sau⁵³ ȵɛn¹³ mɔŋ¹³	夭亡	
+发瘟死	bot1 vun1 thi3	pɔt²² vun³³⁵ θi²¹	瘟死	
+做媒	zo4 moi2	tsɔ⁵³ mɔi¹³	做媒	
+订婚	dang4 fun1	taŋ⁵³ fun³³⁵	订婚	
+订婚	dang1 fun1	taŋ³³⁵ fun³³⁵		
+结婚	get1 fun1	kɛt²² fun³³⁵	结婚	
+招上门	zau1 song1 mun2	tsau³³⁵ sɔŋ³³⁵ mun¹³	招赘（招女婿）	
+上门	song1 mun2	sɔŋ³³⁵ mun¹³	入赘（上门）	
+转门	zon3 mun2	tsɔn²¹ mun¹³	回门	
+带有身	dai4 jiu1 sin1	tai⁵³ iu³³⁵ sin³³⁵	怀孕	
+接生	ziap1 thang1	tsiap²² θaŋ³³⁵	接生	
+做月	zo4 nzet2	tsɔ⁵³ ȵɛt⁵⁵	坐月子	
+出月	cut1 nzet2	tsʰut²² ȵɛt⁵⁵	满月	
+拱手	gung3 siu3	kuŋ²¹ siu²¹	作揖	
+额头	ngak2 teu2	ŋak⁵⁵ tʰɛu¹³	磕头	
+拜堂	bai4 tong2	pai⁵³ tʰɔŋ¹³	拜堂	
+算命	thon4 miang4	θɔn⁵³ miaŋ⁵³	算命	
+卜卦	buk1 ga4	puk²² ka⁵³	卜卦	
+保佑	bau3 jiu4	pau²¹ iu⁵³	保佑	
+祭祀	zi4 thw4	tsi⁵³ θɿ⁵³	祭祀（祭祀祖先）	
+当天拜	dong1 ten1 bai4	tɔŋ³³⁵ tʰɛn³³⁵ pai⁵³	祭天	
+供神	gung4 sin2	kuŋ⁵³ sin¹³	供神	
+掣鬼	cet2 gui3	tsʰɛt⁵⁵ kui²¹	驱鬼	
+念经	nzam4 gin1	ȵam⁵³ kin³³⁵	念经	
+打醮	da3 ziau4	ta²¹ tsiau⁵³	打斋（打醮）	
+招魂	zau1 fun2	tsau³³⁵ fun¹³	招魂	
+喃么	nam1 mo1	nam³³⁵ mɔ³³⁵	超度（超度亡魂）	
+过节	go4 zet1	kɔ⁵³ tsɛt²²	过节	
+抬头	toi2 teu2	tʰɔi¹³ tʰɛu¹³	抬头	
+仰头	ngong1 teu2	ŋɔŋ³³⁵ tʰɛu¹³	仰头	
+低头	dai1 teu2	tai³³⁵ tʰɛu¹³	低头	
+点头	diam3 teu2	tiam²¹ tʰɛu¹³	点头	
+摇头	jau2 teu2	iau¹³ tʰɛu¹³	摇头	
+转头	zon3 teu2	tsɔn²¹ tʰɛu¹³	回头（回头看）	
+侧头	zet1 teu2	tsɛt²² tʰɛu¹³	侧头	
+捩面	lit1 men4	lit²² mɛn⁵³	转脸	
+扭面	niu3 men4	niu²¹ mɛn⁵³	转脸	
+笑微微	thiau4 ve1 ve1	θiau⁵³ vɛ³³⁵ vɛ³³⁵	微笑	
+大笑	tai4 thiau4	tʰai⁵³ θiau⁵³	大笑	
+叫嘴	giau4 zoi4	kiau⁵³ tsɔi⁵³	哭	
+搬古儿	ban1 gun3 r	pan³³⁵ kun²¹ ṇ⁰	讲（讲故事）	
+应承	jin1 sin2	in³³⁵ sin¹³	答应（允诺）	
+吩咐	fun1 fu4	fun³³⁵ fu⁵³	吩咐	
+车大炮	ce1 tai4 pau4	tsʰɛ³³⁵ tʰai⁵³ pʰau⁵³	夸口	
+车大炮	ca1 tai4 pau4	tsʰa³³⁵ tʰai⁵³ pʰau⁵³	夸口	
+做佢媒	zo4 gi2 ma3	tsɔ⁵³ ki¹³ ma²¹	怂恿	
+告状	gau4 cong4	kau⁵³ tsʰɔŋ⁵³	告状	
+唱歌	cong4 go1	tsʰɔŋ⁵³ kɔ³³⁵	唱歌	
+唱山歌	cong4 than1 go1	tsʰɔŋ⁵³ θan³³⁵ kɔ³³⁵	唱山歌	
+冇分知	mau2 bun1 di1	mau¹³ pun³³⁵ ti³³⁵	瞒	
+叹气	tan4 si4	tʰan⁵³ si⁵³	叹气	
+争交	zang1 gau1	tsaŋ³³⁵ kau³³⁵	吵架	
+咒骂	ziu4 ma4	tsiu⁵³ ma⁵³	咒骂	
+敨气	teu3 si4	tʰɛu²¹ si⁵³	呼吸	
+啜气	nzot2 si4	ȵɔt⁵⁵ si⁵³	吸气	
+啜㜣	nzot2 nen4	ȵɔt⁵⁵ nɛn⁵³	吮乳	
+打洽浪	da3 hap1 long4	ta²¹ hap²² lɔŋ⁵³	打呵欠	
+喉咙响	heu2 lung2 song3	hɛu¹³ luŋ¹³ sɔŋ²¹	打鼾	
+打翯臭	da3 hat2 ciu4	ta²¹ hat⁵⁵ tsʰiu⁵³	打喷嚏	
+盪嘴	long1 zoi4	lɔŋ³³⁵ tsɔi⁵³	漱	
+斟嘴	zim1 zoi4	tsim³³⁵ tsɔi⁵³	接吻	
+吹嘒嘒	cui1 fe2 fe4	tsʰui³³⁵ fɛ¹³ fɛ⁵³	吹口哨	
+打餩䐨	da3 qet2 duk2	ta²¹ ɛt⁵⁵ tuk⁵⁵	打嗝（连续不断地发出嗝嗝的声音）	
+看倒	kon4 dau3	kʰɔn⁵³ tau²¹	看见	
+偷看	teu1 kon4	tʰɛu³³⁵ kʰɔn⁵³	窥探	
+开眼	hoi1 ngan3	hɔi³³⁵ ŋan²¹	睁眼	
+核眼	fut2 ngan3	fut⁵⁵ ŋan²¹	瞪眼	
+眯眼	mi1 ngan3	mi³³⁵ ŋan²¹	眯眼（眼皮微微合上）	
+眨眼	jap2 ngan3	iap⁵⁵ ŋan²¹	眨眼	
+漏眼泪水	leu4 ngan3 lui4 sui3	lɛu⁵³ ŋan²¹ lui⁵³ sui²¹	流泪	
+瞄准	miau2 zun3	miau¹³ tsun²¹	瞄准	
+偷听	teu1 tang1	tʰɛu³³⁵ tʰaŋ³³⁵	偷听	
+听倒	tang1 dau3	tʰaŋ³³⁵ tau²¹	听见（你听见了吗）	
+督眼睡	duk1 ngan3 soi4	tuk²² ŋan²¹ sɔi⁵³	打瞌睡	
+睡觉	soi4 gau4	sɔi⁵³ kau⁵³	睡	
+翻身	fan1 sin1	fan³³⁵ sin³³⁵	翻身（睡觉翻身）	
+睡熟	soi4 suk2	sɔi⁵³ suk⁵⁵	睡着	
+说梦话	gong3 mung4 va4	kɔŋ²¹ muŋ⁵³ va⁵³	说梦话	
+啮牙	ngat2 nga2	ŋat⁵⁵ ŋa¹³	咬牙（睡觉时咬牙）	
+巷身	hong4 sin1	hɔŋ⁵³ sin³³⁵	起床	
+抻腰骨	cun1 jau1 gut1	tsʰun³³⁵ iau³³⁵ kut²²	伸懒腰	
+等便	den3 pen4	tɛn²¹ pʰɛn⁵³	等候	
+底水	dai3 sui3	tai²¹ sui²¹	避（避雨）	
+打棚打类	da3 pang2 da3 lui4	ta²¹ pʰaŋ¹³ ta²¹ lui⁵³	玩耍	
+做囥伏	zo4 biang4 puk2	tsɔ⁵³ piaŋ⁵³ pʰuk⁵⁵	捉迷藏	
+洗身子	the3 sin1 zw3	θɛ²¹ sin³³⁵ tsɿ²¹	游泳	
+打拳	da3 ken2	ta²¹ kʰɛn¹³	打拳	
+跌倒	det1 dau3	tɛt²² tau²¹	跌	
+跌交	det1 gau1	tɛt²² kau³³⁵	跌	
+赞来赞去	zan4 loi2 zan4 si4	tsan⁵³ lɔi¹³ tsan⁵³ si⁵³	打滚	
+赞地泥	zan4 ti4 nai2	tsan⁵³ tʰi⁵³ nai¹³	打滚	
+屙尿	qo1 nzau4	ɔ³³⁵ ȵau⁵³	小便（动词）	
+屙屎	qo1 si3	ɔ³³⁵ si²¹	大便（动词）	
+兜尿	deu1 nzau4	tɛu³³⁵ ȵau⁵³	把尿（把孩子撒尿）	
+出汗	cut1 hon4	tsʰut²² hɔn⁵³	出汗	
+犁尿	lai2 nzau4	lai¹³ ȵau⁵³	尿床（小便失禁）	
+大汗	tai4 hon4	tʰai⁵³ hɔn⁵³	冒汗（出的多而急）	
+去村	si4 cun1	si⁵³ tsʰun³³⁵	探（探亲戚）	
+碰倒	pung4 dau3	pʰuŋ⁵³ tau²¹	遇见	
+见面	gen4 men4	kɛn⁵³ mɛn⁵³	见面	
+分别	fun1 pet2	fun³³⁵ pʰɛt⁵⁵	分别（离别）	
+跟踪	gen1 zung1	kɛn³³⁵ tsuŋ³³⁵	跟踪	
+碰倒	pung3 dau3	pʰuŋ²¹ tau²¹	相碰（两人或两物相碰）	
+着鬼迷	cok2 gui3 mui2	tsʰɔk⁵⁵ kui²¹ mui¹³		被鬼迷，出不来
+转弯	zon3 van1	tsɔn²¹ van³³⁵	拐弯儿	
+蓬眯头	pung2 mi1 teu2	pʰuŋ¹³ mi³³⁵ tʰɛu¹³	蒙	
+盖地头	goi4 ti4 teu2	kɔi⁵³ tʰi⁵³ tʰɛu¹³	蒙	
+问食	mun4 sit2	mun⁵³ sit⁵⁵	讨（讨饭）	
+摸暗摸	mia3 qam4 mo1	mia²¹ am⁵³ mɔ³³⁵	抹黑（抹黑走路）	
+乱摸	lon4 mia3	lɔn⁵³ mia²¹	瞎摸	
+僅知摸	gun1 di1 mia3	kun³³⁵ ti³³⁵ mia²¹	瞎摸	
+带头	dai4 teu2	tai⁵³ tʰɛu¹³	带头	
+光身	gong1 sin1	kɔŋ³³⁵ sin³³⁵	裸体	
+打扮	da3 pan4	ta²¹ pʰan⁵³	打扮	
+行近	hang2 kiun1	haŋ¹³ kʰiun³³⁵	围拢	
+围近	vui2 kiun1	vui¹³ kʰiun³³⁵	围拢	
+放哨	fong4 thau4	fɔŋ⁵³ θau⁵³	放哨	
+打仗	da3 zong4	ta²¹ tsɔŋ⁵³	打仗	
+攻打	gung1 da3	kuŋ³³⁵ ta²¹	攻打	
+守卫	siu3 vui4	siu²¹ vui⁵³	守卫	
+打猎	da3 liap2	ta²¹ liap⁵⁵	打猎	
+盆乌灯	pun2 vu1 den1	pʰun¹³ vu³³⁵ tɛn³³⁵	熄（熄灯）	
+防火	fong2 fo3	fɔŋ¹³ fɔ²¹	防火	
+分家	fun1 ga1	fun³³⁵ ka³³⁵	分家	
+隔开	gak1 hoi1	kak²² hɔi³³⁵	隔开	
+杯紧来	bui1 gin3 loi2	pui³³⁵ kin²¹ lɔi¹³	合拢（靠拢）	
+杯做	bui1 zo4	pui³³⁵ tsɔ⁵³	合并（两小组合并为一组）	
+洗身	the3 sin1	θɛ²¹ sin³³⁵	洗澡	
+留出	liu2 cut1	liu¹³ tsʰut²²	留（留饭）	
+猜马	cai1 ma1	tsʰai³³⁵ ma³³⁵	猜拳	
+傍饭	bong3 fan4	pɔŋ²¹ fan⁵³	下饭（今天没有菜下饭）	
+过滤	go4 li4	kɔ⁵³ li⁵³	过滤	
+收倒	siu1 dau3	siu³³⁵ tau²¹	收到（收到信）	
+搬头揇颈	ban1 teu2 nam3 giang3	pan³³⁵ tʰɛu¹³ nam²¹ kiaŋ²¹	搂	
+绩麻	ziak1 ma2	tsiak²² ma¹³		黄麻加工成线
+挂死	gak1 thi3	kak²² θi²¹		打的一种
+放好	fong4 hau3	fɔŋ⁵³ hau²¹	存放（存钱）	
+扣鸡	keu4 gai1	kʰɛu⁵³ kai³³⁵	扣（扣扳机）	
+下明床	ha1 min2 cong2	ha³³⁵ min¹³ tsʰɔŋ¹³	下床	
+挂眠帐	gak2 min1 zong4	kak⁵⁵ min³³⁵ tsɔŋ⁵³	挂蚊帐	
+放眠帐	fong4 min1 zong4	fɔŋ⁵³ min³³⁵ tsɔŋ⁵³	落蚊帐	
+折被	zap1 pi1	tsap²² pʰi³³⁵	叠被子	
+剪手甲	zen3 siu3 gap1	tsɛn²¹ siu²¹ kap²²	剪指甲	
+挖耳公	vet1 nzi3 gung1	vɛt²² ȵi²¹ kuŋ³³⁵	掏耳朵	
+熝脚	luk2 giok1	luk⁵⁵ kiɔk²²	烫脚	
+屙屎冇出	qo1 si3 mau2 cut1	ɔ³³⁵ si²¹ mau¹³ tsʰut²²	便秘	
+捝着灯	dui3 cok2 den1	tui²¹ tsʰɔk⁵⁵ tɛn³³⁵	开灯	
+捝乌灯	dui3 vu1 den1	tui²¹ vu³³⁵ tɛn³³⁵	熄灯	
+仰天睡	ngong1 ten1 soi4	ŋɔŋ³³⁵ tʰɛn³³⁵ sɔi⁵³	仰面睡	
+打侧睡	da3 zet1 soi4	ta²¹ tsɛt²² sɔi⁵³	侧着睡	
+伏紧睡	puk2 gin3 soi4	pʰuk⁵⁵ kin²¹ sɔi⁵³	趴着睡	
+座枕	co4 zim3	tsʰɔ⁵³ tsim²¹	落枕	
+开夜车	hoi1 ja4 ca1	hɔi³³⁵ ia⁵³ tsʰa³³⁵	开夜车	
+行亲戚	hang2 cin1 cit1	haŋ¹³ tsʰin³³⁵ tsʰit²²	走亲戚	
+去墟	si4 si1	si⁵³ si³³⁵	上街	
+搭顺风车	dap1 sun4 fung1 ca1	tap²² sun⁵³ fuŋ³³⁵ tsʰa³³⁵	搭顺风车（搭便车）	
+拉客	lai1 hak1	lai³³⁵ hak²²	兜客（招揽乘客）	
+搭客	dap1 hak1	tap²² hak²²	搭客（搭载乘客）	
+打枪	da3 ciong1	ta²¹ tsʰiɔŋ³³⁵	打枪	
+打电话	da3 ten4 va4	ta²¹ tʰɛn⁵³ va⁵³	打电话	
+打结	da3 git1	ta²¹ kit²²	打线结	
+量衫裤	liong2 tham1 fu4	liɔŋ¹³ θam³³⁵ fu⁵³	量衣服	
+车边	ca1 ben1	tsʰa³³⁵ pɛn³³⁵	贴边	
+滚边	kun3 ben1	kʰun²¹ pɛn³³⁵	滚边	
+安纽扣	qon1 neu3 keu4	ɔn³³⁵ nɛu²¹ kʰɛu⁵³	钉扣子	
+开扣眼	hoi1 keu4 ngan3	hɔi³³⁵ kʰɛu⁵³ ŋan²¹	开扣眼	
+开纽窿	hoi1 neu3 lung1	hɔi³³⁵ nɛu²¹ luŋ³³⁵	开扣眼	
+锁纽窿	tho3 neu3 lung1	θɔ²¹ nɛu²¹ luŋ³³⁵	锁扣眼	
+熨衫裤	tong4 tham1 fu4	tʰɔŋ⁵³ θam³³⁵ fu⁵³	熨衣服	
+放火	fong4 fo3	fɔŋ⁵³ fɔ²¹	生火	
+煮饭	zu3 fan4	tsu²¹ fan⁵³	做饭	
+破开	po4 hoi1	pʰɔ⁵³ hɔi³³⁵	剖开	
+破肚	po4 du3	pʰɔ⁵³ tu²¹	破肚	
+破开边	po4 hoi1 ben1	pʰɔ⁵³ hɔi³³⁵ pɛn³³⁵	破边	
+煮菜	zu3 coi4	tsu²¹ tsʰɔi⁵³	做菜	
+转镬	zon3 vok2	tsɔn²¹ vɔk⁵⁵	转镬	食物的油锅过一下
+过油镬	go4 jiu2 vok2	kɔ⁵³ iu¹³ vɔk⁵⁵		一种驱邪仪式
+炒热	cau3 nzet2	tsʰau²¹ ȵɛt⁵⁵	翻热	
+熬汤	ngau2 tong1	ŋau¹³ tʰɔŋ³³⁵	做汤	
+淌水	tong1 sui3	tʰɔŋ³³⁵ sui²¹	涉水	
+冇着鞋	mau2 zok1 hai2	mau¹³ tsɔk²² hai¹³	打赤脚	
+光跉脚	gong1 le1 giok1	kɔŋ³³⁵ lɛ³³⁵ kiɔk²²	打赤脚	
+结屋	get1 quk1	kɛt²² uk²²	建筑（建筑房子）	
+放石炮	fong4 sak2 pau4	fɔŋ⁵³ sak⁵⁵ pʰau⁵³		
+敬水	gin4 sui3	kin⁵³ sui²¹	淬火	
+打鞋底	da3 hai2 dai3	ta²¹ hai¹³ tai²¹	纳（纳鞋底）	
+绱鞋	song3 hai2	sɔŋ²¹ hai¹³	绱（绱鞋）	
+开荒	hoi1 fong1	hɔi³³⁵ fɔŋ³³⁵	开荒	
+抁谷	vai4 guk1	vai⁵³ kuk²²		播种
+间苗	gan4 miau2	kan⁵³ miau¹³	间苗	
+补苗	bu3 miau2	pu²¹ miau¹³	补苗	
+搒草	bang1 cau3	paŋ³³⁵ tsʰau²¹	薅草	
+耘田	jun2 ten2	iun¹³ tʰɛn¹³	耘（耘田）	
+除虫	cu2 cung2	tsʰu¹³ tsʰuŋ¹³	除虫	
+落肥	lok2 pui2	lɔk⁵⁵ pʰui¹³	施肥	
+增产	zen1 than3	tsɛn³³⁵ θan²¹	增产	
+减产	gam3 than3	kam²¹ θan²¹	减产	
+引火	jin3 fo3	in²¹ fɔ²¹	引火	
+烧火	sau1 fo3	sau³³⁵ fɔ²¹	烧火（烧火做饭）	
+掩火	qep1 fo3	ɛp²² fɔ²¹	壅火（埋火种）	
+整热	zang3 nzet2	tsaŋ²¹ ȵɛt⁵⁵	热（热旧饭）	
+散墟	than4 si1	θan⁵³ si³³⁵	散（圩散了）	
+增加	zen1 ga1	tsɛn³³⁵ ka³³⁵	增加	
+减少	gam3 sau3	kam²¹ sau²¹	减少	
+介倒	gai4 dau3	kai⁵³ tau²¹	估计	
+涨价	zong3 ga4	tsɔŋ²¹ ka⁵³	涨价	
+巷价	hong4 ga4	hɔŋ⁵³ ka⁵³		
+跌价	det1 ga4	tɛt²² ka⁵³	跌价	
+抵手	dai3 siu3	tai²¹ siu²¹		
+舌抵	set2 dai3	sɛt⁵⁵ tai²¹	吃亏	
+抵押	dai3 qap1	tai²¹ ap²²	抵押	
+浪费	long4 fui4	lɔŋ⁵³ fui⁵³	浪费	
+整瘥	zang3 thai1	tsaŋ²¹ θai³³⁵		
+赌博	du3 bok1	tu²¹ pɔk²²	赌（赌钱）	
+比赛	bi3 thai4	pi²¹ θai⁵³	竞赛（比赛）	
+过瘾	go4 jin3	kɔ⁵³ in²¹	过瘾	
+僅知	gun1 di1	kun³³⁵ ti³³⁵	了事	
+出力	cut1 lit2	tsʰut²² lit⁵⁵	用力（使劲）	
+当家	dong1 ga1	tɔŋ³³⁵ ka³³⁵	当家	
+作主	zok1 zu3	tsɔk²² tsu²¹	作主	
+併空	bin4 kung1	pin⁵³ kʰuŋ³³⁵	腾（腾出一个地方来）	
+轮流	lun2 liu2	lun¹³ liu¹³	轮流	
+好得係你	hau3 det1 he4 nzi2	hau²¹ tɛt²² hɛ⁵³ ȵi¹³	感谢	
+讲好	gong3 hau3	kɔŋ²¹ hau²¹	约定	
+翻面	fan1 men4	fan³³⁵ mɛn⁵³	翻脸（翻脸不认人）	
+死赖	thi3 lai4	θi²¹ lai⁵³		
+冤枉	jen1 vong3	iɛn³³⁵ vɔŋ²¹	冤枉	
+连累	len2 lui4	lɛn¹³ lui⁵³	连累	
+拼命	pin4 miang4	pʰin⁵³ miaŋ⁵³	拼命	
+搏命	bok1 miang4	pɔk²² miaŋ⁵³		
+报仇	bau4 siu2	pau⁵³ siu¹³	报仇	
+争抢	zang1 ciong3	tsaŋ³³⁵ tsʰiɔŋ²¹	争夺	
+霸占	ba4 zam4	pa⁵³ tsam⁵³	霸占	
+犯法	fan4 fat1	fan⁵³ fat²²	犯法	
+犯罪	fan4 cui4	fan⁵³ tsʰui⁵³	犯罪	
+得罪	det1 cui4	tɛt²² tsʰui⁵³	得罪	
+认错	nzin4 co4	ȵin⁵³ tsʰɔ⁵³	认错	
+原告	nzen2 gau4	ȵɛn¹³ kau⁵³	原告	
+被告	pi1 gau4	pʰi³³⁵ kau⁵³	被告	
+问案	mun4 qon4	mun⁵³ ɔn⁵³	问案	
+过堂	go4 tong2	kɔ⁵³ tʰɔŋ¹³	过堂	
+家务事	ga1 mu4 thw4	ka³³⁵ mu⁵³ θɿ⁵³	家务事（清官难断家务事）	
+冇服	mau2 fuk2	mau¹³ fuk⁵⁵	不服	
+青天老爷	ciang1 ten1 lau3 ja2	tsʰiaŋ³³⁵ tʰɛn³³⁵ lau²¹ ia¹³	青天老爷	
+行贿	hang2 kui4	haŋ¹³ kʰui⁵³	行贿	
+受贿	siu4 kui4	siu⁵³ kʰui⁵³	受贿	
+罚款	fat2 kan3	fat⁵⁵ kʰan²¹	罚款	
+斩头	zam3 teu2	tsam²¹ tʰɛu¹³	斩首	
+枪决	ciong1 ket1	tsʰiɔŋ³³⁵ kʰɛt²²	枪毙	
+枪毙	ciong1 bi4	tsʰiɔŋ³³⁵ pi⁵³		
+坐监	co1 gam1	tsʰɔ³³⁵ kam³³⁵	坐牢	
+踎监	meu1 gam1	mɛu³³⁵ kam³³⁵		
+探监	tam4 gam1	tʰam⁵³ kam³³⁵	探监	
+按手印	qon4 siu3 jin4	ɔn⁵³ siu²¹ in⁵³	按手印	
+交代	gau1 toi4	kau³³⁵ tʰɔi⁵³	交代	
+坦白	tan3 pak2	tʰan²¹ pʰak⁵⁵	坦白	
+应酬	jin4 ciu2	in⁵³ tsʰiu¹³	应酬	
+来往	loi2 vong1	lɔi¹³ vɔŋ³³⁵	来往	
+还礼	van2 li1	van¹³ li³³⁵	回拜	
+请客	ciang3 hak1	tsʰiaŋ²¹ hak²²	请客	
+男客	nam2 hak1	nam¹³ hak²²	男客	
+女客	ngh3 hak1	ŋ̇²¹ hak²²	女客	
+人情	nzin2 cin2	ȵin¹³ tsʰin¹³	人情	
+陪客	pui2 hak1	pʰui¹³ hak²²	陪客（动宾）	
+摆酒	bai3 ziu3	pai²¹ tsiu²¹	摆酒席	
+请帖	ciang3 tiap1	tsʰiaŋ²¹ tʰiap²²	请帖	
+发请贴	fat1 ciang3 tiap1	fat²² tsʰiaŋ²¹ tʰiap²²	下请帖	
+出菜	cut1 coi4	tsʰut²² tsʰɔi⁵³	上菜	
+拉平	lai1 piang2	lai³³⁵ pʰiaŋ¹³	扯平	
+插嘴	cap1 zoi4	tsʰap²² tsɔi⁵³	插嘴	
+做作	zo4 zok1	tsɔ⁵³ tsɔk²²	做作	“看他怎么做”义
+摆老脚	bai3 lau3 giok1	pai²¹ lau²¹ kiɔk²²	摆架子	
+装傻	zong1 so2	tsɔŋ³³⁵ sɔ¹³	装傻	
+诈懵	za4 mung3	tsa⁵³ muŋ²¹		
+出洋相	cut1 jong2 thiong4	tsʰut²² iɔŋ¹³ θiɔŋ⁵³	出洋相	
+丑死人	ciu3 thi3 nzin2	tsʰiu²¹ θi²¹ ȵin¹³	丢人	
+捧大脚	bung3 tai4 giok1	puŋ²¹ tʰai⁵³ kiɔk²²	巴结	
+过家嫽	go4 ga1 liau4	kɔ⁵³ ka³³⁵ liau⁵³	串门儿	
+看得起	kon4 det1 si3	kʰɔn⁵³ tɛt²² si²¹	看得起	
+看冇起	kon4 mau2 si3	kʰɔn⁵³ mau¹³ si²¹	看不起	
+头搭搭	teu2 dap1 dap1	tʰɛu¹³ tap²² tap²²	头耷耷	
+六六转	luk1 luk1 zon3	luk²² luk²² tsɔn²¹	眼睛乱转	
+眼睛睛	ngan3 zin1 zin1	ŋan²¹ tsin³³⁵ tsin³³⁵	眼光光	
+眼箭箭	ngan3 zen4 zen4	ŋan²¹ tsɛn⁵³ tsɛn⁵³		
+打眼解	da3 ngan3 gai3	ta²¹ ŋan²¹ kai²¹	打眼色	
+怒嘴	nu4 zoi4	nu⁵³ tsɔi⁵³	努嘴	
+嘴长长	zoi4 cong2 cong2	tsɔi⁵³ tsʰɔŋ¹³ tsʰɔŋ¹³	噘嘴	
+嘴爹爹	zoi4 de1 de1	tsɔi⁵³ tɛ³³⁵ tɛ³³⁵	咧嘴	
+烂叫	lan4 giau4	lan⁵³ kiau⁵³	好哭	
+讲笑	gong3 thiau4	kɔŋ²¹ θiau⁵³	开玩笑	
+握手	qak2 siu3	ak⁵⁵ siu²¹	握手	
+握手	vok1 siu3	vɔk²² siu²¹		老
+摇手	jau2 siu3	iau¹³ siu²¹	摆手	
+拂手	fit2 siu3	fit⁵⁵ siu²¹	甩手	
+放手	fong4 siu3	fɔŋ⁵³ siu²¹	撒手	
+伸手	cun1 siu3	tsʰun³³⁵ siu²¹	伸手	
+动手	tung1 siu3	tʰuŋ³³⁵ siu²¹	动手	
+扑手	pok1 siu3	pʰɔk²² siu²¹	拍手	
+叉紧手	ca1 gin3 siu3	tsʰa³³⁵ kin²¹ siu²¹	叉着手儿	
+敲紧手	kau1 gin3 siu3	kʰau³³⁵ kin²¹ siu²¹	胸前交叉手	
+揞紧	qem1 gin3	ɛm³³⁵ kin²¹	捂住	
+拗断	qau3 ton1	au²¹ tʰɔn³³⁵	折断	
+弯只弯	van1 zak1 van1	van³³⁵ tsak²² van³³⁵	绕远，拐弯	
+䖡蹃动	nzit2 nak2 tung1	ȵit⁵⁵ nak⁵⁵ tʰuŋ³³⁵	动个不停	
+䖡惄动	nzit2 nuk2 tung1	ȵit⁵⁵ nuk⁵⁵ tʰuŋ³³⁵		
+动得咁势	tung1 det1 gan3 se4	tʰuŋ³³⁵ tɛt²² kan²¹ sɛ⁵³	动得厉害	
+印厌动	jin4 jam4 tung1	in⁵³ iam⁵³ tʰuŋ³³⁵	抖动	
+合作	hap2 zok1	hap⁵⁵ tsɔk²²	合作	
+齐家落力	ce2 ga1 lok2 lit2	tsʰɛ¹³ ka³³⁵ lɔk⁵⁵ lit⁵⁵	齐心协力	
+眯眯摸摸	mi1 mi1 mo1 mo1	mi³³⁵ mi³³⁵ mɔ³³⁵ mɔ³³⁵	不停地做，弄来弄去	
+冇时停	mau2 si2 tin2	mau¹³ si¹³ tʰin¹³	好动（多动）	
+跷脚	kiau1 giok1	kʰiau³³⁵ kiɔk²²	跷二郎腿	
+缩脚	thuk1 giok1	θuk²² kiɔk²²	蜷腿	
+颤脚	tan2 giok1	tʰan¹³ kiɔk²²	抖腿	
+紧係颤	gin3 he4 tan2	kin²¹ hɛ⁵³ tʰan¹³	抖个不停	
+踢脚	tiak1 giok1	tʰiak²² kiɔk²²	踢腿	
+嘢嘢曳曳	je2 je2 je4 je4	iɛ¹³ iɛ¹³ iɛ⁵³ iɛ⁵³	纷纷跑貌	
+四边磷	thi4 ben1 lin1	θi⁵³ pɛn³³⁵ lin³³⁵	到处逛	
+行来行去	hang2 loi2 hang2 si4	haŋ¹³ lɔi¹³ haŋ¹³ si⁵³	来回走	
+嘢势	je2 se2	iɛ¹³ sɛ¹³	动作拖拉	
+慢摸	man4 mo1	man⁵³ mɔ³³⁵		
+后退	heu4 tui4	hɛu⁵³ tʰui⁵³	后退	
+闪闪儿	sam3 sam3 r	sam²¹ sam²¹ ṃ⁰	让开（借光）	
+行开	hang2 hoi1	haŋ¹³ hɔi³³⁵	走开	
+走惹嘅	zeu3 nza1 ge3	tsɛu²¹ ȵa³³⁵ kɛ²¹	滚蛋	
+行近路	hang2 kiun1 lu4	haŋ¹³ kʰiun³³⁵ lu⁵³	抄近道	
+弯腰	van1 jau1	van³³⁵ iau³³⁵	弯腰	
+伸腰	cun1 jau1	tsʰun³³⁵ iau³³⁵	伸腰	
+拱屎窟	gung3 si3 fut1	kuŋ²¹ si²¹ fut²²	撅屁股	
+捶背	cui2 boi4	tsʰui¹³ pɔi⁵³	捶背	
+欶鼻膿	sot1 pi4 nung2	sɔt²² pʰi⁵³ nuŋ¹³	吸溜鼻涕	
+打翯丑	da3 hat2 ciu3	ta²¹ hat⁵⁵ tsʰiu²¹	打喷嚏	
+层巷身	cen2 hong4 sin1	tsʰɛn¹³ hɔŋ⁵³ sin³³⁵	码起来	
+紧係惗倒	gin3 he4 nem3 dau3	kin²¹ hɛ⁵³ nɛm²¹ tau²¹	挂念	
+放心	fong4 thim1	fɔŋ⁵³ θim³³⁵	放心	
+好望	hau3 mong4	hau²¹ mɔŋ⁵³	渴望	
+指望	zi3 mong4	tsi²¹ mɔŋ⁵³	指望	
+难得	nan2 det1	nan¹³ tɛt²²	巴不得	
+嫌之嫌北	sam2 zi1 sam2 bet1	sam¹³ tsi³³⁵ sam¹³ pɛt²²	嫌七嫌八	
+记紧	gi4 gin3	ki⁵³ kin²¹	记着	
+忘记开了	mong4 gi4 hoi1 qe2	mɔŋ⁵³ ki⁵³ hɔi³³⁵ ɛ¹³	忘记了	
+惗倒了	nem3 dau3 qe2	nɛm²¹ tau²¹ ɛ¹³	想起来了	
+看小	kon4 thiau3	kʰɔn⁵³ θiau²¹	看不起，看低	
+看好	kon4 hau3	kʰɔn⁵³ hau²¹	看好，看着满意	
+偏心	pen1 thim1	pʰɛn³³⁵ θim³³⁵	偏心	
+怄气	qeu4 si4	ɛu⁵³ si⁵³	怄气	
+伤神	song1 sin2	sɔŋ³³⁵ sin¹³	伤神	
+焗气	guk2 si4	kuk⁵⁵ si⁵³	憋气	
+做功德	zo4 gung1 det1	tsɔ⁵³ kuŋ³³⁵ tɛt²²	积德	
+番生	fan1 thang1	fan³³⁵ θaŋ³³⁵	复活	
+炒旧饭	cau3 kiu4 fan4	tsʰau²¹ kʰiu⁵³ fan⁵³	重复、炒旧饭	
+解放	gai3 fong4	kai²¹ fɔŋ⁵³	解放	
+土改	tu3 goi3	tʰu²¹ kɔi²¹	土改	
+领导	liang1 tau3	liaŋ³³⁵ tʰau²¹	领导	
+挂帅	ga4 thai4	ka⁵³ θai⁵³	挂帅	
+动员	tung4 jen2	tʰuŋ⁵³ iɛn¹³	动员	
+宣传	then1 con2	θɛn³³⁵ tsʰɔn¹³	宣传	
+号召	hau4 cau1	hau⁵³ tsʰau³³⁵	号召	
+团结	ton2 get1	tʰɔn¹³ kɛt²²	团结	
+互助	fu1 cw4	fu³³⁵ tsʰɿ⁵³	互助	
+斗争	deu4 zang1	tɛu⁵³ tsaŋ³³⁵	斗争	
+胜利	sin4 li4	sin⁵³ li⁵³	胜利	
+失败	sit1 pai4	sit²² pʰai⁵³	失败	
+开始	hoi1 si3	hɔi³³⁵ si²¹	开始	
+发展	fat1 zen3	fat²² tsɛn²¹	发展	
+提高	ti2 gau1	tʰi¹³ kau³³⁵	提高	
+生产	thang1 than3	θaŋ³³⁵ θan²¹	生产	
+管理	gon3 li1	kɔn²¹ li³³⁵	管理	
+节约	zet1 jok1	tsɛt²² iɔk²²	节约	
+跃进	jok1 zin4	iɔk²² tsin⁵³	跃进	
+建设	gen4 set1	kɛn⁵³ sɛt²²	建设	
+开会	hoi1 fui4	hɔi³³⁵ fui⁵³	开会	
+讨论	tau3 lun4	tʰau²¹ lun⁵³	讨论	
+检查	giam3 ca2	kiam²¹ tsʰa¹³	检查	
+表扬	biau3 jong2	piau²¹ iɔŋ¹³	表扬	
+批评	pi1 pin2	pʰi³³⁵ pʰin¹³	批评	
+检讨	giam3 tau3	kiam²¹ tʰau²¹	检讨	
+选举	then3 gi3	θɛn²¹ ki²¹	选举	
+拥护	jung3 fu4	iuŋ²¹ fu⁵³	拥护	
+保卫	bau3 vui3	pau²¹ vui²¹	保卫	
+保护	bau3 fu4	pau²¹ fu⁵³	保护	
+反对	fan3 dui4	fan²¹ tui⁵³	反对	
+破坏	po4 fai4	pʰɔ⁵³ fai⁵³	破坏	
+侵略	cim1 liok2	tsʰim³³⁵ liɔk⁵⁵	侵略	
+消灭	thiau1 met2	θiau³³⁵ mɛt⁵⁵	消灭	
+压迫	qat1 bit1	at²² pit²²	压迫	
+剥削	bok1 thiok1	pɔk²² θiɔk²²	剥削	
+放假	fong4 ga3	fɔŋ⁵³ ka²¹	放假	
+下放	ha4 fong4	ha⁵³ fɔŋ⁵³	下放	
+培养	pui2 jong1	pʰui¹³ iɔŋ³³⁵	培养	
+招待	zau1 toi4	tsau³³⁵ tʰɔi⁵³	招待	
+劳动	lau2 tung4	lau¹³ tʰuŋ⁵³	劳动	
+锻炼	ton4 len4	tʰɔn⁵³ lɛn⁵³	锻炼	
+保证	bau3 zin4	pau²¹ tsin⁵³	保证	
+镜儿	giang4 r	kiaŋ⁵³ ŋ̇⁰	亮（擦亮）	
+新鲜	thin1 then1	θin³³⁵ θɛn³³⁵	新鲜	
+鲜美	then1 mui1	θɛn³³⁵ mui³³⁵	鲜美（味道很鲜美）	
+臭尿熏	ciu4 nzau4 hen1	tsʰiu⁵³ ȵau⁵³ hɛn³³⁵		
+弯弯曲曲嘅	van1 van1 kiuk1 kiuk1 ge3	van³³⁵ van³³⁵ kʰiuk²² kʰiuk²² kɛ²¹	弯弯曲曲的	
+四方	thi4 fong1	θi⁵³ fɔŋ³³⁵	方（桌子是方的）	
+鸡窦窝	gai1 deu4 vo1	kai³³⁵ tɛu⁵³ vɔ³³⁵	崎岖	
+一窝一窟	jit1 vo1 jit1 fut1	it²² vɔ³³⁵ it²² fut²²		
+滑儿	vat2 r	vat⁵⁵ ṇ⁰	光滑	
+拈倒	diam1 dau3	tiam³³⁵ tau²¹	倒（字写倒了）	
+精实	zin1 gak2	tsin³³⁵ kak⁵⁵	饱满（谷子饱满）	
+零利	lang2 li4	laŋ¹³ li⁵³	干净	
+潮湿	cau2 sip1	tsʰau¹³ sip²²	潮湿	
+好多	hau3 do1	hau²¹ tɔ³³⁵	许多	
+不啲多	but1 dit2 do1	put²² tit⁵⁵ tɔ³³⁵	许多	
+真架多	zin1 ga4 do1	tsin³³⁵ ka⁵³ tɔ³³⁵	许多	
+冇得闲	mau2 det1 han2	mau¹³ tɛt²² han¹³	忙	
+得闲	det1 han2	tɛt²² han¹³	有空（有空到我家来）	
+暖暖	non1 non1	nɔn³³⁵ nɔn³³⁵	温（温水）	
+颈渴	giang3 hot1	kiaŋ²¹ hɔt²²	渴	
+眼睡	ngan3 soi4	ŋan²¹ sɔi⁵³	困	
+想呕	thiong3 qeu3	θiɔŋ²¹ ɛu²¹	恶心	
+打肝跃	da3 gon1 jok1	ta²¹ kɔn³³⁵ iɔk²²		
+舒服	su1 fuk2	su³³⁵ fuk⁵⁵	舒服	
+焗气	kuk2 si4	kʰuk⁵⁵ si⁵³	闷（空气闷极了）	
+大听	tai4 tang4	tʰai⁵³ tʰaŋ⁵³	耳背（稍聋）	
+跛脚	bai1 giok1	pai³³⁵ kiɔk²²	瘸（腿脚有毛病）	
+生人	thang1 nzin2	θaŋ³³⁵ ȵin¹³	生（生面人）	
+生公饭	thang1 gung1 fan4	θaŋ³³⁵ kuŋ³³⁵ fan⁵³	夹生（夹生饭）	
+确实	kok1 sit2	kʰɔk²² sit⁵⁵	确实	
+便宜	pen2 nzi2	pʰɛn¹³ ȵi¹³	便宜	
+本地	bun3 ti4	pun²¹ tʰi⁵³	本地（本地人）	
+啱身	ngam1 sin1	ŋam³³⁵ sin²²	合	
+合着	hap2 zok1	hap⁵⁵ tsɔk²²		
+僸使	kin1 thw3	kʰin³³⁵ θɿ²¹	耐用	
+恁久	nen1 giu3	nɛn³³⁵ kiu²¹	久（很久不见）	
+紧急	gin3 gip1	kin²¹ kip²²	紧急	
+平安	pin2 qon1	pʰin¹³ ɔn³³⁵	平安	
+太平	tai4 pin2	tʰai⁵³ pʰin¹³	太平	
+方便	fong1 pen4	fɔŋ³³⁵ pʰɛn⁵³	方便	
+费力	fui4 lit2	fui⁵³ lit⁵⁵	费力	
+妥当	to3 dong4	tʰɔ²¹ tɔŋ⁵³	妥当	
+出奇	cut1 ki2	tsʰut²² kʰi¹³	奇怪	
+容易	jung2 ji4	iuŋ¹³ i⁵³	容易	
+麻烦	ma2 fan2	ma¹³ fan¹³	麻烦	
+塔谷	tap1 guk1	tʰap²² kuk²²	结实（桌子做得结实）	
+空手	kung1 siu3	kʰuŋ³³⁵ siu²¹	空手	
+空心	kung1 thim1	kʰuŋ³³⁵ θim³³⁵	空心（树空心）	
+某心	meu1 thim1	mɛu³³⁵ θim³³⁵	糠心（萝卜糠心）	
+乱东东	lon4 dung1 dung1	lɔn⁵³ tuŋ³³⁵ tuŋ³³⁵	蓬松（头发蓬松）	
+整齐	zin3 ce2	tsin²¹ tsʰɛ¹³	整齐	
+权形	ken2 sin2	kʰɛn¹³ sin¹³		房屋整齐
+难看	nan2 kon4	nan¹³ kʰɔn⁵³	丑	
+细儿	theng4 r	θɛŋ⁵³ ŋ̇⁰	年幼	
+娇痴痴	giau1 ci1 ci1	kiau³³⁵ tsʰi³³⁵ tsʰi³³⁵	娇（孩子很娇）	
+听讲	tang1 gong3	tʰaŋ³³⁵ kɔŋ²¹	乖	
+落力	lok2 lit2	lɔk⁵⁵ lit⁵⁵	努力	
+只管	zi3 gon3	tsi²¹ kɔn²¹	匆忙	
+𢫦手	kai1 siu3	kʰai³³⁵ siu²¹	能干	
+聪明	cung1 min2	tsʰuŋ³³⁵ min¹³	聪明	
+直爽	cit2 thong3	tsʰit⁵⁵ θɔŋ²¹	直爽	
+老实	lau3 sit2	lau²¹ sit⁵⁵	老实	
+驯善	sun2 sen1	sun¹³ sɛn³³⁵	温和	
+客气	hak1 si4	hak²² si⁵³	客气	
+做生	zo4 thang1	tsɔ⁵³ θaŋ³³⁵	客气	
+孤丝	gu1 thi1	ku³³⁵ θi³³⁵	孤独（性情孤独）	
+顽皮	ngan2 pi2	ŋan¹³ pʰi¹³	顽皮	
+调皮	tiau2 pi2	tʰiau¹³ pʰi¹³	调皮（孩子不听教导）	
+糊涂	fu2 tu2	fu¹³ tʰu¹³	糊涂	
+沾煎	zam1 zen1	tsam³³⁵ tsɛn³³⁵	唠叨	
+婗婗岩岩	nge1 nge1 ngam2 ngam2	ŋɛ³³⁵ ŋɛ³³⁵ ŋam¹³ ŋam¹³	唠唠叨叨	
+多嘴	do1 zoi4	tɔ³³⁵ tsɔi⁵³	饶舌（多嘴）	
+冇做声	mau2 zo4 sang1	mau¹³ tsɔ⁵³ saŋ³³⁵	沉默	
+交间	gau1 gan1	kau³³⁵ kan³³⁵	小气	
+巧喜	kiau3 si3	kʰiau²¹ si²¹	小气	
+慊喜	kiap1 si3	kʰiap²² si²¹	小气	
+骄傲	giau1 ngau4	kiau³³⁵ ŋau⁵³	骄傲	
+大胆	tai4 dam3	tʰai⁵³ tam²¹	大胆	
+小心	thiau3 thim1	θiau²¹ θim³³⁵	小心	
+粗心	cw1 thim1	tsʰɿ³³⁵ θim³³⁵	粗心	
+业腻	nzap2 nze1	ȵap⁵⁵ ȵɛ³³⁵	吝啬	
+贪心	tam1 thim1	tʰam³³⁵ θim³³⁵	贪心	
+死食	thi3 sit2	θi²¹ sit⁵⁵	贪吃	
+贪食	tam1 sit2	tʰam³³⁵ sit⁵⁵	贪吃	
+棒颈	bang4 giang3	paŋ⁵³ kiaŋ²¹	犟（犟强）	
+野蛮	ja1 man2	ia³³⁵ man¹³	野蛮	
+同佢好	tung2 gi2 hau3	tʰuŋ¹³ ki¹³ hau²¹	相好（要好）	
+公平	gung1 pin2	kuŋ³³⁵ pʰin¹³	公平	
+丰收	fung1 siu1	fuŋ³³⁵ siu³³⁵	丰收	
+光彩	gong1 cai3	kɔŋ³³⁵ tsʰai²¹	光彩（体面）	
+光明	gong1 min2	kɔŋ³³⁵ min¹³	光明	
+光荣	gong1 jung2	kɔŋ³³⁵ iuŋ¹³	光荣	
+伟大	vui3 tai4	vui²¹ tʰai⁵³	伟大	
+正确	zin4 kok1	tsin⁵³ kʰɔk²²	正确	
+幸福	hen4 fuk1	hɛn⁵³ fuk²²	幸福	
+积极	zit1 kip2	tsit²² kʰip⁵⁵	积极	
+先进	then1 zin4	θɛn³³⁵ tsin⁵³	先进	
+落后	lok2 heu4	lɔk⁵⁵ hɛu⁵³	落后	
+反动	fan3 tung4	fan²¹ tʰuŋ⁵³	反动	
+勇敢	jung3 gam3	iuŋ²¹ kam²¹	勇敢	
+万岁	van4 thoi4	van⁵³ θɔi⁵³	万岁	
+冇蓬	mau2 pung1	mau¹³ pʰuŋ³³⁵	不面	
+软烂	nzon1 lan4	ȵɔn³³⁵ lan⁵³	软烂	
+闹热	nau4 nzet2	nau⁵³ ȵɛt⁵⁵	热闹	
+顶得	din3 det1	tin²¹ tɛt²²	有耐力	
+底得	dai3 det1	tai²¹ tɛt²²	有耐力	
+烂洒洒	lan4 tha4 tha4	lan⁵³ θa⁵³ θa⁵³	破破烂烂	
+拔烂	bat2 lan4	pat⁵⁵ lan⁵³	摔破	
+朱红	zu1 fung2	tsu³³⁵ fuŋ¹³	朱红	
+粉红	fun3 fung2	fun²¹ fuŋ¹³	粉红	
+深红	cim1 fung2	tsʰim³³⁵ fuŋ¹³	深红	
+玫瑰红	moi2 gui4 fung2	mɔi¹³ kui⁵³ fuŋ¹³	玫瑰红	
+淡红	tam1 fung2	tʰam³³⁵ fuŋ¹³	浅红	
+淡蓝	tam1 lam2	tʰam³³⁵ lam¹³	浅蓝	
+深蓝	cim1 lam2	tsʰim³³⁵ lam¹³	深蓝	
+天蓝	ten1 lam2	tʰɛn³³⁵ lam¹³	天蓝	
+深绿	cim1 luk2	tsʰim³³⁵ luk⁵⁵	深绿	
+草绿	cau3 luk2	tsʰau²¹ luk⁵⁵	草绿	
+淡绿	tam1 luk2	tʰam³³⁵ luk⁵⁵	浅绿	
+灰白	foi1 pak2	fɔi³³⁵ pʰak⁵⁵	灰白	
+死鱼白	thi3 ngh2 pak2	θi²¹ ŋ̇¹³ pʰak⁵⁵	苍白	
+白雪雪	pak2 thut2 thut2	pʰak⁵⁵ θut⁵⁵ θut⁵⁵	雪白	
+漂白	piau4 pak2	pʰiau⁵³ pʰak⁵⁵	漂白	
+灰色	foi1 thet1	fɔi³³⁵ θɛt²²	灰	
+肉色	nzuk1 thet1	ȵuk²² θɛt²²	肉色	
+棕色	zung1 thet1	tsuŋ³³⁵ θɛt²²	棕色	
+朦邪邪	mung2 thia2 thia2	muŋ¹³ θia¹³ θia¹³	模糊	
+伤脑	song1 nau3	sɔŋ³³⁵ nau²¹	伤脑筋	
+纸纸管管	zi3 zi3 gon3 gon3	tsi²¹ tsi²¹ kɔn²¹ kɔn²¹	马虎	
+胆定	dam3 tin4	tam²¹ tʰin⁵³	镇定	
+肉毛姑巷	nzuk1 mau1 gu1 hong4	ȵuk²² mau³³⁵ ku³³⁵ hɔŋ⁵³	肉麻	
+心肝反	thim1 gon1 fan3	θim³³⁵ kɔn³³⁵ fan²¹	恶心	
+呆板	ngoi2 ban3	ŋɔi¹³ pan²¹	木纳，不灵活	
+开朗	hoi1 long3	hɔi³³⁵ lɔŋ²¹	开朗	
+痴痴啐啐	ci1 ci1 cut2 cut2	tsʰi³³⁵ tsʰi³³⁵ tsʰut⁵⁵ tsʰut⁵⁵	嘴碎	
+多话	do1 va4	tɔ³³⁵ va⁵³	话多	
+好逞	hau3 sin3	hau²¹ sin²¹	好打扮，爱露脸	
+难教	nan2 gau1	nan¹³ kau³³⁵	不听话，难教	
+恶教	qok1 gau1	ɔk²² kau³³⁵		
+怄斗	qeu4 deu4	ɛu⁵³ tɛu⁵³	窝囊	
+突出	tut1 cut1	tʰut²² tsʰut²²	突出	
+随便	cui2 pen4	tsʰui¹³ pʰɛn⁵³	随便	
+随随便便	cui2 cui2 pen4 pen4	tsʰui¹³ tsʰui¹³ pʰɛn⁵³ pʰɛn⁵³	随随便便	
+阴功	jim1 gung1	im³³⁵ kuŋ³³⁵	糟蹋（做事太损）	
+猛劥	mang1 kang1	maŋ³³⁵ kʰaŋ³³⁵	蛮横	
+真架得	zin1 ga4 det1	tsin³³⁵ ka⁵³ tɛt²²	真行	
+冇得	mau2 det1	mau¹³ tɛt²²	不行	
+好食	hau3 sit2	hau²¹ sit⁵⁵	好吃	
+有分寸	jiu1 fun1 cun4	iu³³⁵ fun³³⁵ tsʰun⁵³	有分寸	
+发狂	bot1 kong2	pɔt²² kʰɔŋ¹³	发慌	
+合适	hap2 sit1	hap⁵⁵ sit²²	合适	
+啱着	ngam1 zok1	ŋam³³⁵ tsɔk²²	合身	
+恁逞	nen1 sin3	nɛn³³⁵ sin²¹	得意	
+咁逞	gan3 sin3	kan²¹ sin²¹	得意	
+顶瘾	din3 jin3	tin²¹ in²¹	有趣儿	
+好嫽	hau3 liau4	hau²¹ liau⁵³	好玩儿	地方
+好搞	hau3 gau3	hau²¹ kau²¹	好玩儿	东西
+啱适	ngam1 sit1	ŋam³³⁵ sit²²	般配	
+软痛	nzon1 tung4	ȵɔn³³⁵ tʰuŋ⁵³	（筋骨）酸痛	
+砑䠽	nga4 hoi2	ŋa⁵³ hɔi¹³	极痒	
+不啲䠽	but1 dit2 hoi2	put²² tit⁵⁵ hɔi¹³	极痒	
+温温屈屈痛	vun1 vun1 vut1 vut1 tung4	vun³³⁵ vun³³⁵ vut²² vut²² tʰuŋ⁵³	隐隐作痛	
+辣痛	lat2 tung4	lat⁵⁵ tʰuŋ⁵³	辣痛	
+涉舐眼	sap2 se1 ngan3	sap⁵⁵ sɛ³³⁵ ŋan²¹	眼力不好	
+董有咁狼	dung3 jiu1 gan3 long2	tuŋ²¹ iu³³⁵ kan²¹ lɔŋ¹³	势均力敌	
+冇比得来	mau2 bi3 det1 loi2	mau¹³ pi²¹ tɛt²² lɔi¹³	不能比	
+十二	sip2 nzi4	sip⁵⁵ ȵi⁵³	十二	
+十三	sip2 tham1	sip⁵⁵ θam³³⁵	十三	
+十四	sip2 thi4	sip⁵⁵ θi⁵³	十四	
+十七	sip2 cit1	sip⁵⁵ tsʰit²²	十七	
+十八	sip2 bat1	sip⁵⁵ pat²²	十八	
+十九	sip2 giu3	sip⁵⁵ kiu²¹	十九	
+二十	nzi4 sip2	ȵi⁵³ sip⁵⁵	二十	
+廿一	nzip2 jit1	ȵip⁵⁵ it²²	二十一	
+廿五	nzip2 ngh3	ȵip⁵⁵ ŋ̇²¹	二十五	
+卅一	tha1 jit1	θa³³⁵ it²²	三十一	
+五十	ngh3 sip2	ŋ̇²¹ sip⁵⁵	五十	
+六十	luk1 sip2	luk²² sip⁵⁵	六十	
+八十	bat1 sip2	pat²² sip⁵⁵	八十	
+第一	ti4 jit1	tʰi⁵³ it²²	第一	
+第二	ti4 nzi4	tʰi⁵³ ȵi⁵³	第二	
+第五	ti4 ngh3	tʰi⁵³ ŋ̇²¹	第五	
+第八	ti4 bat1	tʰi⁵³ pat²²	第八	
+至尾	zi4 mui1	tsi⁵³ mui³³⁵	第末	
+半年	ban4 nzen2	pan⁵³ ȵɛn¹³	半年	
+半日	ban4 nzit1	pan⁵³ ȵit²²	半天	
+半朝	ban4 zau1	pan⁵³ tsau³³⁵		
+半斤	ban4 gin1	pan⁵³ kin³³⁵	半斤	
+半桶	ban4 tung3	pan⁵³ tʰuŋ²¹	半桶	
+啲儿	dit2 r	tit⁵⁵ ṇ⁰	一点儿	
+恁多	nen1 do1	nɛn³³⁵ tɔ³³⁵	很多	
+紧多	gin3 do1	kin²¹ tɔ³³⁵	很多	
+大边	tai4 ben1	tʰai⁵³ pɛn³³⁵	大半（大半个）	
+一方长	jit1 pang1 cong2	it²² pʰaŋ³³⁵ tsʰɔŋ¹³	庹（两臂左右伸直的长度）	
+一𨂾长	jit1 nam4 cong2	it²² nam⁵³ tsʰɔŋ¹³	拃（拇指中指张开的长度）	
+堀儿	kut2 r	kʰut⁵⁵ ṇ⁰	块（一块小石头）	
+阵儿	than4 r	θan⁵³ ṇ⁰	阵	
+路儿	lun4 r	lun⁵³ ṇ⁰	缕（一缕炊烟）	
+枕儿	zim3 r	tsim²¹ ṃ⁰	撮	
+撮儿	dap2 r	tap⁵⁵ ṃ⁰	撮	
+只钟	zak1 zung1	tsak²² tsuŋ³³⁵	点钟（一点钟）	
+下儿	han4 r	han⁵³ ṇ⁰	下（打一下）	
+𠊎人	ngai2 r	ŋai¹³ ṇ⁰	我们	
+尔人	nzan1 r	ȵan³³⁵ ṇ⁰	你们	
+佢人	gian1 r	kian³³⁵ ṇ⁰	他们	
+子家	zw3 ga1	tsɿ²¹ ka³³⁵	自己	
+鱼家	ngh2 ga1	ŋ̇¹³ ka³³⁵	别人	
+人家	nzin2 ga1	ȵin¹³ ka³³⁵	人家	
+大家	tai4 ga1	tʰai⁵³ ka³³⁵	大家	
+𠊎人两只人	ngai2 r liong3 zak1 nzin2	ŋai¹³ ṇ⁰ liɔŋ²¹ tsak²² ȵin¹³	我们俩	
+尔人两只人	nzan1 r liong3 zak1 nzin2	ȵan³³⁵ ṇ⁰ liɔŋ²¹ tsak²² ȵin¹³	你们俩	
+佢人两只人	gian1 r liong3 zak1 nzin2	kian³³⁵ ṇ⁰ liɔŋ²¹ tsak²² ȵin¹³	他们俩	
+一只	jit1 zak1	it²² tsak²²	这个	
+趟只	tang4 zak1	tʰaŋ⁵³ tsak²²	这个	
+咁让	gan3 nzong4	kan²¹ ȵɔŋ⁵³	这么（这么做）	
+一趟	jit1 tang4	it²² tʰaŋ⁵³	这里	
+一啲	jit1 dit2	it²² tit⁵⁵	这些	
+介只	gai4 zak1	kai⁵³ tsak²²	那个	
+介趟	gai4 tang4	kai⁵³ tʰaŋ⁵³	那里（指远）	
+介窿	gai4 lung1	kai⁵³ luŋ³³⁵	那里（较近）	
+介啲	gai4 dit2	kai⁵³ tit⁵⁵	那些	
+耐日	nai4 nzit1	nai⁵³ ȵit²²	每（每天）	
+耐人	nai4 nzin2	nai⁵³ ȵin¹³	谁	
+难人	nan2 nzin2	nan¹³ ȵin¹³	谁	
+那人	na2 nzin2	na¹³ ȵin¹³	谁	
+娜人	na4 nzin2	na⁵³ ȵin¹³	谁	
+木该	muk1 gai2	muk²² kai¹³	什么	
+做木该	zo4 muk1 gai2	tsɔ⁵³ muk²² kai¹³	为什么	
+做儿该	zo4 r gai2	tsɔ⁵³ ŋ̇⁰ kai¹³	为什么	
+耐样	nai4 jong4	nai⁵³ iɔŋ⁵³	怎么	
+酿边样	nzong4 ben1 jong4	ȵɔŋ⁵³ pɛn³³⁵ iɔŋ⁵³	怎么	
+真架	zin1 ga4	tsin³³⁵ ka⁵³	多么（多么大？）	
+几多	gi3 do1	ki²¹ tɔ³³⁵	多少	
+耐只	nai4 zak1	nai⁵³ tsak²²	哪个（哪一个？）	
+耐趟	nai4 tang4	nai⁵³ tʰaŋ⁵³	哪里	
+不啲	but1 dit2	put²² tit⁵⁵	非常（非常满意）	
+约膜儿	jok1 mok1 r	iɔk²² mɔk²² ŋ̇⁰	比较（比较好）	
+还过	han2 go4	han¹³ kɔ⁵³	更加（更加努力）	
+争啲儿	zang1 dit2 r	tsaŋ³³⁵ tit⁵⁵ ṇ⁰	差不多	
+啱啱	ngam1 ngam1	ŋam³³⁵ ŋam³³⁵	刚刚（他刚刚十八岁）	
+正啱	zang4 ngam1	tsaŋ⁵³ ŋam³³⁵	刚才	
+扯长	ca3 cong2	tsʰa²¹ tsʰɔŋ¹³	常常（常常来）	
+跟首	gen1 siu3	kɛn³³⁵ siu²¹	立刻（立刻回去）	
+行先	hang2 then1	haŋ¹³ θɛn³³⁵	开始	
+坂尾	bon3 mui1	pɔn²¹ mui³³⁵	最后	
+开头	hoi1 teu2	hɔi³³⁵ tʰɛu¹³	开头（开头做不好）	
+紧得紧	gin3 det1 gin3	kin²¹ tɛt²² kin²¹	渐渐（渐渐多了）	
+慢慢儿	man4 man4 r	man⁵³ man⁵³ ṇ⁰	慢慢（慢慢走）	
+快啲	kai4 dit2	kʰai⁵³ tit⁵⁵	快快（快快走）	
+至好	zi4 hau3	tsi⁵³ hau²¹	最好（最好是你去）	
+还有	han2 jiu1	han¹³ iu³³⁵	还有（还有很多）	
+继续	gi4 cuk2	ki⁵³ tsʰuk⁵⁵	继续	
+接紧	ziap1 gin3	tsiap²² kin²¹	继续	
+连续	len2 cuk2	lɛn¹³ tsʰuk⁵⁵	连续（连续跳一百次）	
+霎声间	thak2 sang1 gan1	θak⁵⁵ saŋ³³⁵ kan³³⁵	忽然	
+一下	jit1 ha4	it²² ha⁵³	总共（总共五个人）	
+著有	zu4 jiu1	tsu⁵³ iu³³⁵	只有（只有一元）	
+同紧	tung2 gin3	tʰuŋ¹³ kin²¹	一起（一起去）	
+一定	jit1 tin4	it²² tʰin⁵³	一定（我一定去）	
+特钉	tit2 dang1	tʰit⁵⁵ taŋ³³⁵	特地（我特地告诉你）	
+偏偏	pen1 pen1	pʰɛn³³⁵ pʰɛn³³⁵	偏偏	
+另诉	lang4 thw4	laŋ⁵³ θɿ⁵³	另外（另外买一个）	
+仍旧	jin2 kiu4	in¹³ kʰiu⁵³	仍旧（他仍旧爱你）	
+当然	dong1 jen2	tɔŋ³³⁵ iɛn¹³	当然（我当然批评他）	
+硬着	nzang4 cok2	ȵaŋ⁵³ tsʰɔk⁵⁵	必须（你必须承认）	
+咁啱	gan3 ngam1	kan²¹ ŋam³³⁵	恰巧（恰巧给他看见）	
+好得	hau3 det1	hau²¹ tɛt²²	幸亏（幸亏没有打破）	
+可能	ko3 nen2	kʰɔ²¹ nɛn¹³	可能（今天可能下雨）	
+盟田	men2 ten2	mɛn¹³ tʰɛn¹³	未曾	
+冇田	mau2 ten2	mau¹³ tʰɛn¹³	未曾	
+可以	ko3 ji1	kʰɔ²¹ i³³⁵	可以（可以进来）	
+大概	tai4 koi3	tʰai⁵³ kʰɔi²¹	大约（她大约十八岁）	
+好像	hau3 ciong4	hau²¹ tsʰiɔŋ⁵³	好像	
+捞过	lau1 go4	lau³³⁵ kɔ⁵³	好像	
+原来	nzen2 loi2	ȵɛn¹³ lɔi¹³	原来（原来是你）	
+也不知	ja1 but1 di1	ia³³⁵ put²² ti³³⁵	或者	
+如果	ji2 go3	i¹³ kɔ²¹	如果	
+假使讲	ga3 thw3 gong3	ka²¹ θɿ²¹ kɔŋ²¹	如果	
+因为	jin1 vui2	in³³⁵ vui¹³	因为	
+为着	vui2 cok2	vui¹³ tsʰɔk⁵⁵	因为	
+所以	tho3 ji1	θɔ²¹ i³³⁵	所以	
+虽然	thui1 jen2	θui³³⁵ iɛn¹³	虽然	
+但係	tan3 si4	tʰan²¹ si⁵³	但是	
+只要	zit1 jau4	tsit²² iau⁵³	只要	
+为了	vui2 liau3	vui¹³ liau²¹	为了	
+禾庭	vo2 tang2	vɔ¹³ tʰaŋ¹³	晒谷场	白读补录

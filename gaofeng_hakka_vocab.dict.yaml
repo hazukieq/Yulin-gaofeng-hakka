@@ -1,0 +1,3488 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 玉林市高峰镇客家话词汇表 (《玉林市高峰镇客家方言研究》第四章逐页视觉校对版)
+# 拼音方案: 《高峰客语音韵系统及拼音方案等绍介》(高峰客家话杂项.tex)
+# 儿化鼻音尾 (ṃ⁰/ṇ⁰/ŋ̇⁰) 统一标作 r
+# 声调数字: 阴平335=1, 阳平13=2, 上声21=3, 去声53=4; 阴入22=1, 阳入55=2
+---
+name: gaofeng_hakka_vocab
+version: "2026.12.03"
+sort: by_weight
+use_preset_vocabulary: false
+...
+日头	nzit1 teu2	100
+月光	nzet2 gong1	100
+天星	ten1 thin1	100
+扫把星	thau4 ba3 thin1	100
+天河	ten1 ho2	100
+天弓	ten1 giung1	100
+日头戴枷	nzit1 teu2 dai4 ga1	100
+月光戴枷	nzet2 gong1 dai4 ga1	100
+乌云	vu1 jun2	100
+雷公	lui2 gung1	100
+龙卷风	lung2 gen3 fung1	100
+咒罗风	ziu4 lo2 fung1	100
+冰雹	ben1 pau1	100
+微水儿	mui1 sui3 r	100
+落水茫	lok2 sui3 mong1	90
+阵雨	cin4 ji3	100
+雾水	mu4 sui3	100
+日头晒倒	nzit1 teu2 thai4 dau3	100
+日头𤊶	nzit1 teu2 lat1	100
+天火	ten1 fo3	100
+晒倒	thai4 dau3	100
+月牙	nzet2 nga2	100
+月光照倒	nzet2 gong1 zau4 dau3	100
+七姑星	cit1 gu1 thin1	100
+天光星	ten1 gong1 thin1	100
+葫芦星	pu2 lu2 thin1	100
+天星射屎	ten1 thin1 sa4 si3	100
+大风	tai4 fung1	100
+台风	toi2 fung1	100
+鱼鳞云	ngh2 lin1 jun2	100
+薄云	pok2 jun2	100
+火蛇叶	fo3 sa2 jap2	100
+沤水	qeu4 sui3	100
+飘水儿	piau1 sui3 r	100
+小雨	thiau3 ji3	100
+雷阵雨	lui2 cin4 ji3	100
+着水淋	cok2 sui3 lim2	100
+结冰	get1 ben1	100
+落雪	lok2 thet1	100
+雾水大	mu4 sui3 tai4	100
+落雾	lok2 mu4	100
+天气	ten1 si4	100
+好天	hau3 ten1	100
+晴天	ciang2 ten1	100
+阴天	jim1 ten1	100
+落水天	lok2 sui3 ten1	100
+回南	fui2 nam2	100
+吊云水	diau4 jun2 sui3	100
+日头水	nzit1 teu2 sui3	100
+天旱	ten1 hon1	100
+着水浸	cok2 sui3 zim4	100
+地泥	ti4 nai2	100
+岭岗	liang1 gong1	100
+岭顶	liang1 dang3	100
+窝𡊿	vo1 cung1	100
+岭脚	liang1 giok1	100
+山坡	than1 po1	100
+半岭排	ban4 liang1 pai2	100
+岭坳	liang1 qau4	100
+崎壁	ki1 biak1	100
+山洞	than1 tung4	100
+牛暗窝	nziu2 qam4 vo1	100
+平原	pin2 nzen2	100
+旱地	hon1 ti4	100
+菜地	coi4 ti4	100
+地勒	ti4 lak2	100
+荒地	fong1 ti4	100
+斜坡	cia2 po1	100
+生地	thang1 ti4	100
+熟地	suk2 ti4	100
+黄泥地	vong2 nai2 ti4	100
+沙土	tha1 tu3	100
+山地	than1 ti4	100
+河坜	ho2 lak1	100
+坜儿	lak1 r	100
+河坜唇	ho2 lak1 sun2	100
+塘窝	tong2 vo1	100
+沟坜	geu1 lak1	100
+田沟	ten2 geu1	100
+陂头	bi1 teu2	100
+瀑布	pau4 bu4	100
+波浪	bo1 long4	100
+罗咒卷	lo2 ziu4 gen3	100
+水泡	sui3 pau1	100
+水井	sui3 ziang3	100
+水泵	sui3 dem1	90
+汲水	nguk2 sui3	90
+水渠	sui3 ki2	100
+花楼沟	fa1 leu2 geu1	100
+反洪	fan3 fung2	100
+胡坜坑	fu2 lak1 hang1	100
+水函窿	sui3 ham2 lung1	100
+生水	thang1 sui3	100
+净水	ciang4 sui3	100
+浣水	me4 sui3	100
+行脚钱	hang2 giok1 cen2	100
+水脚	sui3 giok1	100
+塘膊	tong2 bok1	100
+塘唇	tong2 sun2	100
+塘碶	tong2 ce4	90
+水窝	sui3 vo1	100
+水库	sui3 ku4	100
+江底	gong1 dai3	100
+浑水	vun4 sui3	90
+鲜水	then1 sui3	100
+浑水	vun2 sui3	100
+雨水	ji3 sui3	100
+大水	tai4 sui3	100
+水头	sui3 teu2	100
+泉水	can2 sui3	100
+凉水	liong2 sui3	100
+热水	nzet2 sui3	100
+起支水	si3 zi1 sui3	100
+蒸馏水	zin1 liu2 sui3	100
+水沸	sui3 bui4	100
+泥湴	nai2 pang4	100
+泥浆	nai2 ciong1	100
+泥羹	nai2 gang1	100
+蚊尘	mun1 cin2	100
+田塍	ten2 sun2	100
+平托	piang2 tok1	100
+石头	sak2 teu2	100
+鹅卵石	ngo2 lon3 sak2	100
+马卵石	ma1 lon3 sak2	100
+沙滩	tha1 tan1	100
+石板	sak2 ban3	100
+石渣	sak2 za1	100
+石坎	sak2 kon2	90
+石砢	sak2 keu2	90
+石米	sak2 mi3	100
+风化石	fung1 fa4 sak2	100
+花岗岩	fa1 gong1 ngam2	100
+石灰岩	sak2 foi1 ngam2	100
+大理石	tai4 li1 sak2	100
+牛皮石	nziu2 pi2 sak2	100
+青石	ciang1 sak2	100
+矿物	kong4 vut2	100
+水银	sui3 nzun2	100
+硫磺	liu2 vong2	100
+枧水	gan3 sui3	100
+酸矾	thon1 fan2	100
+生镥	thang1 lu1	100
+火石	fo3 sak2	100
+火药	fo3 jok2	100
+火炭	fo3 tan4	100
+火焰	fo3 jam4	100
+火花	fo3 fa1	100
+火种	fo3 zung3	100
+火谈煤	fo3 tam2 moi2	100
+镬捞	vok2 lau1	100
+上高	song4 gau1	100
+顶高	dang3 gau1	100
+下背	ha1 boi4	100
+以上	ji1 song4	100
+以下	ji1 ha4	100
+底下	dai3 ha1	100
+督底	duk1 dai3	100
+落背	lok2 boi4	100
+头前	teu2 cen2	100
+念前	nzam4 cen2	100
+知背	di1 boi4	100
+正面	zin4 men4	100
+背面	boi4 men4	100
+对面	dui4 men4	100
+右边	jiu4 ben1	100
+左边	zo3 ben1	100
+唇边	sun2 ben1	100
+当中	dong1 zung1	100
+中间	zung1 gan1	100
+中央	zung1 jong1	100
+半路	ban4 lu4	100
+挨近	qai1 kiun1	100
+滴滴转	dit1 dit1 zon3	100
+地方	ti4 fong1	100
+角落	gok1 lok1	100
+间堆	gan4 doi1	100
+田唇	ten2 sun2	100
+旧时	kiu4 si2	100
+早介时	zau3 gai4 si2	100
+往时	vong1 si2	100
+以前	ji1 cen2	100
+以后	ji1 heu4	100
+今摆	gim1 bai3	100
+今娜	gim1 na4	100
+后来	heu4 loi2	100
+跟尾	gen1 mui1	100
+今娜下儿	gim1 na4 han4 r	100
+介时	gai4 si2	100
+后代	heu4 toi4	100
+平时	pin2 si2	100
+时图	si2 tu2	100
+春头天	cun1 teu2 ten1	100
+天热天	ten1 nzet2 ten1	100
+冬下天	dung1 ha1 ten1	100
+天冷天	ten1 lang1 ten1	100
+今年	gim1 nzen2	100
+明年	min2 nzen2	100
+旧背年	kiu4 boi4 nzen2	100
+前年时	cen2 nzen2 si2	100
+大前年	tai4 cen2 nzen2	100
+后年	heu1 nzen2	100
+大后年	tai4 heu1 nzen2	100
+往年	vong1 nzen2	100
+五月节	ngh3 nzet2 zet1	100
+六月六	luk1 nzet2 luk1	100
+七月十四	cit1 nzet2 sip2 thi4	100
+八月十五	bat1 nzet2 sip2 ngh3	100
+三十奔夜	tham1 sip2 bun1 ja4	100
+过年	go4 nzen2	100
+正月	zang1 nzet2	100
+二月	nzi4 nzet2	100
+三月	tham1 nzet2	100
+四月	thi4 nzet2	100
+五月	ngh3 nzet2	100
+六月	luk1 nzet2	100
+七月	cit1 nzet2	100
+八月	bat1 nzet2	100
+九月	giu3 nzet2	100
+十月	sip2 nzet2	100
+十一月	sip2 jit1 nzet2	100
+十二月	sip2 nzi4 nzet2	100
+上只月	song4 zak1 nzet2	100
+下只月	ha1 zak1 nzet2	100
+今日	gim1 nzit1	100
+参日	cam1 nzit1	100
+前奔日	cen2 bun1 nzit1	100
+大前奔日	tai4 cen2 bun1 nzit1	100
+对去介日	dui4 si4 gai4 nzit1	100
+明朝日	min2 zau1 nzit1	100
+后日	heu1 nzit1	100
+大后日	tai4 heu1 nzit1	100
+对转介日	dui4 zon3 gai4 nzit1	100
+日间头	nzit1 gan1 teu2	100
+日辰头	nzit1 sin2 teu2	100
+夜间头	ja4 gan1 teu2	100
+清早朝	cin1 zau3 zau1	100
+落暗	lok2 qam4	100
+半夜	ban4 ja4	100
+昼间头	ziu4 gan1 teu2	100
+上昼	song1 ziu4	100
+下昼	ha1 ziu4	100
+初一	co1 jit1	100
+初二	co1 nzi4	100
+初三	co1 tham1	100
+初四	co1 thi4	100
+初五	co1 ngh3	100
+初六	co1 luk1	100
+初七	co1 cit1	100
+初八	co1 bat1	100
+初九	co1 giu3	100
+初十	co1 sip2	100
+十一	sip2 jit1	100
+十五	sip2 ngh3	100
+十六	sip2 luk1	100
+三十	tham1 sip2	100
+节气	zet1 si4	100
+交春	gau1 cun1	100
+惊蛰	giang1 cit2	100
+春分	cun1 fun1	100
+清明	cin1 min2	100
+谷雨	guk1 ji3	100
+立夏	lip2 ha4	100
+小满	thiau3 man1	100
+芒种	mong2 zung4	100
+夏至	ha4 zi4	100
+小暑	thiau3 cu3	100
+大暑	tai4 cu3	100
+处暑	cu4 cu3	100
+白露	pak2 lu4	100
+秋分	ciu1 fun1	100
+寒露	hon2 lu4	100
+霜降	thong1 gong4	100
+立冬	lip2 dung1	100
+小雪	thiau3 thet1	100
+大雪	tai4 thet1	100
+冬至	dung1 zi4	100
+小寒	thiau3 hon2	100
+大寒	tai4 hon2	100
+回南天	fui2 nam2 ten1	100
+台历	toi2 lak2	100
+挂历	ga4 lak2	100
+日历	nzit1 lak2	100
+开门炮	hoi1 mun2 pau4	100
+拜年	bai4 nzen2	100
+红包	fung1 bau1	100
+利是	li4 si4	100
+分利是	fun1 li4 si4	100
+抢青	ciong3 ciang1	100
+拜土地	bai4 tu3 ti4	100
+挂纸	ga4 zi3	100
+铲地	can3 ti4	100
+划龙船	vak2 lung2 son2	100
+香包儿	song1 bau1 r	100
+食新	sit2 thin1	100
+拜月光	bai4 nzet2 gong1	100
+七月初七	cit1 nzet2 co1 cit1	100
+烧衣	sau1 ji1	100
+重阳节	cung2 jong2 zet1	100
+灶姆儿上天	zau4 meng2 r song1 ten1	90
+灶姆儿转	zau4 meng2 r zon3	90
+年头	nzen2 teu2	100
+年底	nzen2 dai3	100
+年尾	nzen2 mui1	100
+上半年	song4 ban4 nzen2	100
+下半年	ha4 ban4 nzen2	100
+成年	sang2 nzen2	100
+一年多	jit1 nzen2 do1	100
+闰月	jun4 nzet2	100
+月初	nzet2 co1	100
+月半	nzet2 ban4	100
+月底	nzet2 dai3	100
+上旬	song4 cun2	100
+中旬	zung1 cun2	100
+下旬	ha4 cun2	100
+月大	nzet2 tai4	100
+月小	nzet2 thiau3	100
+一星期	jit1 thin1 ki2	100
+成日	sang2 nzit1	90
+长日	cong2 nzit1	90
+上半夜	song4 ban4 ja4	100
+下半夜	ha1 ban4 ja4	100
+成夜	sang2 ja4	100
+耐夜	nai4 ja4	100
+夜夜	ja4 ja4	100
+日甲夜	nzit1 gap1 ja4	100
+日搭夜	nzit1 dap1 ja4	100
+对时	dui4 si2	100
+到时间	dau4 si2 gan1	100
+过时间	go4 si2 gan1	100
+较钟	gau4 zung1	100
+一世	jit1 se4	100
+下世	ha1 se4	100
+双抢	thung1 ciong3	100
+六月春	luk1 nzet2 cun1	100
+秋收	ciu1 siu1	100
+早秋	zau3 ciu1	100
+晚秋	man1 ciu1	100
+早造	zau3 cau4	100
+晚造	man1 cau4	100
+过节索	go4 zet1 thok1	100
+割禾	got1 vo2	100
+打谷	da3 guk1	100
+捡粪	giam3 bun4	100
+甲牛屎	gap1 nziu2 si3	100
+甲猪屎	gap1 zu1 si3	100
+氨水	qon1 sui3	100
+牛屎	nziu2 si3	100
+牛栏屎	nziu2 lan2 si3	100
+猪屎	zu1 si3	100
+鸡屎	gai1 si3	100
+鸭屎	qap1 si3	100
+草皮灰	cau3 pi2 foi1	100
+铲草皮	can3 cau3 pi2	100
+烧草皮	sau1 cau3 pi2	100
+地豆麸	ti4 teu4 ku1	100
+淋水	lim2 sui3	100
+改水落田	goi3 sui3 lok2 ten2	100
+放水	fong4 sui3	100
+打水	da3 sui3	100
+接水	ziap1 sui3	100
+沙牛	tha1 nziu2	100
+水牛	sui3 nziu2	100
+牛牯	nziu2 gu3	100
+阉牛牯	jam1 nziu2 gu3	100
+牛嫲	nziu2 ma2	100
+牛牸	nziu2 ci4	100
+绵羊	men2 jong2	100
+山羊	than1 jong2	100
+猪牯	zu1 gu3	100
+猪瓜	zu1 ga1	100
+猪嫲	zu1 ma2	100
+癫狗	den1 geu3	100
+猎狗	liap2 geu3	100
+野兽	ja1 ciu4	100
+老虎	lau3 fu3	100
+狮子	thw1 zw3	100
+大象	tai4 thiong4	100
+山卢㜷	than1 lu2 me2	90
+马骝	ma1 leu1	100
+长颈鹿	cong2 giang3 luk2	100
+黄猄	vong2 giang1	100
+山猪	than1 zu1	100
+箭猪	zen4 zu1	100
+刺猬	ci4 vui4	100
+麝香	sa4 song1	100
+野猫	ja1 miau4	100
+狐狸	fu2 li2	100
+果子狸	go3 zw3 li2	100
+抓鸡狐	za1 gai1 fu2	100
+水獭	sui3 tat1	100
+兔儿	tun4 r	100
+穿山甲	con1 than1 gap1	100
+松鼠	cung2 cu3	100
+老鼠	lau3 cu3	100
+鸡公	gai1 gung1	100
+鸡头	gai1 teu2	100
+鸡嫲	gai1 ma2	100
+鸡乱	gai1 lon4	100
+阉鸡	jam1 gai1	100
+山鸡	than1 gai1	100
+田鸡	ten2 gai1	100
+野鸭	ja1 qap1	100
+雕儿	diau1 r	100
+大雁	tai4 ngan4	100
+白鹭	pak2 lu4	100
+白鹤	pak2 hok2	100
+鸳鸯	jen1 jong1	100
+青翠	ciang1 cui4	100
+白鸽儿	pak2 gap1 r	100
+老鹰	lau3 jin1	100
+鹞婆	jau4 po2	100
+猫头鹰	miau4 teu2 jin1	100
+鹧鸪儿	za4 gun1 r	100
+斑鸠	ban1 geu1	100
+滑哥包粟	vat2 go1 bau1 thuk1	100
+啄木鸟	diok1 muk1 niau1	100
+阿鹊	qa1 thiak1	100
+屎公雕	si3 gung1 diau1	100
+老鸦	lau3 qa1	100
+鹩哥	liau4 go1	100
+河毕儿	ho2 bit1 r	100
+燕儿	jen4 r	100
+画眉儿	fa4 min2 r	100
+飞鼠	fui1 cun3	100
+凤凰	fung4 vong2	100
+狗嫲蛇	geu3 ma2 sa2	100
+盐蛇儿	jam2 san2 r	100
+水南蛇	sui3 nam2 sa2	100
+冚喷蛇	kem2 pun4 sa2	100
+金包铁	gim1 bau1 tet1	100
+银包铁	nzun2 bau1 tet1	100
+草花蛇	cau3 fa1 sa2	100
+青竹蛇	ciang1 zuk1 sa2	100
+泥蛇	nai2 sa2	100
+红边泥蛇	fung2 ben1 nai2 sa2	100
+羊页儿	jong2 jap2 r	100
+白翼	pak2 jit2	100
+黄蚁	vong2 ni1	100
+蟧蠄	lia2 kia2	90
+黄蛰	vong2 cat2	100
+蜈蚣虫	ngh2 gung1 cung2	100
+灶鸡儿	zau4 gai1 r	100
+火焰虫	fo3 jam4 cung2	100
+蚁公	ni1 gung1	100
+白蚁	pak2 ni1	100
+蛁盐儿	ze1 jam2 r	90
+青蛁	ciang1 ze1	90
+大蛁	tai4 ze1	90
+马娘狂	ma1 long2 kong2	100
+竹节蜢	zuk1 zet1 mang3	100
+皮风蜢	pi2 fung1 mang3	100
+蜜蜂	met2 fung1	100
+蜂王	fung1 vong2	100
+黄牯狗	vong2 gu3 geu3	100
+竹筒蜂	zuk1 tung2 fung1	100
+罂子蜂	qang1 zw3 fung1	100
+鼻齉蜂	pi4 nung2 fung1	100
+地蜜	ti4 met2	100
+地蜜儿	ti4 met2 r	100
+草鞋蜂	cau3 hai2 fung1	100
+阿啤虫	qa1 be1 cung2	100
+阿啤窦	qa1 be1 deu4	100
+土狗儿	tu3 geu3 r	100
+臭屁虫	ciu4 pi4 cung2	100
+喷屎公	pun4 si3 gung1	100
+志炸虫	zi4 za4 cung2	100
+瓢虫	piau2 cung2	100
+花罗虫	fa1 lo2 cung2	100
+阿惯娇	qa1 gan4 giau1	100
+牛角虫	nziu2 gok1 cung2	100
+乌蝇	vu1 jin2	100
+绿虻	luk2 mang1	100
+牛拜	nziu2 bai4	100
+沙虫	tha1 cung2	100
+蚊家	mun1 ga1	100
+蚊儿	mun1 r	100
+落心虫	lok2 thim1 cung2	100
+冻木虫	dung4 muk1 cung2	100
+谷虫	guk1 cung2	100
+冻毛虫	dung4 mau1 cung2	100
+狗虱	geu3 thit1	100
+观碑王	gon1 bi1 vong2	100
+虱嫲	thit1 ma2	100
+牛虱	nziu2 thit1	100
+鸡支	gai1 zi1	100
+滑嘢虫	vat2 je2 cung2	100
+鼻齉虫	pi4 nung2 cung2	100
+蛆虫	cw1 cung2	100
+蚕虫	cam2 cung2	100
+樟树蚕	zong1 su4 cam2	100
+豺虫	thai2 cung2	90
+蟮公	sen3 gung1	90
+蛤解儿	gep1 gai3 r	100
+蛤嫲	gep1 ma2	100
+蟾蜍	kem2 su2	100
+念解儿	nzam4 gai3 r	100
+虾公	ha2 gung1	100
+老蟹	lau3 hai3	100
+缸靠	gong1 kau4	100
+石螺	sak2 lo2	100
+田螺	ten2 lo2	100
+鱼子	ngh2 zw3	100
+鲤鱼	li1 ngh2	100
+红鲤	fung2 li1	100
+鲤公	li1 gung1	100
+鲤嫲	li1 ma2	100
+鲫鱼	zit1 ngh2	100
+弯鱼	van1 ngh2	100
+金鱼	gim1 ngh2	100
+大头鱼	tai4 teu2 ngh2	100
+鲶鱼	nzam2 ngh2	100
+塘角鱼	tong2 gok1 ngh2	100
+黄阿角	vong2 qa1 gok1	100
+秤星鱼	cin4 thin1 ngh2	100
+斑鱼	ban1 ngh2	100
+黄鳝	vong2 sen1	100
+胡鳅鱼	fu2 ciu1 ngh2	100
+猫黄	miau4 vong2	100
+山猫黄	than1 miau4 vong2	100
+牛角	nziu2 gok1	100
+牛皮	nziu2 pi2	100
+牛筋	nziu2 gin1	100
+沙牛墩	tha1 nziu2 dun1	100
+水牛墩	sui3 nziu2 dun1	100
+马鬃	ma1 zung1	100
+猪鬃	zu1 zung1	100
+翼拍	jit2 pak1	100
+鸡记	gai1 gi4	100
+鸡瘌痢	gai1 lat1 li2	100
+鸡肫	gai1 kin1	100
+鸡踢	gai1 tiak1	100
+鸡嗉	gai1 thio4	100
+雕嘴	diau1 zoi4	100
+鱼鳞	ngh2 lin1	100
+鱼鳃	ngh2 thoi1	100
+鱼鳔	ngh2 piau4	100
+鱼刺	ngh2 ci4	100
+鱼鳍	ngh2 ki2	100
+蟧蠄网	lia2 kia2 mong3	90
+蟧蠄丝	lia2 kia2 thi1	90
+蚕蠒	cam2 le4	90
+蚕蛹	cam2 jung3	100
+黄蜂浸	vong2 fung1 zim4	100
+畜生	cuk1 thang1	100
+羊崽	jong3 ze3	100
+狗牯	geu3 gu3	100
+狗嫲	geu3 ma2	100
+狗崽儿	geu3 ze3 r	100
+猫嫲	miau4 ma2	100
+猫崽	miau4 ze3	100
+猫崽儿	miau4 ze3 r	100
+猪崽儿	zu1 ze3 r	100
+猪儿	zun1 r	100
+猪花	zu1 fa1	100
+杂生鸡	cap2 thang1 gai1	100
+菢窦鸡	pu4 deu4 gai1	100
+赖菢鸡	lai4 pu4 gai1	100
+土鸡	tu3 gai1	100
+饲料鸡	cw2 liau4 gai1	100
+芦花鸡	lu2 fa1 gai1	100
+三黄鸡	tham1 vong2 gai1	100
+鸡春	gai1 cun1	100
+软壳春	nzon1 hok1 cun1	100
+鸡爪	gai1 nzau3	100
+鸭公	qap1 gung1	100
+鸭嫲	qap1 ma2	100
+鸭儿	qap1 r	100
+鸭掌	qap1 zong3	100
+鸭春	qap1 cun1	100
+老虎嫲	lau3 fu3 ma2	100
+鱼春	ngh2 cun1	100
+鱼生	ngh2 thang1	100
+鱼花	ngh2 fa1	100
+虾皮	ha2 pi2	100
+淡菜	tam1 coi4	100
+螺肉	lo2 nzuk1	100
+缸撬	gong1 kiau4	100
+箭拐	zen4 gai3	100
+念拐儿	nzam4 gai3 r	100
+山笑	than1 thiau4	100
+柏树	pak1 su4	100
+松树	cung2 su4	100
+松光	cung2 gong1	100
+松毛	cung2 mau1	100
+松鸡果	cung2 gai1 go3	100
+杉树	cam4 su4	100
+杉树皮	cam4 su4 pi2	100
+樟树	zong1 su4	100
+臭珠	ciu4 zu1	100
+枫树	fung1 su4	100
+柳树	liu1 su4	100
+漆树	cit1 su4	100
+磁漆	cw2 cit1	100
+红磁漆	fung2 cw2 cit1	100
+乌磁漆	vu1 cw2 cit1	100
+棕树	zung1 su4	100
+棕树皮	zung1 su4 pi2	100
+桑树	thong1 su4	100
+榕树	jung2 su4	100
+椿树	cung1 su4	100
+桐油树	tung2 jiu2 su4	100
+桐油	tung2 jiu2	100
+木棉树	muk1 men2 su4	100
+苦楝树	fu3 len4 su4	100
+寄生	gi4 thang1	100
+树皮	su4 pi2	100
+树尾	su4 mui1	100
+节眼	zet1 ngan3	100
+树杈	su4 ca1	100
+树卡	su4 ka3	100
+树头	su4 teu2	100
+树够	su4 geu4	100
+茅爷藤	mau2 ja2 ten2	100
+果儿	gon3 r	100
+葡萄	pu2 tau2	100
+蕉果	ziau1 go3	100
+香蕉	song1 ziau1	100
+粉蕉	fun3 ziau1	100
+板栗	ban3 lit2	100
+桃儿果	tau2 r go3	100
+梅儿果	moi2 r go3	100
+柿饼果	thw4 biang3 go3	100
+梨儿果	ling2 r go3	100
+三华李	tham1 fa2 li3	100
+桃李果	tau2 li3 go3	100
+雪梨	thet1 li2	100
+沙梨	tha1 li2	100
+青梨	ciang1 li2	100
+杨梅	jong2 moi2	100
+稔儿	nem3 r	100
+枇杷	pi2 pa2	100
+碌碡果	luk2 puk2 go3	100
+沙田柚	tha1 ten2 jiu4	100
+橙子	cang2 zw3	100
+桔子	git1 zw3	100
+柑子	gam1 zw3	100
+石榴果	sak1 liu2 go3	100
+番桃果	fan1 tau2 go3	100
+拔子果	pat2 zw3 go3	90
+甘蔗	gam1 za4	100
+白肉蔗	pak2 nzuk1 za4	100
+乌肉蔗	vu1 nzuk1 za4	100
+竹蔗	zuk1 za4	100
+向日葵	song4 nzit1 kui2	100
+水露菜	sui3 lu4 coi4	100
+水葫芦	sui3 fu2 lu2	100
+三厄草	tham1 ngat2 cau3	90
+三瓣草	tham1 liam4 cau3	100
+毒蒜	tuk2 thon4	100
+山厄	than1 ngat2	90
+席草	ciak2 cau3	100
+米粽叶	mi3 zung4 jap2	100
+金银花	gim1 nzun2 fa1	100
+黄果树	vong2 go3 su4	100
+五倍子	ngh3 pui4 zw3	100
+车前草	ca1 cen2 cau3	100
+茅草	mau2 cau3	100
+金针花	gim1 zim1 fa1	100
+杨蓝	jong2 lam2	100
+盖蓝	goi4 lam2	100
+狗尾草	geu3 mui1 cau3	100
+鲁箕	lu1 gi1	100
+辣蓼	lat2 liau1	100
+鸡冠花	gai1 gon4 fa1	100
+莲藕花	len2 ngau3 fa1	100
+喇叭花	la1 ba1 fa1	100
+八角	bat1 gok1	100
+薄荷	pok2 ho2	100
+香丝	song1 thi1	100
+蕨蒌	get1 neu1	90
+茴香	fui2 song1	100
+木耳	muk1 nzi3	100
+香菇	song1 ku1	100
+溜苔	liu1 toi2	100
+棉花	men2 fa1	100
+棉桃	men2 tau2	100
+黄麻	vong2 ma2	100
+苎麻	cu1 ma2	100
+蓖麻	bi1 ma2	100
+芦苇	lu2 vui3	100
+竹膜	zuk1 mok1	100
+竹笋	zuk1 thun3	100
+竹壳	zuk1 hok1	100
+竹节	zuk1 zet1	100
+毛竹	mau1 zuk1	100
+大捏竹	tai4 net1 zuk1	100
+细捏竹	the4 net1 zuk1	100
+庄稼	zong1 ga1	100
+秧苗	jong1 miau2	100
+禾苗	vo2 miau2	100
+早春谷	zau3 cun1 guk1	100
+晚春谷	man1 cun1 guk1	100
+翻子谷	fan1 zw3 guk1	100
+斜禾	cia2 vo2	100
+出谷	cut1 guk1	100
+浪花	long4 fa1	100
+谷芒	guk1 mong1	100
+谷粒	guk1 nap2	100
+胖谷	pang4 guk1	100
+谷种	guk1 zung3	100
+禾秆	vo2 gon3	100
+禾够	vo2 geu4	100
+禾稿	vo2 gau3	100
+稗子	pai4 zw3	100
+包粟	bau1 thuk1	100
+包粟芯	bau1 thuk1 thim1	100
+包粟渣	bau1 thuk1 za1	100
+包粟梗	bau1 thuk1 gang3	100
+包粟苗	bau1 thuk1 miau2	100
+面麦	men4 mak2	100
+麦儿	mak2 r	100
+鸭脚粟	qap1 giok1 thuk1	100
+高粱粟	gau1 liong2 thuk1	100
+狗尾粟	geu3 mui1 thuk1	100
+豆儿	teu4 r	100
+黄豆	vong2 teu4	100
+刀豆	dau1 teu4	100
+牙懒豆	nga2 lan1 teu4	100
+麦豆	mak2 teu4	100
+蚕豆	cam2 teu4	100
+饭豆	fan4 teu4	100
+豆角	teu4 gok1	100
+绿豆	luk2 teu4	100
+红豆	fung2 teu4	100
+豆芽	teu4 nga2	100
+豆壳	teu4 hok1	100
+地豆	ti4 teu4	100
+大豆	tai4 teu4	100
+青菜	ciang1 coi4	100
+白菜	pak2 coi4	100
+芥菜	gai4 coi4	100
+菠菜	bo1 coi4	100
+蕃茄	fan1 kio2	100
+蟹瓜	hai3 ga1	100
+胡麦菜	fu2 mak1 coi4	100
+油麦菜	jiu2 mak1 coi4	100
+竹筒青	zuk1 tung2 ciang1	100
+玻璃生	bo1 li1 thang1	100
+牛牙白	nziu2 nga2 pak2	100
+同勺麦	tung2 sok2 mak1	100
+苋菜	han4 coi4	100
+油菜	jiu2 coi4	100
+菜心	coi4 thim1	100
+捏心菜	net1 thim1 coi4	100
+唐蒿菜	tong2 gau1 coi4	100
+蕹菜	qung4 coi4	100
+韭菜	giu3 coi4	100
+芹菜	kiun2 coi4	100
+金针	gim1 zim1	100
+葱子	cung1 zw3	100
+蒜子	thon4 zw3	100
+芫荽	jen2 thui1	100
+姜嫲	giong1 ma2	100
+辣椒	lat2 ziau1	100
+胡椒	fu2 ziau1	100
+油麻	jiu2 ma2	100
+冬瓜	dung1 ga1	100
+石瓜	sak2 ga1	100
+金瓜	gim1 ga1	100
+黄瓜	vong2 ga1	100
+青瓜	ciang1 ga1	100
+红瓤瓜	fung2 nong2 ga1	100
+丝瓜	thi1 ga1	100
+苦瓜	fu3 ga1	100
+瓜瓤	ga1 nong2	100
+丝瓜布	thi1 ga1 bu4	100
+瓜米	ga1 mi3	100
+番薯	fan1 su2	100
+葛薯	got1 su2	100
+大薯	tai4 su2	100
+淮山	fai2 than1	100
+雕儿薯	diau1 r su2	100
+芋头	vu4 teu2	100
+香芋	song1 vu4	100
+百眼芋	bak1 ngan3 vu4	100
+番鬼芋	fan1 gui3 vu4	100
+马铃薯	ma1 lang2 su2	100
+马荠儿	ma1 cing2 r	100
+薯菇	su2 ku1	100
+田勾儿	ten2 geu1 r	100
+葫芦儿	fu2 lun2 r	100
+莲藕	len2 ngau3	100
+萝卜	lo2 pet2	100
+包粟粉	bau1 thuk1 fun3	100
+高粱	gau1 liong2	100
+大米	tai4 mi3	100
+早春米	zau3 cun1 mi3	100
+晚春米	man1 cun1 mi3	100
+新米	thin1 mi3	100
+二号米	nzi4 hau4 mi3	100
+三号米	tham1 hau4 mi3	100
+麻骨	ma2 gut1	100
+黄麻叶	vong2 ma2 jap2	100
+烂货	lan4 fo4	100
+油甘果	jiu2 gam1 go3	100
+瓜米儿	ga1 ming3 r	100
+葵花米	kui2 fa1 mi3	100
+发沙虫	bot1 tha1 cung2	100
+大番薯	tai4 fan1 su2	100
+野芋	ja1 vu4	100
+芋头嫲	vu4 teu2 ma2	100
+芋头崽	vu4 teu2 ze3	100
+芋苗	vu4 miau2	100
+芋苗酸	vu4 miau2 thon1	100
+山莲藕	than1 len2 ngau3	100
+木薯	muk1 su2	100
+山薯	than1 su2	100
+雷公核	lui2 gung1 hak2	90
+莲藕节	len2 ngau3 zet1	100
+莲子	len2 zw3	100
+狗儿豆	geu3 r teu4	100
+乌豆	vu1 teu4	100
+竹豆	zuk1 teu4	100
+雪豆	thet1 teu4	100
+豆角叶	teu4 gok1 jap2	100
+五寸豆	ngh3 cun4 teu4	100
+荷包豆	ho2 bau1 teu4	100
+四季豆	thi4 gui4 teu4	100
+节瓜	zet1 ga1	100
+木瓜	muk1 ga1	100
+洋葱	jong2 cung1	100
+葱叶	cung1 jap2	100
+葱花	cung1 fa1	100
+葱头	cung1 teu2	100
+蒜苗	thon4 miau2	100
+韭菜花	giu3 coi4 fa1	100
+老姜	lau3 giong1	100
+沙姜	tha1 giong1	100
+嫩姜	nun4 giong1	100
+姜茸	giong1 nzung1	90
+姜丝	giong1 thi1	100
+姜末	giong1 mat2	100
+灯笼椒	den1 lung2 ziau1	100
+指天椒	zi3 ten1 ziau1	100
+辣椒叶	lat2 ziau1 jap2	100
+乌胡椒	vu1 fu2 ziau1	100
+白胡椒	pak2 fu2 ziau1	100
+胡椒粉	fu2 ziau1 fun3	100
+油麦梗	jiu2 mak1 gang3	100
+番鬼萝卜	fan1 gui3 lo2 pet2	100
+红萝卜	fung2 lo2 pet2	100
+白萝卜	pak2 lo2 pet2	100
+牛腿卜	nziu2 tui3 pet2	100
+南春卜	nam2 cun1 pet2	100
+咸卜	ham2 pet2	100
+萝卜干	lo2 pet2 gon1	100
+芥兰	gai4 lan2	100
+西兰花	thi1 lan2 fa1	100
+枸杞菜	geu3 gi3 coi4	100
+牙懒豆苗	nga2 lan1 teu4 miau2	100
+薯苗	su2 miau2	100
+薯叶	su2 jap2	100
+白花菜	pak2 fa1 coi4	100
+雷公根	lui2 gung1 gin1	100
+路边青	lu4 ben1 ciang1	100
+臭草	ciu4 cau3	100
+田基黄	ten2 gi1 vong2	100
+塘角鱼草	tong2 gok1 ngh2 cau3	100
+五色花	ngh3 thet1 fa1	100
+地胆头	ti4 dam3 teu2	100
+假麻甲	ga3 ma2 gap1	100
+嚗果	bak2 go3	90
+牛尾果	nziu2 mui1 go3	100
+牛㜣果	nziu2 nen4 go3	90
+盐酸拍	jam2 thon1 pak1	100
+早禾果	zau3 vo2 go3	100
+爆芽郎	bau4 nga2 long2	100
+灯钩捏	den1 geu1 net1	100
+镬盖捏	vok2 goi4 net1	100
+黄霜捏	vong2 thong1 net1	100
+狗儿树	geu3 r su4	100
+油柑树	jiu2 gam1 su4	100
+大油柑	tai4 jiu2 gam1	100
+香胶树	song1 gau1 su4	100
+水杨梅	sui3 jong2 moi2	100
+硬饭头	ngang4 fan4 teu2	100
+甘果儿	gam1 gon3 r	100
+苏芒	thw1 mong2	100
+芒头	mong2 teu2	100
+树苗	su4 miau2	100
+树眼	su4 ngan3	100
+杉树捏	cam4 su4 net1	100
+桑树果儿	thong1 su4 gon3 r	100
+桑叶	thong1 jap2	100
+捏梗	net1 gang3	100
+桐油果	tung2 jiu2 go3	100
+苦楝果	fu3 len4 go4	100
+桉树	qon1 su4	100
+扇树	sen4 su4	100
+锥子树	zui1 zw3 su4	100
+榄儿树	lam3 r su4	100
+木禄果	muk1 luk2 go3	100
+更榕果	gang1 jung2 go3	100
+百基树	bak1 gi1 su4	100
+桂树	gui4 su4	100
+泥竹	nai2 zuk1	100
+葡萄树	pu2 tau2 su4	100
+榄角树	lam3 gok1 su4	100
+牛脚果树	nziu2 giok1 go3 su4	100
+枫树叶	fung1 su4 jap2	100
+木棉花	muk1 men2 fa1	100
+洗手果	the3 siu3 go3	100
+洗手树	the3 siu3 su4	100
+篾拍	met2 pak1	100
+篾囊	met2 nong2	100
+篾青	met2 ciang1	100
+苹果	pin2 go3	100
+枣子	zau3 zw3	100
+枣儿	zau3 r	100
+红枣	fung2 zau3	100
+乌枣	vu1 zau3	100
+龙眼果	lung2 ngan3 go3	100
+龙眼干	lung2 ngan3 gon1	100
+龙眼肉	lung2 ngan3 nzuk1	100
+龙眼核	lung2 ngan3 fut2	100
+荔果	lai4 go3	100
+荔果干	lai4 go3 gon1	100
+芒果	mong1 go3	100
+菠萝	bo1 lo2	100
+木菠萝	muk1 bo1 lo2	100
+榄儿	lam3 r	100
+黄皮果	vong2 pi2 go3	100
+无花果	vu2 fa1 go3	100
+万寿果	van4 siu4 go3	100
+牛脚果	nziu2 giok1 go3	100
+罗汉果	lo2 hon4 go3	100
+桂花	gui4 fa1	100
+菊花	kiuk1 fa1	100
+梅花	moi2 fa1	100
+桃花	tau2 fa1	100
+玫瑰	moi2 gui4	100
+指甲花	siu3 gap1 fa1	100
+莲藕叶	len2 ngau3 jap2	100
+莲藕锤	len2 ngau3 cui2	100
+水仙花	sui3 then1 fa1	100
+茉莉花	mat2 li4 fa1	100
+含羞草	ham2 thiu1 cau3	100
+杜鹃花	tu4 gen1 fa1	100
+万年青	van4 nzen2 ciang1	100
+美人蕉	mui1 nzin2 ziau1	100
+仙人掌	then1 nzin2 zong3	100
+仙人球	then1 nzin2 kiu2	100
+芦荟	lu2 fui4	100
+蒲公英	pu2 gung1 jin1	100
+痴头婆	ci1 teu2 po2	100
+苏茅根	thw1 mau2 gin1	100
+苏茅	thw1 mau2	100
+苏茅花	thw1 mau2 fa1	100
+金针薯	gim1 zim1 su2	100
+完身	von2 sin1	90
+头那	teu2 na2	90
+头那顶	teu2 na2 dang3	90
+额门头	ngak1 mun2 teu2	100
+脑心	nau3 thim1	100
+脑浆	nau3 ziong1	100
+头发毛	teu2 fat1 mau1	100
+头髻	teu2 gi4	100
+鸡毛燕	gai1 mau1 jen4	100
+毛辫	mau1 pin1	100
+双串	thung1 con4	100
+面钵	men4 bat1	100
+太阳穴	tai4 jong2 set2	100
+面墩骨	men4 dun1 gut1	100
+面墩	men4 dun1	100
+酒杯窝	ziu3 bui1 vo1	100
+耳公	nzi3 gung1	100
+耳垂儿	nzi3 cui2 r	100
+眼皮	ngan3 pi2	100
+眼角	ngan3 gok1	100
+眼核	ngan3 fut2	100
+眼珠仁	ngan3 zu1 jin2	100
+眼眉毛	ngan3 mi2 mau1	100
+眼眨毛	ngan3 nzap1 mau1	90
+鼻公	pi4 gung1	100
+鼻梁	pi4 liong2	100
+鼻公窿	pi4 gung1 lung1	100
+鼻公头儿	pi4 gung1 teu2 r	100
+人中	nzin2 zung1	100
+嘴唇	zoi4 sun2	100
+胡须	fu2 thi1	100
+上高啱	song4 gau1 ngam1	100
+下背啱	ha1 boi4 ngam1	100
+牙齿	nga2 ci3	100
+大牙	tai4 nga2	100
+老虎牙	lau3 fu3 nga2	100
+门牙	mun2 nga2	100
+下耙	ha1 pa2	100
+舌嫲	set2 ma2	100
+顶中	din3 zung1	100
+舌苔	set2 toi2	100
+喉咙	heu2 lung2	100
+喉咙梗	heu2 lung2 gang4	90
+颈根	giang3 gin1	100
+颈窝	giang3 vo1	100
+肩头	gen1 teu2	100
+背瓢	boi4 nong2	100
+胸脯	sung1 pu2	100
+勒拆	lak2 cak1	100
+勒拆窝	lak2 cak1 vo1	100
+㜣头	nen4 teu2	90
+肚胈	du3 pat2	100
+肚脐	du3 ci2	100
+肚脐办	du3 ci2 pan4	100
+腰骨	jau1 gut1	100
+手臂	siu3 bi4	100
+手踭督	siu3 zang1 duk1	100
+手巴掌	siu3 ba1 zong3	100
+手背	siu3 boi4	100
+手心	siu3 thim1	100
+手腕	siu3 von3	100
+手纹	siu3 vun2	100
+手儿头	siu3 r teu2	100
+手嫲公	siu3 ma2 gung1	100
+食指	sit2 zi3	100
+中指	zung1 zi3	100
+无名指	vu2 miang2 zi3	100
+手尾指儿	siu3 mui1 zing3 r	100
+手崽儿	siu3 zeng3 r	100
+多手儿	do1 siu3 r	100
+手甲	siu3 gap1	100
+手印	siu3 jin4	100
+手节	siu3 zet1	100
+手儿罅	siu3 r la4	100
+手桠	siu3 qa1	100
+拳头	ken2 teu2	100
+脚心	giok1 thim1	100
+脚背	giok1 boi4	100
+脚底	giok1 dai3	100
+脚踭督	giok1 zang1 duk1	100
+脚眼	giok1 ngan3	100
+脚趾	giok1 zi3	100
+膝头	thit1 teu2	100
+大髀	tai4 bi3	100
+脚㜣肉	giok1 nen4 nzuk1	90
+屎窟	si3 fut1	100
+屎窟窿	si3 fut1 lung1	100
+屎窟罅	si3 fut1 la4	100
+核卵	hak2 lon3	90
+核仁儿	hak2 jin2 r	90
+大肠	tai4 cong2	100
+小肠	thiau3 cong2	100
+盲肠	mang2 cong2	100
+尿泡	nzau4 piau4	100
+肉水	nzuk1 sui3	100
+寒毛	hon2 mau1	100
+骨头	gut1 teu2	100
+骨浆	gut1 ziong4	100
+骨节	gut1 zet1	100
+掩肋骨	jam3 thak1 gut1	100
+尾椎骨	mui1 zui1 gut1	100
+肩胛骨	gen1 gap1 gut1	100
+眼泪水	ngan3 lui4 sui3	100
+眼屎	ngan3 si3	100
+耳屎	nzi3 si3	100
+鼻水	pi4 sui3	100
+鼻膿	pi4 nung2	100
+口水	heu3 sui3	100
+乌蝇屎	vu1 jin2 si3	100
+胎记	toi1 gi4	100
+汗斑	hon4 ban1	100
+胞衣	bau1 ji1	100
+牛胞衣	nziu2 bau1 ji1	100
+死佬	thi3 lau3	100
+鸡肫皮	gai1 kin1 pi2	100
+鸡嫲皮	gai1 ma2 pi2	100
+皱纹	nziu4 vun2	100
+单眼皮	dan1 ngan3 pi2	100
+双眼皮	thung1 ngan3 pi2	100
+鼻翼	pi4 jit2	100
+牙床肉	nga2 cong2 nzuk1	100
+耳背	nzi3 boi4	100
+胡须佬	fu2 thi1 lau3	100
+八字胡	bat1 thw4 fu2	100
+手罅	siu3 la4	100
+鸭嫲蹄	qap1 ma2 tai2	100
+鸭嫲脚	qap1 ma2 giok1	100
+上祖公	song4 zw3 gung1	100
+阿公太	qa1 gung1 tai4	100
+阿婆太	qa1 po2 tai4	100
+公白	gung1 pak2	100
+婆白	po2 pak2	100
+阿公	qa1 gung1	100
+阿婆	qa1 po2	100
+爷娘	ja2 qoi1	100
+阿叔	qa1 suk1	100
+阿爸	qa1 ba1	100
+阿婺	qa1 me1	100
+阿嫂	qa1 thau3	100
+后来娘	heu4 loi2 qoi1	100
+两公婆	liong3 gung1 po2	100
+老公	lau3 gung1	100
+老婆	lau3 po2	100
+阿哥	qa1 go1	100
+阿嫂儿	qa1 thau3 r	100
+大嫂	tai4 thau3	100
+二嫂	nzi4 thau3	100
+老弟	lau3 tai1	100
+老弟老婆	lau3 tai1 lau3 po2	100
+子嫂	zw3 thau3	100
+兄弟	sung1 ti4	100
+姊妹	zi3 moi4	100
+阿姊	qa1 zi3	100
+姊夫	zi3 fu1	100
+姐夫	zia3 fu1	100
+老妹	lau3 moi4	100
+妹夫	moi4 fu1	100
+赖子	lai4 zw3	100
+心舅	thim1 kiu1	100
+妹子	moi4 zw3	100
+婿郎	the4 long2	100
+赖妹	lai4 moi4	100
+子女	zw3 ngh3	100
+晚崽	man1 ze3	100
+晚妹	man1 moi4	100
+细妹	the4 moi4	100
+子孙	zw3 thun1	100
+孙子	thun1 zw3	100
+孙女儿	thun1 ngh3 r	100
+雪子	thet1 zw3	100
+阿伯	qa1 bak1	100
+伯婺	bak1 me1	100
+阿叔儿	qa1 suk1 r	100
+叔婺儿	suk1 meng1 r	100
+侄儿	cit2 r	100
+侄女儿	cit2 ngh3 r	100
+大姑	tai4 gu1	100
+阿姑	qa1 gu1	100
+大姑爷	tai4 gu1 ja2	100
+姑爷儿	gu1 jan2 r	100
+大姨	tai4 ji2	100
+阿姨儿	qa1 jng2 r	100
+大姨昌	tai4 ji2 cong1	100
+姨昌	ji2 cong1	100
+姐公	zia3 gung1	100
+姐婆	zia3 po2	100
+大舅	tai4 kiu1	100
+舅爷	kiu1 ja2	100
+大舅婺	tai4 kiu1 me1	100
+舅婺	kiu1 me1	100
+表哥	biau3 go1	100
+表嫂	biau3 thau3	100
+外甥	ngoi4 thang1	100
+外甥女	ngoi4 thang1 ngh3	100
+外孙	ngoi4 thun1	100
+外孙女	ngoi4 thun1 ngh3	100
+家官爷	ga1 gon1 ja2	100
+家娘婆	ga1 nzong2 po2	100
+昌年佬	cong1 nzen2 lau3	100
+昌年婆	cong1 nzen2 po2	100
+契爷	ke4 ja2	100
+契娘	ke4 qoi1	100
+亲戚	cin1 cit1	100
+亲家	cin1 ga1	100
+城市人	sang2 si1 nzin2	100
+乡巴佬	song1 ba1 lau3	100
+乡下人	song1 ha4 nzin2	100
+外地人	ngoi4 ti4 nzin2	100
+外国人	ngoi4 get1 nzin2	100
+子家人	zw3 ga1 nzin2	100
+子家夸人	zw3 ga1 ka1 nzin2	100
+外人	ngoi4 nzin2	100
+同年	tung2 nzen2	100
+外行	ngoi4 hong2	100
+内行	nui4 hong2	100
+半桶水	ban4 tung3 sui3	100
+八婆	bat1 po2	100
+老板	lau3 ban3	100
+老板婆	lau3 ban3 po2	100
+房东	fong2 dung1	100
+顾客	gu4 hak1	100
+小贩	thiau3 fan4	100
+剃头佬	tai4 teu2 lau3	100
+剃头师傅	tai4 teu2 thw1 fu4	100
+轿夫佬	kiau4 fu1 lau3	100
+脚筋	giok1 gin1	100
+接生婆	ziap1 thang1 po2	100
+和尚	vo2 song4	100
+尼姑	ni2 gu1	100
+继父	gi4 fu4	100
+外兄弟	ngoi4 sung1 ti4	100
+外哥	ngoi4 go1	100
+外老弟	ngoi4 lau3 tai1	100
+叔伯兄弟	suk1 bak1 sung1 ti4	100
+亲家娘	cin1 ga1 qoi1	100
+亲家爷	cin1 ga1 ja2	100
+阿婺夸	qa1 me1 ka1	100
+主人	zu3 nzin2	100
+长辈	zong3 bui4	100
+老辈	lau3 bui4	100
+同辈	tung2 bui4	100
+晚辈	man1 bui4	100
+老儿	lau3 r	100
+老㜷	lau3 me2	90
+老姆儿	lau3 meng2 r	90
+老人	lau3 nzin2	100
+大只人	tai4 zak1 nzin2	100
+男子佬	nam2 zw3 lau3	100
+𡜵娘嫲	bu1 nzong2 ma2	100
+后生	heu4 thang1	100
+妹儿	moi4 r	100
+新娘公	thin1 nzong2 gung1	100
+新娘儿	thin1 nzong2 r	100
+情人	cin2 nzin2	100
+媒人	moi2 nzin2	100
+百媒婆	bak1 moi2 po2	100
+寡牯佬	ga3 gu3 lau3	100
+阿僬儿	qa1 ziau3 r	90
+捡妹	giam3 moi4	100
+双生崽	thung1 thang1 ze3	100
+双生妹	thung1 thang1 moi4	100
+野崽	ja1 ze3	100
+寡母婆	ga3 mu1 po2	100
+孤寒崽	gu1 hon2 ze3	100
+邻居	lin2 gi1	100
+医师	ji1 thw1	100
+先生	then1 thang1	100
+校长	gau3 zong3	100
+老师	lau3 thw1	100
+学生	hok2 thang1	100
+师傅	thw1 fu4	100
+徒弟	tu2 ti4	100
+恩人	qen1 nzin2	100
+仇人	siu2 nzin2	100
+熟人	suk2 nzin2	100
+朋友	pen2 jiu1	100
+敌人	tit2 nzin2	100
+长工	cong2 gung1	100
+短工	don3 gung1	100
+雇农	gu4 nung2	100
+贫农	pin2 nung2	100
+奴隶	nu2 ti4	100
+地主	ti4 zu3	100
+匠人	thiong4 nzin2	100
+木工佬	muk1 gung1 lau3	100
+银匠	nzun2 thiong4	100
+石匠	sak2 thiong4	100
+打铁佬	da3 tet1 lau3	100
+补镬佬	bu3 vok2 lau3	100
+做先礼嘅人	zo4 then1 li1 ge3 nzin2	100
+厨师	cu2 thw1	100
+厨手	cu2 siu3	100
+劏猪佬	tong1 zu1 lau3	100
+屠坊佬	tu2 fong2 lau3	100
+歌手	go1 siu3	100
+猎人	liap2 nzin2	100
+掌牛阿僬儿	zong3 nziu2 qa1 ziau3 r	90
+乞儿佬	hat1 r lau3	100
+问食佬	mun4 sit2 lau3	100
+闲佬	han1 lau3	90
+跛脚佬	bai1 giok1 lau3	100
+哑佬	qa3 lau3	100
+盲眼佬	mang2 ngan3 lau3	100
+箍腰佬儿	keu1 jau1 lau3 r	100
+耳聋佬	nzi3 lung1 lau3	100
+傻佬	so2 lau3	100
+三八货	tham1 bat1 fo4	100
+花面龟	fa1 men4 gui1	100
+发癫佬	bot1 den1 lau3	100
+发癫嫲	bot1 den1 ma2	100
+好人	hau3 nzin2	100
+坏人	fai4 nzin2	100
+犯人	fan4 nzin2	100
+鬼公	gui3 gung1	100
+鬼婆	gui3 po2	100
+仙婆	then1 po2	100
+道佬儿	tau4 lau3 r	100
+吹笛佬	cui1 tak2 lau3	100
+土匪头	tu3 fui1 teu2	100
+土匪	tu3 fui1	100
+贼佬	cet2 lau3	100
+白拈	pak2 nzam1	100
+撮人佬	cot1 nzin2 lau3	90
+财主佬	coi2 zu3 lau3	100
+皇帝	vong2 di4	100
+主席	zu3 cit2	100
+总理	zung3 li1	100
+部长	pu4 zong3	100
+省长	then3 zong3	100
+书记	su1 gi4	100
+县长	jen4 zong3	100
+区长	ki1 zong3	100
+乡长	song1 zong3	100
+社长	sa1 zong3	100
+社员	sa1 jen2	100
+党员	dong3 jen2	100
+团员	ton2 jen2	100
+同志	tung2 zi4	100
+干部	gon4 pu4	100
+当事人	dong1 thw4 nzin2	100
+群众	kiun2 zung4	100
+百姓	bak1 thiang4	100
+人民	nzin2 min2	100
+工人	gung1 nzin2	100
+农民	nung2 min2	100
+代表	toi4 biau3	100
+模范	mu1 fan4	100
+英雄	jin1 sung2	100
+屋夸	quk1 ka1	100
+间巷	gan1 hong4	100
+正间	zin4 gan1	100
+学校	hok2 gau3	100
+书房	su1 fong2	100
+礼堂	li1 tong2	100
+课堂	ko4 tong2	100
+教室	gau4 sit1	100
+办公室	pan4 gung1 sit1	100
+办公厅	pan4 gung1 tang1	100
+商店	song1 diam4	100
+铺头儿	pu4 teu2 r	100
+旅社	li1 sa1	100
+幼儿园	jiu4 ji2 jen2	100
+监牢	gam1 lau2	100
+灶下	zau4 ha1	100
+灶头	zau4 teu2	100
+灶门	zau4 mun2	100
+灶眼	zau4 ngan3	100
+烟通	jen1 tung1	100
+草屋	cau3 quk1	100
+粪缸	bun4 gong1	100
+灰屋	foi1 quk1	100
+粮食	liong2 sit2	100
+禾埕	vo2 tang2	90
+菜园	coi4 jen2	100
+牛栏	nziu2 lan2	100
+猪栏	zu1 lan2	100
+鸡置	gai1 zi4	100
+鸡窦	gai1 deu4	100
+鸡冚	gai1 kem2	100
+雕儿窦	diau1 r deu4	100
+蜜蜂笼	met2 fung1 lung2	100
+黄蜂窦	vong2 fung1 deu4	100
+蚁公窦	ni1 gung1 deu4	100
+猪搚	zu1 lep1	90
+鸡搚	gai1 lep1	90
+雕儿笼	diau1 r lung2	100
+屋檐	quk1 jam2	100
+檐鸡	jam2 gai1	100
+屋背	quk1 boi4	100
+屋栋顶	quk1 dung4 dang3	100
+作栋	zok1 dung4	100
+大梁	tai4 liong2	100
+二梁	nzi4 liong2	100
+桁条	hang2 tiau2	100
+桷子	gok1 zw3	100
+围园	vui2 jen2	100
+模板	mu1 ban3	100
+楼梯	leu2 toi1	100
+门鬼儿	mun2 gui3 r	100
+门闩	mun2 con1	100
+门闩棍	mun2 con1 gun4	100
+门槛	mun2 kiam1	100
+门脚	mun2 giok1	100
+门头板	mun2 teu2 ban3	100
+门蹄	mun2 tai2	100
+门脚窿	mun2 giok1 lung1	100
+门瓜	mun2 ga1	100
+门托顶	mun2 tok1 dang3	100
+天井	ten1 ziang3	100
+门罅	mun2 la4	100
+门板	mun2 ban3	100
+后门	heu4 mun4	100
+光窗	gong1 cung1	100
+石灰	sak2 foi1	100
+火砖窑	fo3 zon1 jau2	100
+树板墙	su4 ban3 thiong2	100
+壁钉	biak1 dang1	100
+泥墙	nai2 thiong2	100
+土坯	tu3 poi1	100
+砖坯	zon1 poi1	100
+瓦光	nga3 gong1	100
+琉璃瓦	liu2 li2 nga3	100
+阳瓦	jong2 nga3	100
+阴瓦	jim1 nga3	100
+瓦槽	nga3 cau2	100
+检漏	giam3 leu4	100
+灰尘	foi1 cin2	100
+烂湴	lan4 pang4	100
+塘泥	tong2 nai2	100
+火水	fo3 sui3	100
+汽油	si4 jiu2	100
+沥青	lit2 ciang1	100
+生石灰	thang1 sak2 foi1	100
+石灰头	sak2 foi1 teu2	100
+石灰蓬	sak2 foi1 pung1	90
+石灰膏	sak2 foi1 gau1	100
+石灰窝	sak2 foi1 vo1	100
+石灰窑	sak2 foi1 jau2	100
+装窑	zong1 jau2	100
+烧窑	sau1 jau2	100
+出窑	cut1 jau2	100
+铁路	tet1 lu4	100
+车路	ca1 lu4	100
+公路	gung1 lu4	100
+岔路	ca4 lu4	100
+火车	fo3 ca1	100
+汽车	si4 ca1	100
+单车	dan1 ca1	100
+牛车	nziu2 ca1	100
+木车	muk1 ca1	100
+斗车	deu3 ca1	100
+车灵	ca1 lin2	100
+车髀	ca1 bi3	100
+木轮心	muk1 lun2 thim1	100
+轴承	cuk2 sin2	100
+轮儿	leng1 r	90
+沙杯	tha1 bui1	100
+竹排	zuk1 pai2	100
+木排	muk1 pai2	100
+船蓬	son2 pung2	100
+船桨	son2 ziong3	100
+船篙	zuk1 gau1	100
+飞机	fui1 gi1	100
+城市	sang2 si1	100
+城墙	sang2 thiong2	100
+壕沟	hau2 geu1	100
+城肚	sang2 du3	100
+城外	sang2 ngoi4	100
+城门	sang2 mun2	100
+巷间儿	hong4 gan4 r	90
+乡村	song1 cun1	100
+大路	tai4 lu4	100
+泥路	nai2 lu4	100
+石儿路	sak2 r lu4	100
+柏油路	pak1 jiu2 lu4	100
+水泥路	sui3 nai2 lu4	100
+路唇边	lu4 sun2 ben1	100
+大路唇	tai4 lu4 sun2	100
+小路	thiau3 lu4	100
+牛梯路	nziu2 toi1 lu4	100
+铁轨	tet1 gui3	100
+火车站	fo3 ca1 cam4	100
+汽车站	si4 ca1 cam4	100
+客车	hak1 ca1	100
+货车	fo4 ca1	100
+公共汽车	gung1 kiung4 si4 ca1	100
+出租车	cut1 zw1 ca1	100
+小轿车	thiau3 kiau4 ca1	100
+消防车	thiau1 fong2 ca1	100
+救护车	giu4 fu4 ca1	100
+摩托车	mo1 tok1 ca1	100
+三脚鸡	tham1 giok1 gai1	100
+大车	tai4 ca1	100
+板车	ban3 ca1	100
+鸡公车	gai1 gung1 ca1	100
+院子	jen4 zw3	100
+围墙	vui2 thiong2	100
+横屋	vang2 quk1	100
+客厅	hak1 tang1	100
+平房	pin2 fong2	100
+楼上	leu2 song4	100
+楼下	leu2 ha4	100
+楼梯底	leu2 toi1 dai3	100
+阳台	jong2 toi2	100
+屋顶	quk1 dang3	100
+横梁	vang2 liong2	100
+跳首	tiau4 siu3	100
+仙桥	then1 kiau2	100
+镜屏	giang4 pin2	100
+棚顶	pang2 dang3	100
+二架棚	nzi4 ga4 pang2	100
+瓦镜	nga3 giang4	100
+狗窦	geu3 loi4	90
+拖窿	to1 lung4	90
+凹墿	ngap1 dok1	90
+马蹄凹	ma1 tai2 ngap1	90
+天花板	ten1 fa1 ban3	100
+走廊	zeu3 long2	100
+火炉	fo3 lu2	100
+私塾	thw1 suk2	100
+禾寮	vo2 liau2	100
+牛寮	nziu2 liau2	100
+茅苓屋	mau2 lem1 quk1	90
+单衫	dan1 tham1	100
+棉衫	men2 tham1	100
+冷褂	lang1 ga4	100
+褂儿	gan4 r	100
+蓑衣	tho1 ji1	100
+衫领	tham1 liang1	100
+大襟衫	tai4 kim1 tham1	100
+细襟衫	the4 kim1 tham1	100
+衫袖	tham1 ciu4	100
+纽扣	neu3 keu4	100
+衫纽	tham1 neu3	100
+骨纽	gut1 neu3	100
+衫袋	tham1 toi4	100
+衫骨	tham1 gut1	100
+大裤	tai4 fu4	100
+裤头	fu4 teu2	100
+裤欜	fu4 nong4	90
+裤筒	fu4 tung2	100
+裤脚	fu4 giok1	100
+裤榤	fu4 kak2	90
+内裤	nui4 fu4	100
+开欜裤	hoi1 nong4 fu4	90
+口水瓜	heu3 sui3 ga1	100
+围裙	vui2 kiun2	100
+裤带	fu4 dai4	100
+腰带	jau1 dai4	100
+皮带	pi2 dai4	100
+缠脚	cen2 giok1	100
+补拿	bu3 na1	100
+胶鞋	gau1 hai2	100
+草鞋	cau3 hai2	100
+凉鞋	liong2 hai2	100
+木屐	muk1 kiap2	100
+鞋样	hai2 jong4	100
+鞋面	hai2 men4	100
+鞋底	hai2 dai3	100
+鞋模	hai2 mu1	100
+鞋踭	hai2 zang1	100
+手袜	siu3 mat1	100
+花布	fa1 bu4	100
+土布	tu3 bu4	100
+斜面布	cia2 men4 bu4	100
+绸儿布	ciu2 r bu4	100
+花边	fa1 ben1	100
+麻布	ma2 bu4	100
+单被	dan1 pi1	100
+棉被	men2 pi1	100
+被面	pi1 men4	100
+被套	pi1 tau4	100
+手巾被	siu3 gin1 pi1	100
+床单	cong2 dan1	100
+枕头	zim3 teu2	100
+眠帐	min1 zong4	90
+大笠嫲	tai4 lip1 ma2	100
+笠嫲	lip1 ma2	100
+草帽	cau3 mau4	100
+头巾	teu2 gin1	100
+包袱	bau1 fuk2	100
+揹带	bi4 dai4	100
+首饰	siu3 sit1	100
+戒指儿	gai4 zing3 r	100
+发簪	fat1 zang1	100
+手轭	siu3 qak1	100
+手表	siu3 biau1	100
+颈链	giang3 len4	100
+耳环	nzi3 van2	100
+长命锁	cong2 miang4 tho3	100
+银浸	nzun2 zim4	100
+唐装	tong2 zong1	100
+西装	thi1 zong1	100
+旗袍	ki2 pau2	100
+大衣	tai4 ji1	100
+衬衫	cun4 tham1	100
+文化衫	vun2 fa4 tham1	100
+连衣裙	len2 ji1 kiun2	100
+手袖	siu3 ciu4	100
+表袋	biau1 toi4	100
+拖鞋	to1 hai2	100
+棉鞋	men2 hai2	100
+皮鞋	pi2 hai2	100
+解放鞋	gai3 fong4 hai2	100
+布鞋	bu4 hai2	100
+挟鞋	giap2 hai2	90
+水鞋	sui3 hai2	100
+鞋带	hai2 dai4	100
+短袜	don3 mat1	100
+鸭舌帽	qap1 set2 mau4	100
+帽掩	mau4 jam3	100
+铜锁	tung2 tho3	100
+扣针	keu4 zim1	100
+尿布	nzau4 bu4	100
+手帕	siu3 pak1	100
+围巾	vui2 gin1	100
+老花镜	lau3 fa1 giang4	100
+太阳镜	tai4 jong2 giang4	100
+放大镜	fong4 tai4 giang4	100
+移遮骨	ji2 za1 gut1	100
+移遮柄	ji2 za1 biang4	100
+水衣	sui3 ji1	100
+电子表	ten4 zw3 biau1	100
+海碗	hoi3 von3	100
+碗柜	von3 kui4	100
+碗栈	von3 can4	100
+箸筒	cu4 tung2	100
+饭匙	fan4 si2	100
+饭勺	fan4 sok2	100
+瓢羹	piau2 gang1	100
+铜勺	tung2 sok2	100
+镬头	vok2 teu2	100
+蒲生	pu2 thang1	100
+铝锅	li1 go1	100
+砂锅	tha1 go1	100
+镬铲	vok2 can3	100
+铁圈	tet1 ken1	100
+锅架	go1 ga4	100
+铁猫儿	tet1 miau4 r	100
+火钵	fo3 bat1	100
+火吹筒	fo3 cui1 tung2	100
+灰趟	foi1 tong4	100
+火甲	fo3 gap1	100
+柴劈	cai2 piak1	100
+茶壶	ca2 fu2	100
+茶罂	ca2 qang1	100
+钵头	bat1 teu2	100
+宾盘	bin1 pan2	100
+盘儿	pan2 r	100
+勺嫲	sok2 ma2	100
+酒饭罂	ziu3 fan4 qang1	100
+罂煲	qang1 bau1	100
+酒煲儿	ziu3 bau1 r	100
+三斤煲	tham1 gin1 bau1	100
+油罂	jiu2 qang1	100
+盐煲	jam2 bau1	100
+双耳煲	thung1 nzi3 bau1	100
+㜣罂	nen4 qang1	90
+水缸	sui3 gong1	100
+饭甑	fan4 zen4	100
+蒸笼	zin1 lung2	100
+树盆	su4 pun2	100
+面盆	men4 pun2	100
+铜盆	tung2 pun2	100
+脚盆	giok1 pun2	100
+秧盆	jong1 pun2	100
+桶箍	tung3 keu1	100
+桶底	tung3 dai3	100
+桶督	tung3 duk1	100
+簸箕	boi4 gi1	100
+箩盖	lo2 goi4	100
+插箕	cap1 gi1	100
+糠筛	hong1 thi1	100
+米筛	mi3 thi1	100
+谷筛	guk1 thi1	100
+箩斗	lo4 deu3	90
+禾坪	vo2 piang1	90
+树兜	su4 deu1	100
+潲兜	thau4 deu1	100
+猪兜	zu1 deu1	100
+石兜	sak2 deu1	100
+菜刀	coi4 dau1	100
+尖刀	ziam1 dau1	100
+剃头刀	tai4 teu2 dau1	100
+刀口	dau1 heu3	100
+刀尖	dau1 ziam1	100
+刀尾	dau1 mui1	100
+刀背	dau1 boi4	100
+刀鞘	dau1 thiau1	100
+刀柄	dau1 biang4	100
+砧板	zen1 ban3	100
+书台	su1 toi2	100
+长凳	cong2 den4	100
+马凳	ma1 den4	100
+墩头	dun1 teu2	100
+椅儿	jng3 r	100
+竹凳	zuk1 den4	100
+竹椅儿	zuk1 jng3 r	100
+树凳	su4 den4	100
+梁梯	liong2 toi1	100
+眠床	min2 cong2	100
+大柜	tai4 kui4	100
+柜儿	kui4 r	100
+拖斗	to1 deu3	100
+盒儿	hap2 r	100
+篮儿	lam2 r	100
+菜篮	coi4 lam2	100
+竹筒	zuk1 tung2	100
+米筒	mi2 tung2	100
+米升	mi3 sin1	100
+扫把	thau4 ba3	100
+竹扫把	zuk1 thau4 ba3	100
+麻包	ma2 bau1	100
+眼镜	ngan3 giang4	100
+玻璃	bo1 li1	100
+手巾	siu3 gin1	100
+葵扇	kui2 sen4	100
+移遮	ji2 za1	100
+洋遮	jong2 za1	100
+鞋扫	hai2 thau4	100
+衫扫	tham1 thau4	100
+麻线	ma2 then4	100
+丝线	thi1 then4	100
+带儿	dai4 r	100
+剪刀	zen3 dau1	100
+棕索	zung1 thok1	100
+黄麻索	vong2 ma2 thok1	100
+打死结	da3 thi3 git1	100
+马蹄结	ma1 tai2 git1	100
+烟筒	jen1 tung2	100
+烟筒儿	jen1 tung2 r	100
+水烟筒	sui3 jen1 tung2	100
+烟袋	jen1 toi4	100
+烟包	jen1 bau1	100
+烟盒	jen1 hap2	100
+火充	fo3 cung1	100
+火柴	fo3 cai2	100
+灯筒	den1 tung2	100
+电灯	ten4 den1	100
+汽灯	si4 den1	100
+灯草	den1 cau3	100
+灯笼	den1 lung2	100
+灯罩	den1 zau4	100
+蜡烛	lap2 zuk1	100
+黄腊	vong2 lap2	100
+撑棍	cang4 gun4	100
+竹篙	zuk1 gau1	100
+秤星	cin4 thin1	100
+秤砣	cin4 to2	100
+称盘	cin4 pan2	100
+秤杆	cin4 gon3	100
+秤钩	cin4 geu1	100
+秤砣索	cin4 to2 thok1	100
+厘顶秤	li2 din3 cin4	100
+锁头	tho3 teu2	100
+锁匙	tho3 si2	100
+酒汲	ziu3 gep1	90
+油汲	jiu2 gep1	90
+漏斗	leu4 deu3	100
+油漏	jiu2 leu4	100
+马鞍	ma1 qon1	100
+马镫	ma1 den1	100
+马索	ma1 thok1	100
+马笼头	ma1 lung2 teu2	100
+牛嘴篓	nziu2 zoi4 lui1	100
+牛索	nziu2 thok1	100
+牛鼻件	nziu2 pi4 ken4	100
+办笼	pan4 lung2	100
+牛轭	nziu2 qak1	100
+弓箭	giung1 zen4	100
+射箭	sa4 zen4	100
+射箭索	sa4 zen4 thok1	100
+红缨枪	fung2 jin1 ciong1	100
+白尾	pak2 mui1	100
+马子	ma1 zw3	100
+火粉枪	fo3 fun3 ciong1	100
+铁沙	tet1 tha1	100
+火涩	fo3 giap1	100
+水桶	sui3 tung3	100
+饭桶	fan4 tung3	100
+潲桶	thau4 tung3	100
+屎桶	si3 tung3	100
+尿桶	nzau4 tung3	100
+箍桶	ku1 tung3	100
+桶箍	tung3 ku1	100
+胶桶	gau1 tung3	100
+桶耳	tung3 nzi3	100
+桶索	tung3 thok1	100
+桶吊	tung3 diau4	100
+衫柜	tham1 kui4	100
+书柜	su1 kui4	100
+鞋柜	hai2 kui4	100
+保险柜	bau3 sam3 kui4	100
+办公台	pan4 gung1 toi2	100
+八仙台	bat1 then1 toi2	100
+台盆	toi2 pun2	100
+饭台	fan4 toi2	100
+台布	toi2 bu4	100
+椅便	ji3 pen4	100
+高长凳	gau1 cong2 den4	100
+矮长凳	qai3 cong2 den4	100
+凳崽儿	den4 ze3 r	100
+床凳	cong2 den4	100
+明床板	min2 cong2 ban3	100
+明床栏	min2 cong2 lan1	100
+架床	ga4 cong2	100
+沙发床	tha1 fat1 cong2	100
+帐簾	zong4 liam2	100
+眠帐竹	min1 zong4 zuk1	90
+眠帐钩	min1 zong4 geu1	90
+垫被	tiam4 pi1	100
+草席	cau3 ciak2	100
+竹席	zuk1 ciak2	100
+枕套	zim3 tau4	100
+枕头芯	zim3 teu2 thim1	100
+晒衫架	thai4 tham1 ga4	100
+暖壶	non1 fu2	100
+茶煲	ca2 bau1	100
+茶箩	ca2 lo2	100
+火造棍	fo3 cau4 gun4	100
+锑锅	toi1 go1	100
+锑锅盖	toi1 go1 goi4	100
+镬盖	vok2 goi4	100
+茶杯	ca2 bui1	100
+玻璃杯	bo1 li1 bui1	100
+大宾盘	tai4 bin1 pan2	100
+味碟	mui4 tiap2	100
+酒杯	ziu3 bui1	100
+酒壶	ziu3 fu2	100
+酒罂	ziu3 qang1	100
+油缸	jiu2 gong1	100
+盐罂	jam2 qang1	100
+盐缸	jam2 gong1	100
+刀嫲	dau1 ma2	100
+劏猪刀	tong1 zu1 dau1	100
+水果刀	sui3 go3 dau1	100
+刀儿	dau1 r	100
+刀崽儿	dau1 zeng3 r	100
+锑桶	toi1 tung3	100
+洗身桶	the3 sin1 tung3	100
+洗碗布	the3 von3 bu4	100
+草角	cau3 gok1	100
+火烘棚	fo3 vun4 pang2	90
+泥刀	nai2 dau1	100
+趟批	tong4 pai1	90
+灰批	foi1 pai1	90
+吊砣	diau4 to2	100
+胡须刀	fu2 thi1 dau1	100
+飞剪	fui1 zen3	100
+木梳	muk1 tho1	100
+牛角梳	nziu2 gok1 tho1	100
+熨斗	tong4 deu3	100
+衣车	ji1 ca1	100
+洗面水	the3 men4 sui3	100
+洗身盆	the3 sin1 pun2	100
+香枧	song1 gan3	100
+洗衫粉	the3 tham1 fun3	100
+火水灯	fo3 sui3 den1	100
+马灯	ma1 den1	100
+灯心	den1 thim1	100
+手提包	siu3 ti2 bau1	100
+钱包	cen2 bau1	100
+望远镜	mong4 jen3 giang4	100
+衣车针	ji1 ca1 zim1	100
+针鼻	zim1 pi4	100
+针尖	zim1 ziam1	100
+线头	then4 teu2	100
+耳挖	nzi3 vet1	100
+洗衫板	the3 tham1 ban3	100
+纸扇	zi3 sen4	100
+大便纸	tai4 pen4 zi3	100
+犁壁	lai2 biak1	100
+犁辕	lai2 jen2	100
+犁头	lai2 teu2	100
+犁尾	lai2 mui1	100
+犁办刀	lai2 pan4 dau1	100
+犁脚	lai2 giok1	100
+牛藤	nziu2 ten2	100
+锹掰	ciau1 bai1	90
+谷耙	guk1 ka2	100
+九齿耙	giu3 ci3 pa2	100
+趟耙	tong4 pa2	100
+趟儿	tong4 r	100
+大趟耙	tai4 tong4 pa2	100
+手扶儿	siu3 fun2 r	100
+手拖	siu3 to1	100
+中拖	zung1 to1	100
+锄头	co2 teu2	100
+齿锄	ci3 co2	100
+鎒儿	nap1 r	90
+水车	sui3 ca1	100
+光斗	gong1 deu3	100
+龙骨车	lung2 gut1 ca1	100
+潘桶	pan1 tung3	100
+辘轴	luk2 cuk2	100
+禾架	vo2 ga4	100
+担边	dam4 ben1	100
+粪箕	bun4 gi1	100
+米箩	mi3 lo2	100
+箩隔	lo2 gak1	100
+禾落	vo2 lok2	100
+草杠	cau3 gong4	100
+风柜	fung1 kui4	100
+铡刀	cet1 dau1	100
+柴刀	cai2 dau1	100
+镰子	liam2 zw3	100
+禾撩	vo2 liau1	100
+石磨	sak2 mo4	100
+石碾	sak2 len4	90
+碓杆	doi4 gon3	100
+碓埳	doi4 ham3	90
+舂埳	zung1 ham3	90
+舂埳棍	zung1 ham3 gun4	90
+纺棉车	piong1 men2 ca1	90
+纺纱车	piong1 tha1 ca1	90
+织布机	zit1 bu4 gi1	100
+飙梭	biau1 tho1	100
+繀筒	je4 tung2	90
+繀鼓儿	je4 gun3 r	90
+纱到	tha1 dau4	100
+冻线	dung4 then4	100
+鱼叉	ngh2 ca1	100
+浮筒儿	feu2 tung2 r	100
+三角叉	tham1 gok1 ca1	100
+钓鞭	diau4 bin1	100
+钓钩	diau4 geu1	100
+䉂儿	lui3 r	90
+鱼网	ngh2 mong3	100
+拦江网	lan2 gong1 mong3	100
+花窿	fa1 lung1	100
+河狗	ho2 geu3	100
+虾格儿	ha2 gak2 r	90
+扁笸	ben3 lap1	90
+䉂公	lui3 gung1	90
+痴筒	ci1 tung2	100
+树槌	su4 cui2	100
+打夯	da3 hang1	100
+斧头	bu3 teu2	100
+手斧儿	siu3 bun3 r	100
+潜锹	ciam2 ciau1	100
+锯铗	gi4 giap2	90
+钻儿	zon4 r	100
+顶指儿	din3 zin3 r	100
+锯桃	gi4 tau2	100
+批摥	pai1 tong4	90
+木马	muk1 ma1	100
+墨斗	met2 deu3	100
+墨斗线	met2 deu3 then4	100
+捼刀石	no2 dau1 sak2	90
+铁锤	tet1 cui2	100
+铁砧	tet1 zen1	100
+铁钳	tet1 kiam2	100
+老虎钳	lau3 fu3 kiam2	100
+火钳	fo3 kiam2	100
+蛇挟	sa2 giap2	90
+风箱	fung1 thiong1	100
+铁线	tet1 then4	100
+铁链	tet1 len4	100
+锁链	tho3 len4	100
+树板	su4 ban3	100
+木屑	muk1 thet1	100
+树糠	su4 hong1	100
+刨花	pau2 fa1	100
+竹糠	zuk1 hong1	100
+榫头	thun3 teu2	100
+楔儿	then3 r	90
+机器	gi1 si4	100
+谷仓	guk1 cong1	100
+竹磨	zuk1 mo4	100
+钉磨	dang1 mo4	100
+磨盘	mo4 pan2	100
+磨顶	mo4 dang3	100
+磨窿	mo4 lung1	100
+磨手	mo4 siu3	100
+磨耳	mo4 nzi3	100
+磨槽	mo4 cau2	100
+磨底	mo4 dai3	100
+磨钩	mo4 geu1	100
+磨心	mo4 thim1	100
+石磨口	sak2 mo4 heu3	100
+㧡担	kai1 dam1	100
+耘田棍	jun2 ten2 gun4	100
+刮麻凳	gat1 ma2 den4	100
+草钩	cau3 geu1	100
+打谷机	da3 guk1 gi1	100
+禾杠	vo2 gong4	100
+攞筢	la3 pa2	90
+草带	cau3 dai4	100
+钩镰	geu1 liam2	100
+铜仙	tung2 then1	100
+工钱	gung1 cen2	100
+工分	gung1 fun1	100
+工资	gung1 zw1	100
+先礼	then1 li1	100
+价钱	ga4 cen2	100
+银行	nzun2 hong2	100
+利息	li4 thit1	100
+铅笔	jen2 bit1	100
+水笔	sui3 bit1	100
+墨水	met2 sui3	100
+墨盘	met2 pan2	100
+浆糊	ziong1 fu2	100
+图画	tu2 fa4	100
+对子	dui4 zw3	100
+通书	tung1 su1	100
+电话	ten4 va4	100
+算盘	thon4 pan2	100
+印儿	jang4 r	100
+山歌	than1 go1	100
+民歌	min2 go1	100
+情歌	cin2 go1	100
+跳舞	tiau4 vu3	100
+电影	ten4 jang3	100
+古儿	gun3 r	100
+牌儿	peng1 r	90
+厌盐逸	jam4 jam2 jat1	100
+内盐逸	nui4 jam2 jat1	100
+纸鹞	zi3 jau4	100
+时辰钟	si2 sin2 zung1	100
+铃儿	lang2 r	100
+喇叭	la1 ba1	100
+口琴	heu3 kim2	100
+蚕钗	cam2 ce1	90
+铜鼓	tung2 gu3	100
+鼓棍	gu3 gun4	100
+二胡	nzi4 fu2	100
+二弦	nzi4 sen2	100
+横箫	vang2 thiau1	100
+鸡儿	gai1 r	100
+世界	si4 gai4	100
+国家	get1 ga1	100
+中国	zung1 get1	100
+自治区	cw4 ci4 ki1	100
+村寨	cun1 cai4	100
+首都	siu3 du1	100
+北京	bet1 gin1	100
+民族	min2 cuk2	100
+汉族	hon4 cuk2	100
+壮族	zong4 cuk2	100
+布依族	bu4 ji1 cuk2	100
+侗族	tung2 cuk2	100
+水族	sui3 cuk2	100
+仫佬族	mu1 lau3 cuk2	100
+毛难族	mau1 nan2 cuk2	100
+傣族	dai3 cuk2	100
+黎族	lai2 cuk2	100
+苗族	miau2 cuk2	100
+瑶族	jau2 cuk2	100
+仡佬族	hat1 lau3 cuk2	100
+京族	gin1 cuk2	100
+仙人	then1 nzin2	100
+土地公	tu3 ti4 gung1	100
+社头伯公	sa1 teu2 bak1 gung1	100
+妖怪	jau1 gai4	100
+魂魄	fun2 pak1	100
+菩萨	po2 that1	100
+观音	gon1 jim1	100
+庙屋	miau4 quk1	100
+石碑	sak2 bi1	100
+咒语	ziu4 ni1	100
+鸡钱	gai1 cen2	100
+香炉钵	song1 lu2 bat1	100
+纸炮	zi3 pau4	100
+风俗	fung1 cuk2	100
+生日	thang1 nzit1	100
+八字	bat1 thw4	100
+拣日子	gan3 nzit1 zw3	100
+看日子	kon4 nzit1 zw3	100
+看人	kon4 nzin2	100
+年纪	nzen2 gi3	100
+聘金	pin3 gim1	100
+去礼	si4 li1	100
+下羹水	ha4 gang1 sui3	100
+酒期	ziu3 ki2	100
+喜酒	si3 ziu3	100
+嫁妆	ga4 zong1	100
+花轿	fa1 kiau4	100
+交杯酒	gau1 bui1 ziu3	100
+带有身嘅奔娘嫲	dai4 jiu1 sin1 ge3 bun1 nzong2 ma2	100
+拜三朝	bai4 tham1 zau1	100
+碓岁	doi4 thoi4	100
+办十二朝	pan4 sip2 nzi4 zau1	100
+头胎	teu2 toi1	100
+佛堂	fut2 tong2	100
+金元宝	gim1 jen2 bau3	100
+冥币	men2 bi4	100
+阴币	jim1 bi4	100
+宝儿	bau3 r	100
+老天爷	lau3 ten1 ja2	100
+灶姆儿	zau4 meng2 r	90
+土地庙	tu3 ti4 miau4	100
+关帝庙	gan1 di4 miau4	100
+城隍庙	sang2 vong2 miau4	100
+纸宝蜡烛香	zi3 bau3 lap2 zuk1 song1	100
+烧香	sau1 song1	100
+求签	kiu2 ciam1	100
+做法事	zo4 fat1 thw4	100
+看风水	kon4 fung1 sui3	100
+祈福	si3 fuk1	100
+祈福	ki2 fuk1	100
+还福	van2 fuk1	100
+跨火钵	kia2 fo3 bat1	90
+陪房妹儿	pui2 fong2 moi4 r	100
+送嫁娘	thung4 ga4 nzong2	100
+电猪石	ten4 zu1 sak2	100
+发冷	bot1 lang1	100
+发痰火	bot1 tam2 fo3	100
+屙痢肚	qo1 li4 du3	100
+屙飙	qo1 biau1	100
+胃痛	vui4 tung4	100
+发瘟	bot1 vun1	100
+天花	ten1 fa1	100
+出麻	cut1 ma2	100
+水痘	sui3 teu4	100
+黄瘼	vong2 meu1	90
+发水肿	bot1 sui3 zung3	100
+流产	liu2 than3	100
+出痧	cut1 tha1	100
+发麻疯	bot1 ma2 fung1	100
+发酒疯	bot1 ziu3 fung1	100
+发羊癫	bot1 jong2 den1	100
+疳积	gam1 zit1	100
+发鸡盲	bot1 gai1 mang2	100
+发抽筋	bot1 ciu1 gin1	100
+伤口	song1 heu3	100
+烂疤	lan4 ba1	100
+结厣	get1 jam3	100
+发财	bot1 coi2	100
+贡脓	gung4 nung2	100
+发癣	bot1 then3	100
+萝卜脚	lo2 pet2 giok1	100
+萝卜手	lo2 pet2 siu3	100
+发瘌痢	bot1 lat1 li2	100
+鸡屎堆	gai1 si3 doi1	100
+热痱	nzet2 mui4	100
+发癞渣	bot1 lai4 za1	100
+老鼠疠	lau3 cu3 lak2	100
+鱼鳞痣	ngh2 lin1 zi4	100
+鸡眼	gai1 ngan3	100
+璞磟	buk2 luk2	90
+怒肉	nu4 nzuk1	100
+发青更	bot1 ciang1 gang4	100
+龅牙	pau4 nga2	100
+罯血	qam3 set1	90
+药膏	jok2 gau1	100
+药房	jok2 fong2	100
+医院	ji1 jen4	100
+留医	liu2 ji1	100
+打脉	da3 mak1	100
+药单	jok1 dan1	100
+执药	zap2 jok2	100
+捡药	giam3 jok2	100
+药引	jok2 jin3	100
+药煲	jok2 bau1	100
+煲药	bau1 jok2	100
+药片	jok2 pen3	100
+药粉	jok2 fun3	100
+吊针	diau4 zim1	100
+打针	da3 zim1	100
+打干针	da3 gon1 zim1	100
+角风	gok1 fung1	100
+刮痧	gat1 tha1	100
+中暑	zung4 cu3	100
+上火	song1 fo3	100
+腰骨痛	jau1 gut1 tung4	100
+腰骨胀	jau1 gut1 zong4	100
+晕车	fun2 ca1	100
+晕船	fun2 son2	100
+肝炎	gon1 jam2	100
+肺炎	pui4 jam2	100
+阑尾炎	lam4 mui1 jam2	100
+发痨瘦	bot1 lau2 theu4	100
+出血	cut1 set1	100
+红肿	fung2 zung3	100
+散胆黄	than4 dam3 vong2	100
+腮腺炎	thoi1 then4 jam2	100
+脚癣	giok1 then3	100
+肉粒	nzuk1 nap2	100
+单追	dan1 zui1	100
+独眼龙	tuk2 ngan3 lung2	100
+近视眼	kiun4 si4 ngan3	100
+甚视眼	sim4 si4 ngan3	90
+摄舐眼	sap2 se1 ngan3	90
+远视眼	jen3 si4 ngan3	100
+老花眼	lau3 fa1 ngan3	100
+笪眼	ca3 ngan3	100
+打雕眼	da3 diau1 ngan3	100
+中风	zung1 fung1	100
+痀腰	keu1 jau1	90
+食物	sit2 vut2	100
+璞米	pok1 mi3	90
+熟米	suk2 mi3	100
+沾米	zam1 mi3	100
+糯米	no4 mi3	100
+糯米饭	no4 mi3 fan4	100
+米粉	mi3 fun3	100
+饭汤	fan4 tong1	100
+饭𤊶	fan4 lat1	100
+食昼	sit2 ziu4	100
+食朝	sit2 zau1	100
+食夜	sit2 ja4	100
+面粉	men4 fun3	100
+面条	men4 tiau2	100
+粉碎	fun3 thui4	100
+油餈	jiu2 ci2	100
+米粽	mi3 zung4	100
+灰水粽	foi1 sui3 zung4	100
+饼儿	biang3 r	100
+水圆粄儿	sui3 jen2 ban3 r	100
+鸡头粄	gai1 teu2 ban3	100
+糖完	tong2 van2	100
+米花	mi3 fa1	100
+酸菜	thon1 coi4	100
+包粟羹	bau1 thuk1 gang1	100
+牛肉	nziu2 nzuk1	100
+牛腩	nziu2 nam2	100
+猪肉	zu1 nzuk1	100
+腊肉	lap2 nzuk1	100
+肥肉	pui2 nzuk1	100
+瘦肉	theu4 nzuk1	100
+冻肉	dung4 nzuk1	100
+植物油	cit2 vut2 jiu2	100
+豆油	teu4 jiu2	100
+车油	ca2 jiu2	100
+菜油	coi4 jiu2	100
+牛油	nziu2 jiu2	100
+羊油	jong2 jiu2	100
+猪油	zu1 jiu2	100
+网油	mong3 jiu2	100
+猪板油	zu1 ban3 jiu2	100
+油渣	jiu2 za1	100
+晒油	thai4 jiu2	100
+酸醋	thon1 thw4	100
+烧酒	sau1 ziu3	100
+甜酒	tiam2 ziu3	100
+酒饼	ziu3 biang3	100
+酒糟	ziu3 zau1	100
+白糖	pak2 tong2	100
+黄糖	vong2 tong2	100
+红糖	fung2 tong2	100
+冰糖	ben1 tong2	100
+蜜糖	met2 tong2	100
+豆腐	teu4 fu4	100
+豆腐渣	teu4 fu4 za1	100
+豆豉	teu4 si4	100
+春白	cun1 pak2	100
+春黄	cun1 vong2	100
+春壳	cun1 hok1	100
+茶叶	ca2 jap2	100
+烟仔儿	jen1 zai3 r	100
+烟丝	jen1 thi1	100
+沸水	bui4 sui3	100
+细糠	the4 hong1	100
+幼糠	jiu4 hong1	100
+二糠	nzi4 hong1	100
+糠头	hong1 teu2	100
+饲料	cw2 liau4	100
+剩饭	jin4 fan4	100
+旧饭	kiu4 fan4	100
+燶饭	nung1 fan4	100
+臭燶饭	ciu4 nung1 fan4	100
+臭馊	ciu4 theu1	100
+白粥	pak2 zuk1	100
+肉粥	nzuk1 zuk1	100
+凉粽	liong2 zung4	100
+年糕	nzen2 gau1	100
+发粄	fat1 ban3	100
+马蹄糕	ma1 tai2 gau1	100
+芋头糕	vu4 teu2 gau1	100
+手隔糕	siu3 gak1 gau1	100
+油条	jiu2 tiau2	100
+烧饼	sau1 biang3	100
+咸卷	ham2 gen3	100
+云吞	jun2 tun1	100
+蛋糕	tan4 gau1	100
+月饼	nzet2 biang3	100
+饼干	biang3 gon1	100
+福寿饼	fuk1 siu4 biang3	100
+肉片	nzuk1 pen3	100
+肉丝	nzuk1 thi1	100
+肉碎	nzuk1 thui4	100
+肉丸	nzuk1 jen2	100
+肉蛋	nzuk1 tan4	100
+猪脚	zu1 giok1	100
+前脚	cen2 giok1	100
+后脚	heu4 giok1	100
+猪蹀儿	zu1 diap1 r	90
+后腿肉	heu4 tui3 nzuk1	100
+隔山肉	gak1 than1 nzuk1	100
+五花肉	ngh3 fa1 nzuk1	100
+软腰肉	nzon1 jau1 nzuk1	100
+牛脷	nziu2 li4	100
+猪脷	zu1 li4	100
+肚货	du3 fo4	100
+下水	ha4 sui3	100
+牛下水	nziu2 ha4 sui3	100
+猪下水	zu1 ha4 sui3	100
+猪湿	zu1 sip1	100
+猪腰	zu1 jau1	100
+猪大肠	zu1 tai4 cong2	100
+粉肠	fun3 tong2	100
+猪肚	zu1 du3	100
+大肠	tai4 du3	100
+小肚儿	thiau3 dun3 r	100
+排骨	pai2 gut1	100
+猪尾	zu1 mui1	100
+牛肚	nziu2 du3	100
+牛湿	nziu2 sip1	100
+鸡下水	gai1 ha4 sui3	100
+鸡湿	gai1 sip1	100
+鸭湿	qap1 sip1	100
+鸡忘记	gai1 mong4 gi4	100
+鸡髀	gai1 bi3	100
+鸡脚	gai1 giok1	100
+鸡屎窟	gai1 si3 fut1	100
+鸡尾椎	gai1 mui1 zui1	100
+鸡颈	gai1 giang3	100
+白斩鸡	pak2 zam3 gai1	100
+盐焗鸡	jam2 kiuk2 gai1	100
+白斩鸭	pak2 zam3 qap1	100
+柠檬鸭	nen2 mung2 qap1	100
+烧鸭	sau1 qap1	100
+烧鹅	sau1 ngo2	100
+烧猪	sau1 zu1	100
+叉烧	ca1 sau1	100
+扣肉	keu4 nzuk1	100
+红烧肉	fung2 sau1 nzuk1	100
+红肉	fung2 nzuk1	100
+肉饼	nzuk1 biang3	100
+鱼脑	ngh2 nau3	100
+鱼头	ngh2 teu2	100
+鱼腩	ngh2 nam2	100
+鱼肉	ngh2 nzuk1	100
+鱼丸	ngh2 jen2	100
+鱼肚	ngh2 du3	100
+猪红	zu1 fung2	100
+牛红	nziu2 fung2	100
+鸡红	gai1 fung2	100
+鸭红	qap1 fung2	100
+荷包蛋	ho2 bau1 tan4	100
+蛋羹	tan4 gang1	100
+咸鸡春	ham2 gai1 cun1	100
+咸鸭春	ham2 qap1 cun1	100
+香肠	song1 cong2	100
+腊鸭	lap2 qap1	100
+腊肠	lap2 cong2	100
+咸鱼	ham2 ngh2	100
+火腿	fo3 tui3	100
+素菜	thw4 coi4	100
+肉菜	nzuk1 coi4	100
+咸菜	ham2 coi4	100
+头菜	teu2 coi4	100
+酸笋	thon1 thun3	100
+榨菜	za4 coi4	100
+豆腐皮	teu4 fu4 pi2	100
+腐竹	fu4 zuk1	100
+豆腐饼	teu4 fu4 biang3	100
+豆浆	teu4 ziong1	100
+粉丝	fun3 thi1	100
+凉粉	liong2 fun3	100
+凉粉草	liong2 fun3 cau3	100
+白木耳	pak2 muk1 nzi3	100
+海带	hoi3 dai4	100
+鸡油	gai1 jiu2	100
+地豆油	ti4 teu4 jiu2	100
+芝麻油	zi1 ma2 jiu2	100
+料酒	liau4 ziu3	100
+葡萄酒	pu2 tau2 ziu3	100
+米酒	mi3 ziu3	100
+烟叶	jen1 jap2	100
+烟骨	jen1 gut1	100
+火鸡	fo3 gai1	100
+火鸡儿	fo3 gai1 r	100
+烟灰	jen1 foi1	100
+烟纸	jen1 zi3	100
+青菜味	ciang1 coi4 mui4	100
+肉汤	nzuk1 tong1	100
+肚胈鳃	du3 pat2 thai2	90
+颜色	ngan2 thet1	100
+花纹	fa1 vun2	100
+记号	gi4 hau4	100
+点儿	diam3 r	100
+垃圾	lap1 thap1	100
+爆罅	bau4 la4	100
+脚印	giok1 jang4	100
+揞紧耳公讲	qem1 gin3 nzi3 gung1 gong3	100
+声音	sang1 jim1	100
+应声	jin4 sang1	100
+发梦	bot1 mung4	100
+讲梦话	gong3 mung4 va4	100
+嘒嘒	fe2 fe4	90
+东西	dung1 thi1	100
+手艺	siu3 nzi4	100
+工夫	gung1 fu1	100
+工作	gung1 zok1	100
+坏事	fai4 thw4	100
+道理	tau4 li1	100
+理由	li1 jiu2	100
+脾气	pi2 si4	100
+惯势	gan4 se4	90
+记性	gi4 thin4	100
+总路线	zung3 lu4 then4	100
+人民公社	nzin2 min2 gung1 sa1	100
+共产党	kiung4 than3 dong3	100
+共产主义	kiung4 than3 zu3 nzi4	100
+社会主义	sa1 fui4 zu3 nzi4	100
+资本主义	zw1 bun3 zu3 nzi4	100
+工人阶级	gung1 nzin2 gai1 kip1	100
+共青团	kiung4 ciang1 ton2	100
+政治	zin4 ci4	100
+经济	gin1 zi4	100
+文化	vun2 fa4	100
+教育	gau4 juk1	100
+卫生	vui3 thang1	100
+政府	zin4 fu3	100
+革命	gak1 min4	100
+运动	jun4 tung4	100
+政策	zin4 cak1	100
+民主	min2 zu3	100
+自由	cw4 jiu2	100
+和平	fo2 pin2	100
+平等	pin2 den3	100
+企业	ki1 nzap2	100
+工业	gung1 nzap2	100
+工厂	gung1 cong3	100
+技术	ki2 sut2	100
+利益	li4 jit1	100
+整风	zin3 fung1	100
+态度	tai4 tu4	100
+经验	gin1 nzam4	100
+计划	ge4 vak2	100
+意见	ji4 gen4	100
+困难	kun4 nan2	100
+错误	cok1 mu4	100
+缺点	ket1 diam3	100
+优点	jiu2 diam3	100
+任务	nzim4 mu4	100
+办法	pan4 fat1	100
+证据	zin4 ki3	100
+报告	bau4 gau4	100
+觉悟	gok1 mu4	100
+思想	thw1 thiong3	100
+成分	sin2 fun4	100
+国庆节	get1 kin4 zet1	100
+儿童节	ji2 tung2 zet1	100
+元旦	jen2 dan4	100
+立场	lip2 cong2	100
+问题	mun4 ti2	100
+成绩	sin2 zit1	100
+水利	sui3 li4	100
+试验田	si4 nzam4 ten2	100
+托儿所	tok1 ji2 tho3	100
+科学	ko1 hok2	100
+卫星	vui3 thin1	100
+火箭	fo3 zen4	100
+甲伙	gap1 fo3	100
+招牌	zau1 pai2	100
+广告	gong3 gau4	100
+铺面	pu4 men4	100
+摆摊	bai3 tan1	100
+大排档	tai4 pai2 dong4	100
+布店	bu4 diam4	100
+丝绸店	thi1 ciu2 diam4	100
+百货	bak1 fo4	100
+杂货店	cap2 fo4 diam4	100
+日杂店	nzit1 cap2 diam4	100
+粮店	liong2 diam4	100
+米店	mi3 diam4	100
+缸瓦铺	gong1 nga3 pu4	100
+书店	su1 diam4	100
+理发店	li1 fat1 diam4	100
+猪肉摊	zu1 nzuk1 tan1	100
+油坊	jiu2 fong2	100
+开业	hoi1 nzap2	100
+停业	tin2 nzap2	100
+搕斗	kep1 deu3	90
+开价	hoi1 ga4	100
+还价	van2 ga4	100
+讲价	gong3 ga4	100
+分钱	bun1 cen2	100
+找散纸	zau3 than3 zi3	100
+好生意	hau3 thang1 ji4	100
+好先礼	hau3 then1 li1	100
+冇有生意	mau2 jiu1 thang1 ji4	100
+得转本	det1 zon3 bun3	100
+亏本	kui1 bun3	100
+舌本	set2 bun3	100
+定钱	tin4 cen2	100
+做得过	zo4 det1 go4	100
+大爽	tai4 thong3	100
+开销	hoi1 thiau1	100
+收帐	siu1 zong4	100
+出帐	cut1 zong4	100
+欠帐	kiam4 zai4	100
+赖帐	lai4 zong4	100
+烂帐	lan4 zong4	100
+发票	fat1 piau4	100
+收据	siu1 ki3	100
+存款	cun2 kan3	100
+大张纸	tai4 zong1 zi3	100
+散纸	than3 zi3	100
+一分纸	jit1 fun1 zi3	100
+一角纸	jit1 gok1 zi3	100
+一蚊纸	jit1 mun1 zi3	100
+十蚊纸	sip2 mun1 zi3	100
+百蚊纸	bak1 mun1 zi3	100
+天平	ten1 piang2	100
+磅秤	bong3 cin4	100
+秤盘索	cin4 pan2 thok1	100
+头纽	teu2 neu3	100
+二纽	nzi4 neu3	100
+过秤	go4 cin4	100
+过磅	go4 bong3	100
+秤尾翘	cin4 mui1 get2	90
+秤砣跌	cin4 to2 det1	100
+够秤	geu4 cin4	100
+打斧头	da3 bu3 teu2	100
+去学校	si4 hok2 gau3	100
+放朝	fong4 zau1	100
+放夜	fong4 ja4	100
+偷走	teu1 zeu3	100
+旷课	kong4 ko4	100
+全托	con2 tok1	100
+半托	ban4 tok1	100
+学费	hok2 fui4	100
+暑假	cu3 ga3	100
+寒假	hon2 ga3	100
+上课	song1 ko4	100
+下课	ha1 ko4	100
+讲台	gong3 toi2	100
+黑板	het1 ban3	100
+粉笔	fun3 bit1	100
+黑板擦	het1 ban3 cat1	100
+点名簿	diam3 miang2 pu1	100
+花名册	fa1 miang2 cak1	100
+惯尺	gan4 cak1	100
+书包	su1 bau1	100
+笔记簿	bit1 gi4 pu1	100
+书本	su1 bun3	100
+胶擦	gau1 cat1	100
+笔盒	bit1 hap2	100
+铅笔刀	jen2 bit1 dau1	100
+圆规	jen2 kui1	100
+三角板	tham1 gok1 ban3	100
+作文簿	zok1 vun2 pu1	100
+算术簿	thon4 sut2 pu1	100
+大字本	tai4 thw4 bun3	100
+宣纸	then1 zi3	100
+占水	zam4 sui3	100
+毛笔	mau1 bit1	100
+笔塔	bit1 tap1	100
+笔筒	bit1 tung2	100
+蜡笔	lap2 bit1	100
+读书人	tuk2 su1 nzin2	100
+知书识礼	di1 su1 sit1 li1	100
+识字嘅	sit1 thw4 ge3	100
+冇识字嘅	mau2 sit1 thw4 ge3	100
+读书	tuk2 su1	100
+温习	vun1 thip2	100
+默写	met2 thia3	100
+听写	tang1 thia3	100
+语文	nzi1 vun2	100
+算术	thon4 sut2	100
+生字	thang1 thw4	100
+作文	zok1 vun2	100
+日记	nzit1 gi4	100
+考场	kau3 cong2	100
+考试	kau3 si4	100
+第一名	ti4 jit1 miang2	100
+尾名	mui1 miang2	100
+毕业	bit1 nzap2	100
+肄业	thi4 nzap2	100
+文凭	vun2 pang2	100
+字帖	thw4 tiap1	100
+临帖	lim2 tiap1	100
+写白水字	thia3 pak2 sui3 thw4	100
+漏字	leu4 thw4	100
+草稿	cau3 gau3	100
+打草稿	da3 cau3 gau3	100
+一点	jit1 diam3	100
+一横	jit1 vang2	100
+一竖	jit1 su4	100
+一撇	jit1 pet1	100
+一捺	jit1 nat1	100
+一勾	jit1 geu1	100
+一挑	jit1 tiau1	100
+一划	jit1 vak2	100
+偏旁	pen1 pong2	100
+单人旁	dan1 nzin2 pong2	100
+双人旁	thung1 nzin2 pong2	100
+方框旁	fong1 kang1 pong2	100
+宝盖头	bau3 goi4 teu2	100
+假宝盖	ga3 bau3 goi4	100
+竖心旁	su4 thim1 pong2	100
+硬狗耳	ngang4 geu3 nzi3	100
+狗耳旁	geu3 nzi3 pong2	100
+左狗耳	zo3 geu3 nzi3	100
+右狗耳	jiu4 geu3 nzi3	100
+反文旁	fan3 vun2 pong2	100
+提土旁	ti2 tu3 pong2	100
+竹枝头	zuk1 zi1 teu2	100
+火字旁	fo3 thw4 pong2	100
+四点底	thi4 diam3 dai3	100
+三点水	tham1 diam3 sui3	100
+两点水	liong3 diam3 sui3	100
+病床边	piang4 cong2 ben1	100
+走之底	zeu3 zi1 dai3	100
+扭丝旁	niu3 thi1 pong2	100
+提手旁	ti2 siu3 pong2	100
+草字头	cau3 thw4 teu2	100
+踢鸡毛燕儿	tiak1 gai1 mau1 jen4 r	100
+打石儿	da3 sak2 r	100
+弹榄角核	dek2 lam3 gok1 fut2	90
+打水撇	da3 sui3 pet1	100
+撇水撇	pet1 sui3 pet1	100
+跳飞机	tiau4 fui1 gi1	100
+跳绳	tiau4 sun2	100
+搒掹	bang1 man4	100
+搒缆	bang1 lam4	100
+匽伏儿	biang4 puk2 r	90
+跳双杠	tiau4 thung1 gong4	100
+碾铁圈	len4 tet1 ken1	90
+打胶箭	da3 gau1 zen4	100
+教杰落	gau4 ket2 lok2	100
+挑绳	tiau1 sun2	100
+石头剪刀布	sak2 teu2 zen3 dau1 bu4	100
+不倒翁	but1 dau3 jung1	100
+牌九	pai2 giu3	100
+麻雀	ma2 ziok1	100
+落注	lok2 zu4	100
+烧纸炮	sau1 zi3 pau4	100
+烟花	jen1 fa1	100
+杰炮	ket2 pau4	100
+杰炮儿	ket2 pau4 r	100
+水唧筒	sui3 zet2 tung2	90
+嚗筒儿	bak2 tung2 r	90
+影相	jang3 thiang4	100
+象棋	thiong4 ki2	100
+作棋	zok1 ki2	100
+老师	lau3 thai4	100
+坐上	co1 song1	100
+坐下	co1 ha1	100
+坐出	co1 cut1	100
+梗马脚	kang4 ma1 giok1	90
+立中炮出马	lip2 zung1 pau4 cut1 ma1	100
+壅卒	qung3 zut1	90
+卒过河当车使	zut1 go4 ho2 dong1 gi1 thw3	100
+起士	si3 thw4	100
+落士	lok2 thw4	100
+飞象	fui1 thiong4	100
+落象	lok2 thiong4	100
+将军	ziong1 giun1	100
+和棋	fo2 ki2	100
+围棋	vui2 ki2	100
+乌子	vu1 zw3	100
+白子	pak2 zw3	100
+军棋	giun1 ki2	100
+飞行棋	fui1 hang2 ki2	100
+跳棋	tiau4 ki2	100
+打牌儿	da3 peng1 r	90
+大王	tai4 vong2	100
+细王	the4 vong2	100
+二王	nzi4 vong2	100
+烟儿	jen1 r	100
+嫲儿	man2 r	100
+觅督	met1 duk1	90
+榄角	lam3 gok1	100
+同花顺	tung2 fa1 sun4	100
+打上游	da3 song4 jiu2	100
+打六十	da3 luk1 sip2	100
+打升级	da3 sin1 kip1	100
+打七五	da3 cit1 ngh3	100
+贡牌	gung4 pai2	100
+赔牌	poi2 pai2	100
+打仰铲	da3 ngong1 can3	100
+打水鼓	da3 sui3 gu3	100
+踩水	cai3 sui3	100
+沕水	mi4 sui3	100
+打球	da3 kiu2	100
+打球赛	da3 kiu2 thai4	100
+台球	toi2 kiu2	100
+光拍	gong1 pak1	100
+海棉拍	hoi3 men2 pak1	100
+篮球	lam2 kiu2	100
+排球	pai2 kiu2	100
+足球	zuk1 kiu2	100
+羽毛球	ji1 mau1 kiu2	100
+淘汰	tau2 tai4	100
+打输	da3 su1	100
+跳远	tiau4 jen3	100
+跳高	tiau4 gau1	100
+打太极拳	da3 tai4 kit2 ken2	100
+做气功	zo4 si4 gung1	100
+翻困斗	fan1 kun4 deu3	100
+倒立	dau3 lip2	100
+舞狮子	mu3 thw1 zw3	100
+舞龙	mu3 lung2	100
+踩竹脚	cai3 zuk1 giok1	100
+舞剑	mu3 giam4	100
+扭秧歌	niu3 jong1 go1	100
+打腰鼓	da3 jau1 gu3	100
+说书	sot1 su1	100
+木头戏	muk1 teu2 si4	100
+皮影戏	pi2 jang3 si4	100
+戏剧	si4 git1	100
+京剧	gin1 git1	100
+大戏	tai4 si4	100
+粤曲	jet2 kiuk1	100
+桂剧	gui4 git1	100
+话剧	va4 git1	100
+戏院	si4 jen4	100
+戏台	si4 toi2	100
+演员	jen3 jen2	100
+演员	jin2 jen2	100
+戏班佬	si4 ban1 lau3	100
+花脸	fa1 liam4	100
+小丑	thiau3 ciu3	100
+老生	lau3 thang1	100
+小生	thiau3 thang1	100
+武生	vu1 thang1	100
+刀马旦	dau1 ma1 dan4	100
+老旦	lau3 dan4	100
+青衣	ciang1 ji1	100
+花旦	fa1 dan4	100
+小旦	thiau3 dan4	100
+鬼面壳	gui3 men4 hok1	100
+天朦朦光	ten1 mung1 mung1 gong1	100
+天光	ten1 gong1	100
+落岭	lok2 liang1	100
+夜麻	la2 ma2	90
+暗断	qam4 ton1	100
+天狗食日	ten1 geu3 sit2 nzit1	100
+天狗食月	ten1 geu3 sit2 nzet2	100
+雷劈	lui2 piak1	100
+火蛇眨	fo3 sa2 jap2	100
+落水	lok2 sui3	100
+出大风	cut1 tai4 fung1	100
+浸死	zim4 thi3	100
+搒长	bang1 cong2	100
+爆味	bau4 mui4	100
+爆肩公	bau4 gen1 gung1	100
+铺铺散	pia1 pia1 than3	90
+梗稳	kang4 vun3	90
+絯倒	kai3 dau3	90
+梗倒	kang4 dau3	90
+挭倒	gang4 dau3	90
+浮面	feu2 men4	100
+沉底	cim2 dai3	100
+捩捩转	lit1 lit1 zon3	90
+出烟	cut1 jen1	100
+火烧屋	fo3 sau1 quk1	100
+火烧岭	fo3 sau1 liang1	100
+爆炸	pau4 za4	100
+光头勺	gong1 teu2 sok2	100
+停鲜	tin2 then1	100
+颠倒	diam1 dau4	100
+四边摆	thi4 ben1 bai3	100
+发霉	bot1 moi1	100
+黦绝绝	mut1 cet2 cet2	90
+脱色	tot1 thet1	100
+掌屋	zong3 quk1	100
+拂尾	fit2 mui1	90
+着虫	cok2 cung2	100
+骨哚	gut1 dok2	90
+赞去赞转	zan4 si4 zan4 zon3	100
+喑水	qam4 sui3	100
+暗湴	qam4 pan4	100
+打交	da3 gau1	100
+寸壳	cun4 hok1	100
+寸皮	cun4 pi2	100
+褪皮	tun4 pi2	90
+结网	get1 mong3	100
+结窦	get1 deu4	100
+到草	dau4 cau3	100
+走寥	zeu3 lau4	90
+起生	si3 thang1	100
+菰窦	pu4 deu4	100
+爆芽	bau4 nga2	100
+蜕芽	tun4 nga2	100
+寸芽	cun4 nga2	100
+打花	da3 fa1	100
+成果	sang2 go3	100
+冇係	mau2 he4	100
+冇有	mau2 jiu1	100
+转来	zon3 loi2	100
+转去	zon3 si4	100
+出来	cut1 loi2	100
+出去	cut1 si4	100
+落来	lok2 loi2	100
+落去	lok2 si4	100
+上来	song1 loi2	100
+上去	song1 si4	100
+下来	ha1 loi2	100
+下去	ha1 si4	100
+到下儿	dau4 han4 r	100
+应当	jin1 dong1	100
+应该	jin1 goi1	100
+你来得冇	nzi2 loi2 det1 mau2	100
+记得	gi4 det1	100
+大忘神	tai4 mong4 sin2	100
+心痛	thim1 tung4	100
+高兴	gau1 sin4	100
+欢喜	fon1 si3	100
+合心水	hap2 thim1 sui3	100
+眼热	ngan3 nzet2	100
+舍得	sa3 det1	100
+大舍	tai4 sa3	100
+发恶	bot1 qok1	100
+焗气	guk2 si3	90
+惊跳	giang1 tiau4	100
+怕丑	pa4 ciu3	100
+冇面	mau2 men4	100
+发愁	bot1 theu2	100
+痛苦	tung4 ku3	100
+后悔	heu4 fui3	100
+反鬼	fan3 gui3	100
+灰心	foi1 thim1	100
+留心	liu2 thim1	100
+担心	dam1 thim1	100
+要紧	jau4 gin3	100
+可怜	ko3 len2	100
+可惜	ko3 thit1	100
+心服	thim1 fuk2	100
+佩服	pui4 fuk2	100
+尊敬	zun1 gin4	100
+忍耐	nzun1 nai4	100
+忍受	nzun1 siu4	100
+发病	bot1 piang4	100
+浪倒	long4 dau3	100
+发烧	fat1 sau1	100
+发热	fat1 nzet2	100
+咧㜣	le4 nen4	90
+头那晕	teu2 na2 fun2	90
+冇知人事	mau2 di1 nzin2 thw4	100
+抽筋	ciu1 gin1	100
+发颤风	bot1 tan2 fung1	100
+气紧	si4 gin3	100
+肚胈坏	du3 pat2 fai4	100
+出天花	cut1 ten1 fa1	100
+递倒	ce4 dau3	100
+眼花	ngan3 fa1	100
+受伤	siu4 song1	100
+发癫	bot1 den1	100
+过位	go4 vui4	100
+冇在	mau2 coi1	100
+转老屋	zon3 lau3 quk1	100
+少年亡	sau4 nzen2 mong2	100
+发瘟死	bot1 vun1 thi3	100
+做媒	zo4 moi2	100
+订婚	dang4 fun1	100
+订婚	dang1 fun1	100
+结婚	get1 fun1	100
+招上门	zau1 song1 mun2	100
+上门	song1 mun2	100
+转门	zon3 mun2	100
+带有身	dai4 jiu1 sin1	100
+接生	ziap1 thang1	100
+做月	zo4 nzet2	100
+出月	cut1 nzet2	100
+拱手	gung3 siu3	100
+额头	ngak2 teu2	90
+拜堂	bai4 tong2	100
+算命	thon4 miang4	100
+卜卦	buk1 ga4	100
+保佑	bau3 jiu4	100
+祭祀	zi4 thw4	100
+当天拜	dong1 ten1 bai4	100
+供神	gung4 sin2	100
+掣鬼	cet2 gui3	90
+念经	nzam4 gin1	100
+打醮	da3 ziau4	100
+招魂	zau1 fun2	100
+喃么	nam1 mo1	100
+过节	go4 zet1	100
+抬头	toi2 teu2	100
+仰头	ngong1 teu2	100
+低头	dai1 teu2	100
+点头	diam3 teu2	100
+摇头	jau2 teu2	100
+转头	zon3 teu2	100
+侧头	zet1 teu2	100
+捩面	lit1 men4	90
+扭面	niu3 men4	100
+笑微微	thiau4 ve1 ve1	90
+大笑	tai4 thiau4	100
+叫嘴	giau4 zoi4	100
+搬古儿	ban1 gun3 r	100
+应承	jin1 sin2	100
+吩咐	fun1 fu4	100
+车大炮	ce1 tai4 pau4	90
+车大炮	ca1 tai4 pau4	100
+做佢媒	zo4 gi2 ma3	90
+告状	gau4 cong4	100
+唱歌	cong4 go1	100
+唱山歌	cong4 than1 go1	100
+冇分知	mau2 bun1 di1	100
+叹气	tan4 si4	100
+争交	zang1 gau1	100
+咒骂	ziu4 ma4	100
+敨气	teu3 si4	100
+啜气	nzot2 si4	90
+啜㜣	nzot2 nen4	90
+打洽浪	da3 hap1 long4	100
+喉咙响	heu2 lung2 song3	100
+打翯臭	da3 hat2 ciu4	90
+盪嘴	long1 zoi4	90
+斟嘴	zim1 zoi4	100
+吹嘒嘒	cui1 fe2 fe4	90
+打餩䐨	da3 qet2 duk2	90
+看倒	kon4 dau3	100
+偷看	teu1 kon4	100
+开眼	hoi1 ngan3	100
+核眼	fut2 ngan3	100
+眯眼	mi1 ngan3	100
+眨眼	jap2 ngan3	100
+漏眼泪水	leu4 ngan3 lui4 sui3	100
+瞄准	miau2 zun3	100
+偷听	teu1 tang1	100
+听倒	tang1 dau3	100
+督眼睡	duk1 ngan3 soi4	100
+睡觉	soi4 gau4	100
+翻身	fan1 sin1	100
+睡熟	soi4 suk2	100
+说梦话	gong3 mung4 va4	100
+啮牙	ngat2 nga2	90
+巷身	hong4 sin1	100
+抻腰骨	cun1 jau1 gut1	100
+等便	den3 pen4	100
+底水	dai3 sui3	100
+打棚打类	da3 pang2 da3 lui4	100
+做囥伏	zo4 biang4 puk2	90
+洗身子	the3 sin1 zw3	100
+打拳	da3 ken2	100
+跌倒	det1 dau3	100
+跌交	det1 gau1	100
+赞来赞去	zan4 loi2 zan4 si4	100
+赞地泥	zan4 ti4 nai2	100
+屙尿	qo1 nzau4	100
+屙屎	qo1 si3	100
+兜尿	deu1 nzau4	100
+出汗	cut1 hon4	100
+犁尿	lai2 nzau4	100
+大汗	tai4 hon4	100
+去村	si4 cun1	100
+碰倒	pung4 dau3	100
+见面	gen4 men4	100
+分别	fun1 pet2	100
+跟踪	gen1 zung1	100
+碰倒	pung3 dau3	90
+着鬼迷	cok2 gui3 mui2	90
+转弯	zon3 van1	100
+蓬眯头	pung2 mi1 teu2	100
+盖地头	goi4 ti4 teu2	100
+问食	mun4 sit2	100
+摸暗摸	mia3 qam4 mo1	90
+乱摸	lon4 mia3	90
+僅知摸	gun1 di1 mia3	90
+带头	dai4 teu2	100
+光身	gong1 sin1	100
+打扮	da3 pan4	100
+行近	hang2 kiun1	100
+围近	vui2 kiun1	100
+放哨	fong4 thau4	100
+打仗	da3 zong4	100
+攻打	gung1 da3	100
+守卫	siu3 vui4	100
+打猎	da3 liap2	100
+盆乌灯	pun2 vu1 den1	100
+防火	fong2 fo3	100
+分家	fun1 ga1	100
+隔开	gak1 hoi1	100
+杯紧来	bui1 gin3 loi2	100
+杯做	bui1 zo4	100
+洗身	the3 sin1	100
+留出	liu2 cut1	100
+猜马	cai1 ma1	100
+傍饭	bong3 fan4	100
+过滤	go4 li4	100
+收倒	siu1 dau3	100
+搬头揇颈	ban1 teu2 nam3 giang3	90
+绩麻	ziak1 ma2	90
+挂死	gak1 thi3	100
+放好	fong4 hau3	100
+扣鸡	keu4 gai1	100
+下明床	ha1 min2 cong2	100
+挂眠帐	gak2 min1 zong4	90
+放眠帐	fong4 min1 zong4	90
+折被	zap1 pi1	100
+剪手甲	zen3 siu3 gap1	100
+挖耳公	vet1 nzi3 gung1	100
+熝脚	luk2 giok1	100
+屙屎冇出	qo1 si3 mau2 cut1	100
+捝着灯	dui3 cok2 den1	90
+捝乌灯	dui3 vu1 den1	90
+仰天睡	ngong1 ten1 soi4	100
+打侧睡	da3 zet1 soi4	100
+伏紧睡	puk2 gin3 soi4	90
+座枕	co4 zim3	100
+开夜车	hoi1 ja4 ca1	100
+行亲戚	hang2 cin1 cit1	100
+去墟	si4 si1	100
+搭顺风车	dap1 sun4 fung1 ca1	100
+拉客	lai1 hak1	100
+搭客	dap1 hak1	100
+打枪	da3 ciong1	100
+打电话	da3 ten4 va4	100
+打结	da3 git1	100
+量衫裤	liong2 tham1 fu4	100
+车边	ca1 ben1	100
+滚边	kun3 ben1	100
+安纽扣	qon1 neu3 keu4	100
+开扣眼	hoi1 keu4 ngan3	100
+开纽窿	hoi1 neu3 lung1	100
+锁纽窿	tho3 neu3 lung1	100
+熨衫裤	tong4 tham1 fu4	100
+放火	fong4 fo3	100
+煮饭	zu3 fan4	100
+破开	po4 hoi1	100
+破肚	po4 du3	100
+破开边	po4 hoi1 ben1	100
+煮菜	zu3 coi4	100
+转镬	zon3 vok2	100
+过油镬	go4 jiu2 vok2	100
+炒热	cau3 nzet2	100
+熬汤	ngau2 tong1	100
+淌水	tong1 sui3	100
+冇着鞋	mau2 zok1 hai2	100
+光跉脚	gong1 le1 giok1	90
+结屋	get1 quk1	100
+放石炮	fong4 sak2 pau4	100
+敬水	gin4 sui3	100
+打鞋底	da3 hai2 dai3	100
+绱鞋	song3 hai2	100
+开荒	hoi1 fong1	100
+抁谷	vai4 guk1	90
+间苗	gan4 miau2	100
+补苗	bu3 miau2	100
+搒草	bang1 cau3	100
+耘田	jun2 ten2	100
+除虫	cu2 cung2	100
+落肥	lok2 pui2	100
+增产	zen1 than3	100
+减产	gam3 than3	100
+引火	jin3 fo3	100
+烧火	sau1 fo3	100
+掩火	qep1 fo3	90
+整热	zang3 nzet2	100
+散墟	than4 si1	100
+增加	zen1 ga1	100
+减少	gam3 sau3	100
+介倒	gai4 dau3	100
+涨价	zong3 ga4	100
+巷价	hong4 ga4	100
+跌价	det1 ga4	100
+抵手	dai3 siu3	100
+舌抵	set2 dai3	100
+抵押	dai3 qap1	100
+浪费	long4 fui4	100
+整瘥	zang3 thai1	90
+赌博	du3 bok1	100
+比赛	bi3 thai4	100
+过瘾	go4 jin3	100
+僅知	gun1 di1	90
+出力	cut1 lit2	100
+当家	dong1 ga1	100
+作主	zok1 zu3	100
+併空	bin4 kung1	90
+轮流	lun2 liu2	100
+好得係你	hau3 det1 he4 nzi2	100
+讲好	gong3 hau3	100
+翻面	fan1 men4	100
+死赖	thi3 lai4	100
+冤枉	jen1 vong3	100
+连累	len2 lui4	100
+拼命	pin4 miang4	100
+搏命	bok1 miang4	100
+报仇	bau4 siu2	100
+争抢	zang1 ciong3	100
+霸占	ba4 zam4	100
+犯法	fan4 fat1	100
+犯罪	fan4 cui4	100
+得罪	det1 cui4	100
+认错	nzin4 co4	100
+原告	nzen2 gau4	100
+被告	pi1 gau4	100
+问案	mun4 qon4	100
+过堂	go4 tong2	100
+家务事	ga1 mu4 thw4	100
+冇服	mau2 fuk2	100
+青天老爷	ciang1 ten1 lau3 ja2	100
+行贿	hang2 kui4	100
+受贿	siu4 kui4	100
+罚款	fat2 kan3	100
+斩头	zam3 teu2	100
+枪决	ciong1 ket1	100
+枪毙	ciong1 bi4	100
+坐监	co1 gam1	100
+踎监	meu1 gam1	90
+探监	tam4 gam1	100
+按手印	qon4 siu3 jin4	100
+交代	gau1 toi4	100
+坦白	tan3 pak2	100
+应酬	jin4 ciu2	100
+来往	loi2 vong1	100
+还礼	van2 li1	100
+请客	ciang3 hak1	100
+男客	nam2 hak1	100
+女客	ngh3 hak1	100
+人情	nzin2 cin2	100
+陪客	pui2 hak1	100
+摆酒	bai3 ziu3	100
+请帖	ciang3 tiap1	100
+发请贴	fat1 ciang3 tiap1	100
+出菜	cut1 coi4	100
+拉平	lai1 piang2	100
+插嘴	cap1 zoi4	100
+做作	zo4 zok1	100
+摆老脚	bai3 lau3 giok1	100
+装傻	zong1 so2	100
+诈懵	za4 mung3	100
+出洋相	cut1 jong2 thiong4	100
+丑死人	ciu3 thi3 nzin2	100
+捧大脚	bung3 tai4 giok1	100
+过家嫽	go4 ga1 liau4	100
+看得起	kon4 det1 si3	100
+看冇起	kon4 mau2 si3	100
+头搭搭	teu2 dap1 dap1	100
+六六转	luk1 luk1 zon3	100
+眼睛睛	ngan3 zin1 zin1	100
+眼箭箭	ngan3 zen4 zen4	100
+打眼解	da3 ngan3 gai3	100
+怒嘴	nu4 zoi4	100
+嘴长长	zoi4 cong2 cong2	100
+嘴爹爹	zoi4 de1 de1	100
+烂叫	lan4 giau4	100
+讲笑	gong3 thiau4	100
+握手	qak2 siu3	100
+握手	vok1 siu3	100
+摇手	jau2 siu3	100
+拂手	fit2 siu3	90
+放手	fong4 siu3	100
+伸手	cun1 siu3	100
+动手	tung1 siu3	100
+扑手	pok1 siu3	100
+叉紧手	ca1 gin3 siu3	100
+敲紧手	kau1 gin3 siu3	90
+揞紧	qem1 gin3	100
+拗断	qau3 ton1	100
+弯只弯	van1 zak1 van1	100
+䖡蹃动	nzit2 nak2 tung1	90
+䖡惄动	nzit2 nuk2 tung1	90
+动得咁势	tung1 det1 gan3 se4	90
+印厌动	jin4 jam4 tung1	100
+合作	hap2 zok1	100
+齐家落力	ce2 ga1 lok2 lit2	100
+眯眯摸摸	mi1 mi1 mo1 mo1	100
+冇时停	mau2 si2 tin2	100
+跷脚	kiau1 giok1	100
+缩脚	thuk1 giok1	100
+颤脚	tan2 giok1	100
+紧係颤	gin3 he4 tan2	100
+踢脚	tiak1 giok1	100
+嘢嘢曳曳	je2 je2 je4 je4	90
+四边磷	thi4 ben1 lin1	90
+行来行去	hang2 loi2 hang2 si4	100
+嘢势	je2 se2	90
+慢摸	man4 mo1	100
+后退	heu4 tui4	100
+闪闪儿	sam3 sam3 r	100
+行开	hang2 hoi1	100
+走惹嘅	zeu3 nza1 ge3	90
+行近路	hang2 kiun1 lu4	100
+弯腰	van1 jau1	100
+伸腰	cun1 jau1	100
+拱屎窟	gung3 si3 fut1	100
+捶背	cui2 boi4	100
+欶鼻膿	sot1 pi4 nung2	90
+打翯丑	da3 hat2 ciu3	90
+层巷身	cen2 hong4 sin1	100
+紧係惗倒	gin3 he4 nem3 dau3	100
+放心	fong4 thim1	100
+好望	hau3 mong4	100
+指望	zi3 mong4	100
+难得	nan2 det1	100
+嫌之嫌北	sam2 zi1 sam2 bet1	100
+记紧	gi4 gin3	100
+忘记开了	mong4 gi4 hoi1 qe2	100
+惗倒了	nem3 dau3 qe2	100
+看小	kon4 thiau3	100
+看好	kon4 hau3	100
+偏心	pen1 thim1	100
+怄气	qeu4 si4	100
+伤神	song1 sin2	100
+焗气	guk2 si4	90
+做功德	zo4 gung1 det1	100
+番生	fan1 thang1	100
+炒旧饭	cau3 kiu4 fan4	100
+解放	gai3 fong4	100
+土改	tu3 goi3	100
+领导	liang1 tau3	100
+挂帅	ga4 thai4	100
+动员	tung4 jen2	100
+宣传	then1 con2	100
+号召	hau4 cau1	100
+团结	ton2 get1	100
+互助	fu1 cw4	100
+斗争	deu4 zang1	100
+胜利	sin4 li4	100
+失败	sit1 pai4	100
+开始	hoi1 si3	100
+发展	fat1 zen3	100
+提高	ti2 gau1	100
+生产	thang1 than3	100
+管理	gon3 li1	100
+节约	zet1 jok1	100
+跃进	jok1 zin4	100
+建设	gen4 set1	100
+开会	hoi1 fui4	100
+讨论	tau3 lun4	100
+检查	giam3 ca2	100
+表扬	biau3 jong2	100
+批评	pi1 pin2	100
+检讨	giam3 tau3	100
+选举	then3 gi3	100
+拥护	jung3 fu4	100
+保卫	bau3 vui3	100
+保护	bau3 fu4	100
+反对	fan3 dui4	100
+破坏	po4 fai4	100
+侵略	cim1 liok2	100
+消灭	thiau1 met2	100
+压迫	qat1 bit1	100
+剥削	bok1 thiok1	100
+放假	fong4 ga3	100
+下放	ha4 fong4	100
+培养	pui2 jong1	100
+招待	zau1 toi4	100
+劳动	lau2 tung4	100
+锻炼	ton4 len4	100
+保证	bau3 zin4	100
+镜儿	giang4 r	100
+新鲜	thin1 then1	100
+鲜美	then1 mui1	100
+臭尿熏	ciu4 nzau4 hen1	90
+弯弯曲曲嘅	van1 van1 kiuk1 kiuk1 ge3	100
+四方	thi4 fong1	100
+鸡窦窝	gai1 deu4 vo1	100
+一窝一窟	jit1 vo1 jit1 fut1	100
+滑儿	vat2 r	100
+拈倒	diam1 dau3	90
+精实	zin1 gak2	90
+零利	lang2 li4	100
+潮湿	cau2 sip1	100
+好多	hau3 do1	100
+不啲多	but1 dit2 do1	100
+真架多	zin1 ga4 do1	100
+冇得闲	mau2 det1 han2	100
+得闲	det1 han2	100
+暖暖	non1 non1	100
+颈渴	giang3 hot1	100
+眼睡	ngan3 soi4	100
+想呕	thiong3 qeu3	100
+打肝跃	da3 gon1 jok1	100
+舒服	su1 fuk2	100
+焗气	kuk2 si4	100
+大听	tai4 tang4	100
+跛脚	bai1 giok1	90
+生人	thang1 nzin2	100
+生公饭	thang1 gung1 fan4	100
+确实	kok1 sit2	100
+便宜	pen2 nzi2	100
+本地	bun3 ti4	100
+啱身	ngam1 sin1	100
+合着	hap2 zok1	100
+僸使	kin1 thw3	90
+恁久	nen1 giu3	90
+紧急	gin3 gip1	100
+平安	pin2 qon1	100
+太平	tai4 pin2	100
+方便	fong1 pen4	100
+费力	fui4 lit2	100
+妥当	to3 dong4	100
+出奇	cut1 ki2	100
+容易	jung2 ji4	100
+麻烦	ma2 fan2	100
+塔谷	tap1 guk1	100
+空手	kung1 siu3	100
+空心	kung1 thim1	100
+某心	meu1 thim1	100
+乱东东	lon4 dung1 dung1	100
+整齐	zin3 ce2	100
+权形	ken2 sin2	100
+难看	nan2 kon4	100
+细儿	theng4 r	100
+娇痴痴	giau1 ci1 ci1	100
+听讲	tang1 gong3	100
+落力	lok2 lit2	100
+只管	zi3 gon3	100
+𢫦手	kai1 siu3	100
+聪明	cung1 min2	100
+直爽	cit2 thong3	100
+老实	lau3 sit2	100
+驯善	sun2 sen1	100
+客气	hak1 si4	100
+做生	zo4 thang1	100
+孤丝	gu1 thi1	100
+顽皮	ngan2 pi2	100
+调皮	tiau2 pi2	100
+糊涂	fu2 tu2	100
+沾煎	zam1 zen1	100
+婗婗岩岩	nge1 nge1 ngam2 ngam2	90
+多嘴	do1 zoi4	100
+冇做声	mau2 zo4 sang1	100
+交间	gau1 gan1	100
+巧喜	kiau3 si3	90
+慊喜	kiap1 si3	90
+骄傲	giau1 ngau4	100
+大胆	tai4 dam3	100
+小心	thiau3 thim1	100
+粗心	cw1 thim1	100
+业腻	nzap2 nze1	90
+贪心	tam1 thim1	100
+死食	thi3 sit2	100
+贪食	tam1 sit2	100
+棒颈	bang4 giang3	90
+野蛮	ja1 man2	100
+同佢好	tung2 gi2 hau3	100
+公平	gung1 pin2	100
+丰收	fung1 siu1	100
+光彩	gong1 cai3	100
+光明	gong1 min2	100
+光荣	gong1 jung2	100
+伟大	vui3 tai4	100
+正确	zin4 kok1	100
+幸福	hen4 fuk1	100
+积极	zit1 kip2	100
+先进	then1 zin4	100
+落后	lok2 heu4	100
+反动	fan3 tung4	100
+勇敢	jung3 gam3	100
+万岁	van4 thoi4	100
+冇蓬	mau2 pung1	90
+软烂	nzon1 lan4	100
+闹热	nau4 nzet2	100
+顶得	din3 det1	100
+底得	dai3 det1	100
+烂洒洒	lan4 tha4 tha4	90
+拔烂	bat2 lan4	90
+朱红	zu1 fung2	100
+粉红	fun3 fung2	100
+深红	cim1 fung2	100
+玫瑰红	moi2 gui4 fung2	100
+淡红	tam1 fung2	100
+淡蓝	tam1 lam2	100
+深蓝	cim1 lam2	100
+天蓝	ten1 lam2	100
+深绿	cim1 luk2	100
+草绿	cau3 luk2	100
+淡绿	tam1 luk2	100
+灰白	foi1 pak2	100
+死鱼白	thi3 ngh2 pak2	100
+白雪雪	pak2 thut2 thut2	90
+漂白	piau4 pak2	100
+灰色	foi1 thet1	100
+肉色	nzuk1 thet1	100
+棕色	zung1 thet1	100
+朦邪邪	mung2 thia2 thia2	90
+伤脑	song1 nau3	100
+纸纸管管	zi3 zi3 gon3 gon3	100
+胆定	dam3 tin4	100
+肉毛姑巷	nzuk1 mau1 gu1 hong4	100
+心肝反	thim1 gon1 fan3	100
+呆板	ngoi2 ban3	100
+开朗	hoi1 long3	100
+痴痴啐啐	ci1 ci1 cut2 cut2	90
+多话	do1 va4	100
+好逞	hau3 sin3	90
+难教	nan2 gau1	100
+恶教	qok1 gau1	100
+怄斗	qeu4 deu4	100
+突出	tut1 cut1	100
+随便	cui2 pen4	100
+随随便便	cui2 cui2 pen4 pen4	100
+阴功	jim1 gung1	100
+猛劥	mang1 kang1	90
+真架得	zin1 ga4 det1	100
+冇得	mau2 det1	100
+好食	hau3 sit2	100
+有分寸	jiu1 fun1 cun4	100
+发狂	bot1 kong2	100
+合适	hap2 sit1	100
+啱着	ngam1 zok1	100
+恁逞	nen1 sin3	90
+咁逞	gan3 sin3	90
+顶瘾	din3 jin3	100
+好嫽	hau3 liau4	100
+好搞	hau3 gau3	100
+啱适	ngam1 sit1	100
+软痛	nzon1 tung4	100
+砑䠽	nga4 hoi2	90
+不啲䠽	but1 dit2 hoi2	90
+温温屈屈痛	vun1 vun1 vut1 vut1 tung4	100
+辣痛	lat2 tung4	100
+涉舐眼	sap2 se1 ngan3	100
+董有咁狼	dung3 jiu1 gan3 long2	100
+冇比得来	mau2 bi3 det1 loi2	100
+十二	sip2 nzi4	100
+十三	sip2 tham1	100
+十四	sip2 thi4	100
+十七	sip2 cit1	100
+十八	sip2 bat1	100
+十九	sip2 giu3	100
+二十	nzi4 sip2	100
+廿一	nzip2 jit1	100
+廿五	nzip2 ngh3	100
+卅一	tha1 jit1	100
+五十	ngh3 sip2	100
+六十	luk1 sip2	100
+八十	bat1 sip2	100
+第一	ti4 jit1	100
+第二	ti4 nzi4	100
+第五	ti4 ngh3	100
+第八	ti4 bat1	100
+至尾	zi4 mui1	100
+半年	ban4 nzen2	100
+半日	ban4 nzit1	100
+半朝	ban4 zau1	100
+半斤	ban4 gin1	100
+半桶	ban4 tung3	100
+啲儿	dit2 r	100
+恁多	nen1 do1	90
+紧多	gin3 do1	100
+大边	tai4 ben1	100
+一方长	jit1 pang1 cong2	90
+一𨂾长	jit1 nam4 cong2	90
+堀儿	kut2 r	90
+阵儿	than4 r	90
+路儿	lun4 r	100
+枕儿	zim3 r	100
+撮儿	dap2 r	90
+只钟	zak1 zung1	100
+下儿	han4 r	100
+𠊎人	ngai2 r	100
+尔人	nzan1 r	90
+佢人	gian1 r	90
+子家	zw3 ga1	100
+鱼家	ngh2 ga1	100
+人家	nzin2 ga1	100
+大家	tai4 ga1	100
+𠊎人两只人	ngai2 r liong3 zak1 nzin2	100
+尔人两只人	nzan1 r liong3 zak1 nzin2	90
+佢人两只人	gian1 r liong3 zak1 nzin2	90
+一只	jit1 zak1	100
+趟只	tang4 zak1	100
+咁让	gan3 nzong4	100
+一趟	jit1 tang4	100
+一啲	jit1 dit2	100
+介只	gai4 zak1	100
+介趟	gai4 tang4	100
+介窿	gai4 lung1	100
+介啲	gai4 dit2	100
+耐日	nai4 nzit1	100
+耐人	nai4 nzin2	100
+难人	nan2 nzin2	100
+那人	na2 nzin2	90
+娜人	na4 nzin2	100
+木该	muk1 gai2	90
+做木该	zo4 muk1 gai2	90
+做儿该	zo4 r gai2	90
+耐样	nai4 jong4	100
+酿边样	nzong4 ben1 jong4	100
+真架	zin1 ga4	100
+几多	gi3 do1	100
+耐只	nai4 zak1	100
+耐趟	nai4 tang4	100
+不啲	but1 dit2	100
+约膜儿	jok1 mok1 r	100
+还过	han2 go4	100
+争啲儿	zang1 dit2 r	100
+啱啱	ngam1 ngam1	100
+正啱	zang4 ngam1	90
+扯长	ca3 cong2	100
+跟首	gen1 siu3	100
+行先	hang2 then1	100
+坂尾	bon3 mui1	90
+开头	hoi1 teu2	100
+紧得紧	gin3 det1 gin3	100
+慢慢儿	man4 man4 r	100
+快啲	kai4 dit2	100
+至好	zi4 hau3	100
+还有	han2 jiu1	100
+继续	gi4 cuk2	100
+接紧	ziap1 gin3	100
+连续	len2 cuk2	100
+霎声间	thak2 sang1 gan1	90
+一下	jit1 ha4	100
+著有	zu4 jiu1	100
+同紧	tung2 gin3	100
+一定	jit1 tin4	100
+特钉	tit2 dang1	100
+偏偏	pen1 pen1	100
+另诉	lang4 thw4	100
+仍旧	jin2 kiu4	100
+当然	dong1 jen2	100
+硬着	nzang4 cok2	90
+咁啱	gan3 ngam1	100
+好得	hau3 det1	100
+可能	ko3 nen2	100
+盟田	men2 ten2	100
+冇田	mau2 ten2	100
+可以	ko3 ji1	100
+大概	tai4 koi3	100
+好像	hau3 ciong4	100
+捞过	lau1 go4	100
+原来	nzen2 loi2	100
+也不知	ja1 but1 di1	100
+如果	ji2 go3	100
+假使讲	ga3 thw3 gong3	100
+因为	jin1 vui2	100
+为着	vui2 cok2	100
+所以	tho3 ji1	100
+虽然	thui1 jen2	100
+但係	tan3 si4	100
+只要	zit1 jau4	100
+为了	vui2 liau3	100
+禾庭	vo2 tang2	95

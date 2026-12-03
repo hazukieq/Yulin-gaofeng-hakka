@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>高峰客家话音韵推导器 &amp; 字词查询</title>
+<style>
+  :root {
+    --bg: #f8f6f1;
+    --card: #ffffff;
+    --border: #e4ded2;
+    --text: #1f2421;
+    --muted: #666b68;
+    --accent: #2c5e4f;
+    --accent-light: #e7f1ee;
+    --accent-hover: #21483c;
+    --gold: #a66a1e;
+    --gold-bg: #fdf3e3;
+    --shadow: 0 2px 10px rgba(31,36,33,0.06);
+    --radius: 10px;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, #21483c 0%, #2c5e4f 60%, #3a7563 100%);
+    color: #fff;
+    padding: 24px 20px 20px;
+    text-align: center;
+  }
+  header h1 { margin: 0 0 6px; font-size: 1.6rem; font-weight: 700; letter-spacing: 0.04em; }
+  header p { margin: 0; font-size: 0.92rem; opacity: 0.9; }
+  .stats-bar {
+    display: flex; justify-content: center; gap: 18px; flex-wrap: wrap;
+    margin-top: 12px; font-size: 0.82rem; opacity: 0.92;
+  }
+  .stats-bar span { background: rgba(255,255,255,0.14); padding: 3px 10px; border-radius: 999px; }
+
+  .container { max-width: 1040px; margin: 20px auto 48px; padding: 0 16px; }
+
+  .tabs {
+    display: flex; gap: 8px; flex-wrap: wrap;
+    margin-bottom: 18px; border-bottom: 1px solid var(--border); padding-bottom: 10px;
+  }
+  .tab-btn {
+    border: 1px solid var(--border); background: var(--card); color: var(--text);
+    padding: 8px 16px; border-radius: 8px; cursor: pointer; font-size: 0.94rem; font-weight: 500;
+    transition: all 0.15s ease;
+  }
+  .tab-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .tab-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow);
+    margin-bottom: 16px;
+  }
+
+  textarea, input[type="text"], select {
+    width: 100%; border: 1px solid var(--border); border-radius: 8px;
+    padding: 10px 12px; font-size: 1rem; font-family: inherit;
+    background: #fff; color: var(--text); outline: none;
+  }
+  textarea:focus, input[type="text"]:focus, select:focus {
+    border-color: var(--accent); box-shadow: 0 0 0 3px rgba(44,94,79,0.12);
+  }
+  textarea { resize: vertical; min-height: 78px; }
+
+  .toolbar {
+    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+    justify-content: space-between; margin-top: 10px;
+  }
+  .btn-group { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .btn {
+    border: 1px solid var(--border); background: #fff; color: var(--text);
+    padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.85rem;
+  }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .btn.primary:hover { background: var(--accent-hover); }
+  .btn.active-mode { background: var(--accent-light); color: var(--accent); border-color: var(--accent); font-weight: 600; }
+
+  .ruby-grid {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px;
+  }
+  .char-tile {
+    min-width: 64px; padding: 8px 10px; border: 1px solid var(--border);
+    border-radius: 8px; background: #fff; text-align: center; cursor: pointer;
+    transition: transform 0.1s, border-color 0.15s;
+  }
+  .char-tile:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .char-tile.selected { border-color: var(--accent); background: var(--accent-light); }
+  .char-tile.punct {
+    min-width: 28px; border: none; background: transparent; cursor: default;
+    display: flex; align-items: flex-end; justify-content: center; padding: 8px 2px;
+  }
+  .char-tile.punct:hover { transform: none; }
+  .tile-py { font-size: 0.82rem; color: var(--accent); font-weight: 600; min-height: 1.2em; }
+  .tile-ipa { font-size: 0.78rem; color: var(--muted); font-family: "Doulos SIL", "Charis SIL", "DejaVu Sans", sans-serif; }
+  .tile-hz { font-size: 1.45rem; font-weight: 600; margin: 2px 0; }
+  .badge {
+    display: inline-block; font-size: 0.68rem; padding: 1px 6px; border-radius: 999px;
+    font-weight: 600;
+  }
+  .badge.att { background: var(--accent-light); color: var(--accent); }
+  .badge.mc { background: var(--gold-bg); color: var(--gold); }
+  .badge.none { background: #eee; color: #777; }
+
+  .detail-box {
+    margin-top: 14px; padding: 14px 16px; border-radius: 8px;
+    background: #fbfaf7; border: 1px solid var(--border);
+  }
+  .detail-box h3 { margin: 0 0 8px; font-size: 1.05rem; }
+  .reading-list { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
+  .reading-pill {
+    background: #fff; border: 1px solid var(--border); border-radius: 6px;
+    padding: 4px 10px; font-size: 0.88rem;
+  }
+  .reading-pill code { color: var(--accent); font-weight: 600; }
+  .reading-pill .ipa { color: var(--muted); margin-left: 6px; font-family: "Doulos SIL", "DejaVu Sans", sans-serif; }
+  .reading-pill .pos { color: var(--gold); margin-left: 6px; font-size: 0.8rem; }
+
+  .vocab-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.92rem; }
+  .vocab-table th, .vocab-table td {
+    text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--border);
+  }
+  .vocab-table th { background: #f4f1ea; font-weight: 600; position: sticky; top: 0; }
+  .vocab-table tr:hover td { background: #faf8f3; }
+  .vocab-wrap { max-height: 520px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; margin-top: 12px; }
+
+  .form-grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px;
+  }
+  .form-grid label { display: block; font-size: 0.85rem; color: var(--muted); margin-bottom: 4px; }
+  .derive-result {
+    margin-top: 16px; padding: 16px; border-radius: 8px;
+    background: var(--accent-light); border: 1px solid #c6dfd7;
+    display: flex; flex-wrap: wrap; gap: 20px; align-items: center;
+  }
+  .derive-big { font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+  .derive-ipa { font-size: 1.35rem; font-family: "Doulos SIL", "DejaVu Sans", sans-serif; }
+
+  .ref-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .ref-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  .ref-table th, .ref-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: center; }
+  .ref-table th { background: #f4f1ea; }
+
+  .loading { text-align: center; padding: 24px; color: var(--muted); }
+  footer { text-align: center; font-size: 0.82rem; color: var(--muted); padding: 16px; border-top: 1px solid var(--border); }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>玉林市高峰镇客家话 · 音韵推导器与字词查询</h1>
+  <p>论文实录字词库 + 《廣韻》中古汉语音韵规则实时推导 · 高峰客语拼音 / 国际音标 (IPA)</p>
+  <div class="stats-bar" id="statsBar">
+    <span>正在加载语料数据...</span>
+  </div>
+</header>
+
+<div class="container">
+  <div class="tabs">
+    <button class="tab-btn active" data-tab="sentence">整句查音 &amp; 中古推导</button>
+    <button class="tab-btn" data-tab="vocab">客语词汇检索 (3,475)</button>
+    <button class="tab-btn" data-tab="deriver">中古音韵地位推导器</button>
+    <button class="tab-btn" data-tab="guide">拼音方案 &amp; 演变速查</button>
+  </div>
+
+  <!-- TAB 1: Sentence / Char Lookup & Derivation -->
+  <div class="panel active" id="panel-sentence">
+    <div class="card">
+      <textarea id="sentenceInput" placeholder="输入任意汉字、古诗或句子（优先匹配论文实录读音，未收录字自动按《廣韻》中古音韵实时推导）...">床前明月光，疑是地上霜。举头望明月，低头思故乡。</textarea>
+      <div class="toolbar">
+        <div class="btn-group">
+          <span style="font-size:0.84rem;color:var(--muted);">示例：</span>
+          <button class="btn preset" data-text="床前明月光，疑是地上霜。举头望明月，低头思故乡。">静夜思</button>
+          <button class="btn preset" data-text="高峰客语音韵系统及拼音方案">拼音方案标题</button>
+          <button class="btn preset" data-text="𠊎人去赶墟，买啲劏猪佬嘅肉转去煮。">客语例句</button>
+        </div>
+        <div class="btn-group">
+          <button class="btn mode-btn active-mode" data-mode="both">拼音 + IPA</button>
+          <button class="btn mode-btn" data-mode="py">仅拼音</button>
+          <button class="btn mode-btn" data-mode="notone">无调拼音</button>
+          <button class="btn mode-btn" data-mode="ipa">仅 IPA</button>
+          <button class="btn primary" id="copyBtn">复制注音</button>
+        </div>
+      </div>
+
+      <div id="rubyOutput" class="ruby-grid">
+        <div class="loading">数据加载中...</div>
+      </div>
+
+      <div id="charDetail" class="detail-box" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- TAB 2: Vocab Search -->
+  <div class="panel" id="panel-vocab">
+    <div class="card">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <input type="text" id="vocabQuery" placeholder="按客方言词汇、普通话释义或高峰拼音检索（如：蜘蛛、晒谷场、tong1、r、劏）..." style="flex:1;min-width:220px;">
+        <button class="btn primary" id="vocabClear">清空</button>
+      </div>
+      <div style="margin-top:8px;font-size:0.84rem;color:var(--muted);" id="vocabCount"></div>
+      <div class="vocab-wrap">
+        <table class="vocab-table">
+          <thead>
+            <tr><th style="width:22%">客方言词汇</th><th style="width:24%">高峰拼音</th><th style="width:24%">国际音标 (IPA)</th><th style="width:30%">普通话释义</th></tr>
+          </thead>
+          <tbody id="vocabBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 3: Interactive Middle Chinese Deriver -->
+  <div class="panel" id="panel-deriver">
+    <div class="card">
+      <div class="form-grid">
+        <div>
+          <label for="selMu">中古声母（38母）</label>
+          <select id="selMu"></select>
+        </div>
+        <div>
+          <label for="selHu">开合口</label>
+          <select id="selHu">
+            <option value="">默认 / 不分</option>
+            <option value="開">開口</option>
+            <option value="合">合口</option>
+          </select>
+        </div>
+        <div>
+          <label for="selDeng">等第</label>
+          <select id="selDeng">
+            <option value="一">一等</option>
+            <option value="二">二等</option>
+            <option value="三">三等</option>
+            <option value="四">四等</option>
+          </select>
+        </div>
+        <div>
+          <label for="selYun">廣韻韻目</label>
+          <select id="selYun"></select>
+        </div>
+        <div>
+          <label for="selSheng">中古声调</label>
+          <select id="selSheng">
+            <option value="平">平声</option>
+            <option value="上">上声</option>
+            <option value="去">去声</option>
+            <option value="入">入声</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="derive-result" id="deriveOutput"></div>
+      <p style="font-size:0.84rem;color:var(--muted);margin:12px 0 0;">
+        注：此推导器严格移植自 <code>gaofeng_deriver.py</code>，结合本方言心邪生归 <code>θ</code>、书常船及晓三四开口归 <code>s</code>、精组模韵归 <code>ɿ</code>、全浊送气、浊上归去、入声分阴阳等核心音变规律实时计算。
+      </p>
+    </div>
+  </div>
+
+  <!-- TAB 4: Pinyin Scheme & History Guide -->
+  <div class="panel" id="panel-guide">
+    <div class="ref-grid">
+      <div class="card">
+        <h3 style="margin-top:0;">声母对照表（IPA ↔ 高峰拼音）</h3>
+        <table class="ref-table">
+          <tr><th>IPA</th><th>拼音</th><th>例字</th><th>IPA</th><th>拼音</th><th>例字</th></tr>
+          <tr><td>p</td><td><b>b</b></td><td>布波</td><td>pʰ</td><td><b>p</b></td><td>步怕</td></tr>
+          <tr><td>m</td><td><b>m</b></td><td>门微</td><td>f</td><td><b>f</b></td><td>访胡</td></tr>
+          <tr><td>v</td><td><b>v</b></td><td>闻话</td><td>t</td><td><b>d</b></td><td>到多</td></tr>
+          <tr><td>tʰ</td><td><b>t</b></td><td>道太</td><td>n</td><td><b>n</b></td><td>难脑</td></tr>
+          <tr><td>θ</td><td><b>th</b></td><td>修散生</td><td>l</td><td><b>l</b></td><td>兰路</td></tr>
+          <tr><td>ts</td><td><b>z</b></td><td>招祖</td><td>tsʰ</td><td><b>c</b></td><td>全初</td></tr>
+          <tr><td>ȵ</td><td><b>nz</b></td><td>年日</td><td>s</td><td><b>s</b></td><td>税书希</td></tr>
+          <tr><td>k</td><td><b>g</b></td><td>贵结</td><td>kʰ</td><td><b>k</b></td><td>旗桥</td></tr>
+          <tr><td>ŋ</td><td><b>ng</b></td><td>岸硬</td><td>h</td><td><b>h</b></td><td>寒闲</td></tr>
+          <tr><td>∅(洪)</td><td><b>q</b></td><td>安鸭</td><td>∅(细)</td><td><b>j</b></td><td>远云夜</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">声调与特殊韵母规则</h3>
+        <table class="ref-table">
+          <tr><th>调类</th><th>调值</th><th>拼音调号</th><th>中古来源</th></tr>
+          <tr><td>阴平</td><td>335</td><td><b>1</b></td><td>清平（及部分次浊上）</td></tr>
+          <tr><td>阳平</td><td>13</td><td><b>2</b></td><td>浊平</td></tr>
+          <tr><td>上声</td><td>21</td><td><b>3</b></td><td>清上、次浊上</td></tr>
+          <tr><td>去声</td><td>53</td><td><b>4</b></td><td>清去、浊去、全浊上</td></tr>
+          <tr><td>阴入</td><td>22</td><td><b>1</b> (-p/t/k)</td><td>清入</td></tr>
+          <tr><td>阳入</td><td>55</td><td><b>2</b> (-p/t/k)</td><td>浊入</td></tr>
+        </table>
+        <ul style="font-size:0.88rem;padding-left:18px;margin-top:12px;">
+          <li>韵母转写：<code>ɿ → w</code>，<code>ɛ → e</code>，<code>ɔ → o</code>，<code>ŋ → ng</code>，声化鼻音 <code>ŋ̇ → ngh</code>（如五 <code>ngh3</code>、鱼 <code>ngh2</code>）。</li>
+          <li><b>儿化鼻音尾 <code>r</code></b>：前字收 <code>-p/-m</code> 读 <code>ṃ⁰</code>，收 <code>-k/-ŋ</code> 读 <code>ŋ̇⁰</code>，收 <code>-t/-n</code> 或开尾读 <code>ṇ⁰</code>，拼音统一标 <code>r</code>。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  玉林市高峰镇客家方言数字化语料库 · 代码 MIT / 数据 CC BY-NC-SA 4.0 · 中古音韵数据参考 nk2028/tshet-uinh-data
+</footer>
+
+<script>
+// ─── 1. 高峰客家话中古音韵推导引擎 (JS 移植版，与 gaofeng_deriver.py 同步) ───
+const MU_LIST = [...'幫滂並明端透定泥來知徹澄孃精清從心邪莊初崇生俟章昌常書船日見溪羣疑影曉匣云以'];
+const QING_MU = new Set([...'幫滂端透知徹精清心莊初生章昌書見溪影曉']);
+const QUANZHUO = new Set([...'並定澄從邪崇俟常船羣匣']);
+const BANG_ZU = new Set([...'幫滂並明']);
+const DUAN_ZU = new Set([...'端透定泥來']);
+const ZHI_ZU = new Set([...'知徹澄孃']);
+const JING_ZU = new Set([...'精清從心邪']);
+const ZHUANG_ZU = new Set([...'莊初崇生俟']);
+const ZHANG_ZU = new Set([...'章昌常書船日']);
+const JIAN_ZU = new Set([...'見溪羣疑']);
+const YING_ZU = new Set([...'影曉匣云以']);
+
+const YUN_TO_SHE = {
+  '東':'通','冬':'通','鍾':'通','江':'江',
+  '支':'止','脂':'止','之':'止','微':'止',
+  '魚':'遇','虞':'遇','模':'遇',
+  '齊':'蟹','祭':'蟹','泰':'蟹','佳':'蟹','皆':'蟹','夬':'蟹','灰':'蟹','咍':'蟹','廢':'蟹',
+  '眞':'臻','真':'臻','臻':'臻','文':'臻','欣':'臻','殷':'臻','魂':'臻','痕':'臻',
+  '元':'山','寒':'山','桓':'山','刪':'山','山':'山','先':'山','仙':'山',
+  '蕭':'效','宵':'效','肴':'效','豪':'效',
+  '歌':'果','戈':'果','麻':'假',
+  '陽':'宕','唐':'宕',
+  '庚':'梗','耕':'梗','清':'梗','青':'梗',
+  '蒸':'曾','登':'曾',
+  '尤':'流','侯':'流','幽':'流',
+  '侵':'深',
+  '覃':'咸','談':'咸','鹽':'咸','添':'咸','咸':'咸','銜':'咸','嚴':'咸','凡':'咸'
+};
+const QINGCHUN_YUN = new Set(['東','鍾','微','虞','廢','文','元','陽','尤','凡']);
+const DEFAULT_HE_YUN = new Set(['東','冬','鍾','虞','模','灰','魂','文','桓','戈','凡']);
+const POS_RE = new RegExp(`^([${MU_LIST.join('')}])([開合]?)([一二三四])([AB]?)(.+)([平上去入])$`);
+
+const IPA_INIT_TO_PY = {
+  'p':'b','pʰ':'p','m':'m','f':'f','v':'v',
+  't':'d','tʰ':'t','n':'n','θ':'th','l':'l',
+  'ts':'z','tsʰ':'c','ȵ':'nz','s':'s',
+  'k':'g','kʰ':'k','ŋ':'ng','h':'h','':''
+};
+const TONE_OPEN_NUM = {'335':'1','13':'2','21':'3','53':'4'};
+const TONE_ENT_NUM = {'22':'1','55':'2'};
+const SUP_DIGITS = {'0':'⁰','1':'¹','2':'²','3':'³','4':'⁴','5':'⁵','6':'⁶','7':'⁷','8':'⁸','9':'⁹'};
+
+function toSup(t) { return [...t].map(c => SUP_DIGITS[c] || c).join(''); }
+
+function parseMC(posStr) {
+  const m = POS_RE.exec(posStr.trim());
+  if (!m) return null;
+  const [, mu, hu, deng, chongniu, yun, sheng] = m;
+  const she = YUN_TO_SHE[yun];
+  if (!she) return null;
+  const isHe = hu === '合' ? true : (hu === '開' ? false : DEFAULT_HE_YUN.has(yun));
+  const isQC = BANG_ZU.has(mu) && deng === '三' && QINGCHUN_YUN.has(yun);
+  return { raw: posStr, mu, hu, deng, chongniu, yun, sheng, she, isHe, isQC };
+}
+
+function deriveInitial(p) {
+  const { mu, deng, she, yun, isHe, isQC } = p;
+  if (BANG_ZU.has(mu)) {
+    if (isQC) {
+      if (mu === '明') return (yun === '東' || yun === '鍾' || yun === '尤') ? 'm' : 'v';
+      return 'f';
+    }
+    if (mu === '幫') return 'p';
+    if (mu === '滂' || mu === '並') return 'pʰ';
+    return 'm';
+  }
+  if (mu === '端') return 't';
+  if (mu === '透' || mu === '定') return 'tʰ';
+  if (mu === '泥') return ((deng === '三' || deng === '四') && ['止','遇','臻','山','深','咸','流'].includes(she)) ? 'ȵ' : 'n';
+  if (mu === '來') return 'l';
+  if (mu === '知') return 'ts';
+  if (mu === '徹' || mu === '澄') return 'tsʰ';
+  if (mu === '孃') return ['梗','曾','假','效','江'].includes(she) ? 'n' : 'ȵ';
+  if (mu === '精' || mu === '莊' || mu === '章') return 'ts';
+  if (['清','從','初','崇','昌'].includes(mu)) return 'tsʰ';
+  if (['心','生','俟'].includes(mu)) return 'θ';
+  if (mu === '邪') return (p.sheng === '平' && ['山','宕','臻','通'].includes(she)) ? 'tsʰ' : 'θ';
+  if (['常','書','船'].includes(mu)) return 's';
+  if (mu === '日') return (she === '止' && !isHe) ? '' : 'ȵ';
+  if (mu === '見') return 'k';
+  if (mu === '溪' || mu === '羣') return 'kʰ';
+  if (mu === '疑') {
+    if (yun === '模' || (yun === '魚' && (p.sheng === '平' || p.sheng === '上'))) return '';
+    return (deng === '三' || deng === '四') ? 'ȵ' : 'ŋ';
+  }
+  if (mu === '曉') {
+    if (isHe && (deng === '一' || deng === '二' || ['止','遇','通'].includes(she))) return 'f';
+    if (deng === '三' || deng === '四') return 's';
+    return 'h';
+  }
+  if (mu === '匣') {
+    if (isHe) {
+      if (deng === '四') return 's';
+      if (she === '宕' || she === '梗' || (she === '山' && deng === '二')) return 'v';
+      if (deng === '一' || ['止','遇','通','山','臻','蟹'].includes(she)) return 'f';
+    }
+    return 'h';
+  }
+  if (mu === '影') return (isHe && (deng === '一' || deng === '二' || ['止','遇','通','山','臻','宕'].includes(she))) ? 'v' : '';
+  if (mu === '云') return (isHe && ['止','遇','山','臻','宕','蟹'].includes(she)) ? 'v' : '';
+  if (mu === '以') return (isHe && she === '止') ? 'v' : '';
+  return '';
+}
+
+function toEnt(r) {
+  if (r.endsWith('m')) return r.slice(0,-1) + 'p';
+  if (r.endsWith('n')) return r.slice(0,-1) + 't';
+  if (r.endsWith('ŋ')) return r.slice(0,-1) + 'k';
+  return r;
+}
+
+function deriveRhyme(p, ini) {
+  const { she, yun, deng, mu, isHe, isQC } = p;
+  const isEnt = p.sheng === '入';
+  const jianYing = JIAN_ZU.has(mu) || YING_ZU.has(mu);
+  const zhiZhuangZhang = ZHI_ZU.has(mu) || ZHUANG_ZU.has(mu) || ZHANG_ZU.has(mu);
+
+  if (she === '通') {
+    const r = (deng === '三' && jianYing && ['k','kʰ','','s'].includes(ini)) ? 'iuŋ' : 'uŋ';
+    return isEnt ? toEnt(r) : r;
+  }
+  if (she === '江') return isEnt ? 'ɔk' : 'ɔŋ';
+  if (she === '止') {
+    if (BANG_ZU.has(mu) && yun === '微') return 'ui';
+    if (!isHe) {
+      if ((JING_ZU.has(mu) || ZHUANG_ZU.has(mu)) && ['ts','tsʰ','θ'].includes(ini)) return 'ɿ';
+      return 'i';
+    }
+    return 'ui';
+  }
+  if (she === '遇') {
+    if (mu === '疑' && (yun === '模' || (yun === '魚' && (p.sheng === '平' || p.sheng === '上')))) return 'ŋ̇';
+    if (yun === '模') return JING_ZU.has(mu) ? 'ɿ' : 'u';
+    if (yun === '虞') return (BANG_ZU.has(mu) || zhiZhuangZhang || ini === 'f' || ini === 'v') ? 'u' : 'i';
+    if (ZHUANG_ZU.has(mu)) return 'ɔ';
+    if (ZHI_ZU.has(mu) || ZHANG_ZU.has(mu)) return 'u';
+    return 'i';
+  }
+  if (she === '蟹') {
+    if (deng === '一') {
+      if (yun === '咍') return 'ɔi';
+      if (yun === '灰') return (['見','溪','匣'].includes(mu) && ini !== 'f' && ini !== 'v') ? 'ɔi' : 'ui';
+      return isHe ? 'ɔi' : 'ai';
+    }
+    if (deng === '二') return 'ai';
+    if (deng === '三') return (isHe || yun === '廢') ? 'ui' : 'i';
+    return isHe ? 'ui' : 'i';
+  }
+  if (she === '臻') {
+    let r;
+    if (deng === '一') r = (yun === '痕') ? 'ɛn' : 'un';
+    else if (yun === '文' && BANG_ZU.has(mu)) r = 'un';
+    else if (!isHe) r = 'in';
+    else r = (jianYing && ini !== 'f' && ini !== 'v') ? 'iun' : 'un';
+    return isEnt ? toEnt(r) : r;
+  }
+  if (she === '山') {
+    let r;
+    if (deng === '一') r = (yun === '桓' || isHe || jianYing) ? 'ɔn' : 'an';
+    else if (deng === '二') r = 'an';
+    else if (yun === '元' && BANG_ZU.has(mu)) r = 'an';
+    else if (isHe && zhiZhuangZhang) r = 'ɔn';
+    else if (ini === '' && YING_ZU.has(mu)) r = 'iɛn';
+    else r = 'ɛn';
+    return isEnt ? toEnt(r) : r;
+  }
+  if (she === '效') return (deng === '一' || deng === '二' || zhiZhuangZhang) ? 'au' : 'iau';
+  if (she === '果') return (deng === '三' && ['k','kʰ',''].includes(ini)) ? 'iɔ' : 'ɔ';
+  if (she === '假') return (deng === '三' && !zhiZhuangZhang) ? 'ia' : 'a';
+  if (she === '宕') {
+    const r = (deng === '三' && !(BANG_ZU.has(mu) || zhiZhuangZhang || isHe)) ? 'iɔŋ' : 'ɔŋ';
+    return isEnt ? toEnt(r) : r;
+  }
+  if (she === '梗') {
+    if (deng === '二') return isEnt ? 'ak' : 'aŋ';
+    if (isEnt) return 'it';
+    if (isHe && jianYing && ['k','kʰ',''].includes(ini)) return 'iun';
+    return 'in';
+  }
+  if (she === '曾') {
+    if (deng === '一') return (isHe && isEnt) ? 'ɛt' : (isEnt ? 'ɛt' : 'ɛn');
+    return isEnt ? 'it' : 'in';
+  }
+  if (she === '流') {
+    if (yun === '侯') return 'ɛu';
+    if (BANG_ZU.has(mu) && isQC) return ini === 'f' ? 'ɛu' : 'u';
+    return 'iu';
+  }
+  if (she === '深') return isEnt ? 'ip' : 'im';
+  if (she === '咸') {
+    const r = (deng === '一' || deng === '二' || (yun === '凡' && BANG_ZU.has(mu)) || zhiZhuangZhang) ? 'am' : 'iam';
+    return isEnt ? toEnt(r) : r;
+  }
+  return 'a';
+}
+
+function deriveTone(p) {
+  if (p.sheng === '平') return QING_MU.has(p.mu) ? '335' : '13';
+  if (p.sheng === '上') return QUANZHUO.has(p.mu) ? '53' : '21';
+  if (p.sheng === '去') return '53';
+  if (p.sheng === '入') return QING_MU.has(p.mu) ? '22' : '55';
+  return '335';
+}
+
+function deriveGaofeng(posStr) {
+  const p = parseMC(posStr);
+  if (!p) return null;
+  let ini = deriveInitial(p);
+  let rhy = deriveRhyme(p, ini);
+  const tone = deriveTone(p);
+  if (ini === 'ȵ' && rhy === 'iɛn') rhy = 'ɛn';
+  if (ini === 'ȵ' && rhy === 'iɛt') rhy = 'ɛt';
+  if (ini === 'v' && rhy === 'i') rhy = 'ui';
+  if (rhy === 'ŋ̇') ini = '';
+  const py = ipaToPinyin(ini, rhy, tone);
+  const ipa = ini + rhy + toSup(tone);
+  return { p, ini, rhy, tone, py, ipa };
+}
+
+function ipaToPinyin(ini, rhy, tone) {
+  if (rhy === 'ŋ̇') return 'ngh' + (TONE_OPEN_NUM[tone] || '');
+  const pyRhy = rhy.replace(/ɿ/g,'w').replace(/ɛ/g,'e').replace(/ɔ/g,'o').replace(/ŋ/g,'ng');
+  let seg;
+  if (ini === '') {
+    if (pyRhy.startsWith('i')) {
+      seg = ['i','in','im','it','ip','iu','ik'].includes(pyRhy) ? ('j' + pyRhy) : ('j' + pyRhy.slice(1));
+    } else {
+      seg = 'q' + pyRhy;
+    }
+  } else {
+    seg = (IPA_INIT_TO_PY[ini] ?? ini) + pyRhy;
+  }
+  const isEnt = /[ptk]$/.test(pyRhy);
+  const t = isEnt ? (TONE_ENT_NUM[tone] || '1') : (TONE_OPEN_NUM[tone] || '1');
+  return seg + t;
+}
+
+// ─── 2. 应用状态与交互 ───────────────────────────────────────────────
+let DB = null;
+let displayMode = 'both';
+let lastRenderItems = [];
+
+async function init() {
+  try {
+    const res = await fetch('./data.json');
+    DB = await res.json();
+    document.getElementById('statsBar').innerHTML = `
+      <span>论文实录单字：${Object.keys(DB.a).length.toLocaleString()} 字</span>
+      <span>《廣韻》可推导汉字：${Object.keys(DB.m).length.toLocaleString()} 字</span>
+      <span>客语词汇表：${DB.v.length.toLocaleString()} 条</span>
+    `;
+    renderSentence();
+    renderVocab('');
+  } catch (e) {
+    document.getElementById('rubyOutput').innerHTML =
+      `<div class="loading" style="color:#a33;">无法加载 data.json（如本地直接双击打开，请运行 <code>python3 -m http.server</code> 或部署到 GitHub Pages）。</div>`;
+  }
+}
+
+function lookupChar(ch) {
+  const att = (DB && DB.a[ch]) ? DB.a[ch] : [];
+  const mcPos = (DB && DB.m[ch]) ? DB.m[ch] : [];
+  const derived = [];
+  const seen = new Set();
+  for (const pos of mcPos) {
+    const d = deriveGaofeng(pos);
+    if (d) {
+      const k = d.py + '|' + pos;
+      if (!seen.has(k)) { seen.add(k); derived.push({ pos, py: d.py, ipa: d.ipa }); }
+    }
+  }
+  return { att, derived };
+}
+
+function renderSentence() {
+  if (!DB) return;
+  const text = document.getElementById('sentenceInput').value;
+  const out = document.getElementById('rubyOutput');
+  out.innerHTML = '';
+  lastRenderItems = [];
+  const chars = [...text];
+  let firstClickable = null;
+
+  chars.forEach((ch, idx) => {
+    const isHan = /[\u3400-\u9fff\u{20000}-\u{2ffff}]/u.test(ch);
+    if (!isHan) {
+      if (ch === '\n') {
+        const br = document.createElement('div');
+        br.style.flexBasis = '100%';
+        br.style.height = '0';
+        out.appendChild(br);
+        lastRenderItems.push({ ch, text: '\n' });
+      } else if (ch.trim()) {
+        const tile = document.createElement('div');
+        tile.className = 'char-tile punct';
+        tile.innerHTML = `<div class="tile-hz">${ch}</div>`;
+        out.appendChild(tile);
+        lastRenderItems.push({ ch, text: ch });
+      }
+      return;
+    }
+
+    const { att, derived } = lookupChar(ch);
+    let primaryPy = '', primaryIpa = '', badgeCls = 'none', badgeTxt = '无数据';
+    if (att.length > 0) {
+      primaryPy = att[0][0];
+      primaryIpa = att[0][1];
+      badgeCls = 'att'; badgeTxt = att.length > 1 ? `实录×${att.length}` : '实录';
+    } else if (derived.length > 0) {
+      primaryPy = derived[0].py;
+      primaryIpa = derived[0].ipa;
+      badgeCls = 'mc'; badgeTxt = '推导';
+    }
+
+    const pyShown = displayMode === 'notone' ? primaryPy.replace(/[1-4]$/, '') : primaryPy;
+    const copyVal = displayMode === 'ipa' ? primaryIpa : pyShown;
+    lastRenderItems.push({ ch, text: copyVal || ch });
+
+    const tile = document.createElement('div');
+    tile.className = 'char-tile';
+    tile.innerHTML = `
+      ${(displayMode === 'both' || displayMode === 'py' || displayMode === 'notone') ? `<div class="tile-py">${pyShown || '—'}</div>` : ''}
+      ${(displayMode === 'both' || displayMode === 'ipa') ? `<div class="tile-ipa">${primaryIpa || '—'}</div>` : ''}
+      <div class="tile-hz">${ch}</div>
+      <span class="badge ${badgeCls}">${badgeTxt}</span>
+    `;
+    tile.addEventListener('click', () => {
+      document.querySelectorAll('.char-tile.selected').forEach(el => el.classList.remove('selected'));
+      tile.classList.add('selected');
+      showCharDetail(ch, att, derived);
+    });
+    out.appendChild(tile);
+    if (!firstClickable) firstClickable = { tile, ch, att, derived };
+  });
+
+  if (firstClickable) {
+    firstClickable.tile.classList.add('selected');
+    showCharDetail(firstClickable.ch, firstClickable.att, firstClickable.derived);
+  } else {
+    document.getElementById('charDetail').style.display = 'none';
+  }
+}
+
+function showCharDetail(ch, att, derived) {
+  const box = document.getElementById('charDetail');
+  box.style.display = 'block';
+  let html = `<h3>单字详情：${ch}</h3>`;
+  if (att.length > 0) {
+    html += `<div style="font-size:0.85rem;color:var(--accent);font-weight:600;">论文实录读音（3.6 同音字汇 / 第 4 章词汇表）：</div><div class="reading-list">`;
+    for (const [py, ipa] of att) {
+      html += `<span class="reading-pill"><code>${py}</code><span class="ipa">${ipa}</span></span>`;
+    }
+    html += `</div>`;
+  }
+  if (derived.length > 0) {
+    html += `<div style="font-size:0.85rem;color:var(--gold);font-weight:600;">《廣韻》中古音韵推导：</div><div class="reading-list">`;
+    for (const d of derived) {
+      html += `<span class="reading-pill"><code>${d.py}</code><span class="ipa">${d.ipa}</span><span class="pos">${d.pos}</span></span>`;
+    }
+    html += `</div>`;
+  }
+  if (!att.length && !derived.length) {
+    html += `<div style="color:var(--muted);font-size:0.9rem;">论文与《廣韻》均未收录此字。</div>`;
+  }
+  box.innerHTML = html;
+}
+
+function renderVocab(q) {
+  if (!DB) return;
+  const kw = q.trim().toLowerCase();
+  const matches = kw
+    ? DB.v.filter(([w, py, ipa, mand]) =>
+        w.includes(kw) || mand.includes(kw) || py.toLowerCase().includes(kw) || ipa.includes(kw)
+      )
+    : DB.v.slice(0, 100);
+  const shown = matches.slice(0, 200);
+  document.getElementById('vocabCount').textContent = kw
+    ? `匹配 ${matches.length} 条（当前显示前 ${shown.length} 条）`
+    : `共 ${DB.v.length} 条客语词汇，默认展示前 100 条，输入关键词实时检索`;
+  document.getElementById('vocabBody').innerHTML = shown.map(([w, py, ipa, mand]) =>
+    `<tr><td><b>${w}</b></td><td><code>${py}</code></td><td style="font-family:'Doulos SIL','DejaVu Sans',sans-serif">${ipa}</td><td>${mand}</td></tr>`
+  ).join('');
+}
+
+// ─── 3. 中古音韵地位交互推导器初始化 ─────────────────────────────────
+function initDeriverUI() {
+  const selMu = document.getElementById('selMu');
+  MU_LIST.forEach(m => { const o = document.createElement('option'); o.value = m; o.textContent = m + '母'; selMu.appendChild(o); });
+  selMu.value = '心';
+
+  const selYun = document.getElementById('selYun');
+  Object.keys(YUN_TO_SHE).forEach(y => {
+    const o = document.createElement('option');
+    o.value = y; o.textContent = `${y}（${YUN_TO_SHE[y]}攝）`;
+    selYun.appendChild(o);
+  });
+  selYun.value = '模';
+
+  function updateDerive() {
+    const pos = selMu.value + document.getElementById('selHu').value +
+                document.getElementById('selDeng').value + selYun.value +
+                document.getElementById('selSheng').value;
+    const d = deriveGaofeng(pos);
+    const out = document.getElementById('deriveOutput');
+    if (!d) { out.innerHTML = '无法解析该音韵地位'; return; }
+    out.innerHTML = `
+      <div><div style="font-size:0.8rem;color:var(--muted);">中古音韵地位</div><div style="font-size:1.15rem;font-weight:600;">${pos}（${d.p.she}攝）</div></div>
+      <div><div style="font-size:0.8rem;color:var(--muted);">高峰客语拼音</div><div class="derive-big">${d.py}</div></div>
+      <div><div style="font-size:0.8rem;color:var(--muted);">国际音标 (IPA)</div><div class="derive-ipa">${d.ipa}</div></div>
+      <div style="font-size:0.85rem;color:var(--muted);">声母 <b>${d.ini || '∅'}</b> · 韵母 <b>${d.rhy}</b> · 调值 <b>${d.tone}</b></div>
+    `;
+  }
+  ['selMu','selHu','selDeng','selYun','selSheng'].forEach(id => {
+    document.getElementById(id).addEventListener('change', updateDerive);
+  });
+  updateDerive();
+}
+
+// ─── 4. 事件绑定 ─────────────────────────────────────────────────────
+document.querySelectorAll('.tab-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('panel-' + btn.dataset.tab).classList.add('active');
+  });
+});
+
+document.getElementById('sentenceInput').addEventListener('input', renderSentence);
+document.querySelectorAll('.preset').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.getElementById('sentenceInput').value = btn.dataset.text;
+    renderSentence();
+  });
+});
+document.querySelectorAll('.mode-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.mode-btn').forEach(b => b.classList.remove('active-mode'));
+    btn.classList.add('active-mode');
+    displayMode = btn.dataset.mode;
+    renderSentence();
+  });
+});
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  const out = lastRenderItems.map(x => x.text).join(' ').replace(/\s+([，。？！、；：])/g, '$1');
+  try {
+    await navigator.clipboard.writeText(out);
+    const btn = document.getElementById('copyBtn');
+    btn.textContent = '已复制 ✓';
+    setTimeout(() => btn.textContent = '复制注音', 1500);
+  } catch (_) {}
+});
+
+document.getElementById('vocabQuery').addEventListener('input', e => renderVocab(e.target.value));
+document.getElementById('vocabClear').addEventListener('click', () => {
+  document.getElementById('vocabQuery').value = '';
+  renderVocab('');
+});
+
+initDeriverUI();
+init();
+</script>
+</body>
+</html>
