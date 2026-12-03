@@ -153,6 +153,17 @@
   .ref-table th, .ref-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: center; }
   .ref-table th { background: #f4f1ea; }
 
+  .intro-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+  .intro-card h3 { margin: 0 0 10px; font-size: 1.05rem; color: var(--accent); border-left: 3px solid var(--accent); padding-left: 10px; }
+  .intro-card p { margin: 0 0 8px; font-size: 0.92rem; color: var(--text); text-align: justify; }
+  .intro-card p:last-child { margin-bottom: 0; }
+  .feature-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 10px; }
+  .feature-item { background: #fbfaf7; border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
+  .feature-item h4 { margin: 0 0 6px; font-size: 0.94rem; color: var(--accent); }
+  .feature-item p { margin: 0; font-size: 0.86rem; color: var(--muted); line-height: 1.55; }
+  .meta-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  .meta-tag { font-size: 0.8rem; background: var(--accent-light); color: var(--accent); padding: 2px 9px; border-radius: 999px; }
+
   .loading { text-align: center; padding: 24px; color: var(--muted); }
   footer { text-align: center; font-size: 0.82rem; color: var(--muted); padding: 16px; border-top: 1px solid var(--border); }
   footer a { color: var(--accent); text-decoration: none; }
@@ -174,6 +185,7 @@
     <button class="tab-btn" data-tab="vocab">客语词汇检索 (3,475)</button>
     <button class="tab-btn" data-tab="deriver">中古音韵地位推导器</button>
     <button class="tab-btn" data-tab="guide">拼音方案 &amp; 演变速查</button>
+    <button class="tab-btn" data-tab="about">高峰概况与方言简介</button>
   </div>
 
   <!-- TAB 1: Sentence / Char Lookup & Derivation -->
@@ -304,6 +316,56 @@
           <li>韵母转写：<code>ɿ → w</code>，<code>ɛ → e</code>，<code>ɔ → o</code>，<code>ŋ → ng</code>，声化鼻音 <code>ŋ̇ → ngh</code>（如五 <code>ngh3</code>、鱼 <code>ngh2</code>）。</li>
           <li><b>儿化鼻音尾 <code>r</code></b>：前字收 <code>-p/-m</code> 读 <code>ṃ⁰</code>，收 <code>-k/-ŋ</code> 读 <code>ŋ̇⁰</code>，收 <code>-t/-n</code> 或开尾读 <code>ṇ⁰</code>，拼音统一标 <code>r</code>。</li>
         </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 5: Local Geography & Dialect Intro -->
+  <div class="panel" id="panel-about">
+    <div class="intro-grid">
+      <div class="card intro-card">
+        <h3>高峰镇地理与人文概况</h3>
+        <p><b>高峰镇</b>位于广西壮族自治区玉林市<b>兴业县最北端</b>，地处郁江平原南端与大容山脉西北缘交接地带，属南亚热带季风气候，岗地丘陵起伏。东邻桂平市大洋镇，西接兴业县沙塘镇，南连蒲塘镇，北界贵港市东津镇，距兴业县城约 33 公里、玉林市区约 62 公里。</p>
+        <p>当地清代属抚康乡，1997 年划归新设立的兴业县，2003 年撤乡改镇。全镇总面积约 84 平方公里，辖高峰、罗平、卢村、芦塘、新李、靖文、靖定、太平、集义、龙文、民安、上河、新河、永德、张村、大同、大兴、欧岭、麻畲等 19 个行政村，境内有浔盘江、沙河江、龙文江、帛竹江四条溪流流经。</p>
+        <div class="meta-tags">
+          <span class="meta-tag">广西玉林 · 兴业县</span>
+          <span class="meta-tag">郁江平原南端</span>
+          <span class="meta-tag">19 个行政村</span>
+          <span class="meta-tag">面积约 84 km²</span>
+        </div>
+      </div>
+
+      <div class="card intro-card">
+        <h3>移民源流与镇内方言格局</h3>
+        <p>客家话是广西第三大汉语方言。高峰一带客家人多为清代康熙至乾嘉年间（客家第四次大迁徙）自广东嘉应州、永安（今紫金）、五华及闽西等地和平迁入，与较早定居的粤语（勾漏片）居民长期杂居共处、互学方言。</p>
+        <p>高峰镇境内主要通行<b>客家话</b>与<b>本地话</b>（粤语勾漏片，俗称“蛇话”）。客家话内部又以<b>“来人话”</b>为主体（当地常自称“客家话”或“土话”），与兴业沙塘及邻近贵港湛江、桥圩、八塘一带客家话差异甚小、通话无碍；镇内另存少量接近陆川/梅县口音的<b>“阿傩话”</b>（因称“哪里”为“阿傩”得名）及过渡口音“鸡儿蛇”。本站所录字音与词汇均以<b>高峰镇来人话</b>为准。</p>
+        <div class="meta-tags">
+          <span class="meta-tag">高峰来人话</span>
+          <span class="meta-tag">桂南客语</span>
+          <span class="meta-tag">与粤语勾漏片共处</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card intro-card">
+      <h3>高峰客家话核心语言特色</h3>
+      <div class="feature-list">
+        <div class="feature-item">
+          <h4>1. 齿间清擦音 θ (th)</h4>
+          <p>古心、邪、生母今稳定读齿间清擦音 <code>θ</code>（类似英语 <i>three</i> 的 <i>th</i>，如“沙”<code>tha1</code>、“心”<code>thim1</code>），与古书、常、船及晓母细音所归的 <code>s</code>（如“社”<code>sa1</code>、“书”<code>su1</code>、“希”<code>si1</code>）截然二分。</p>
+        </div>
+        <div class="feature-item">
+          <h4>2. 六调分明 · 去声高降</h4>
+          <p>声调共 6 个：阴平 <code>335</code>、阳平 <code>13</code>、上声 <code>21</code>、去声 <code>53</code>、阴入 <code>22</code>、阳入 <code>55</code>，连读不发生变调。其阳平低升、去声高降（<code>53</code>），与博白“新民话”的中平去声构成桂南客家话的两大调类分野。</p>
+        </div>
+        <div class="feature-item">
+          <h4>3. 古浊送气 · 韵尾完整</h4>
+          <p>古全浊塞音、塞擦音不论平仄一律读送气清音；完整保留 <code>-m/-n/-ŋ</code> 与 <code>-p/-t/-k</code> 六套辅音韵尾；古精组遇摄模韵（祖、租、粗、苏）归舌尖元音 <code>ɿ</code>（<code>w</code>），颇具地方辨识度。</p>
+        </div>
+        <div class="feature-item">
+          <h4>4. 三位一体“儿”鼻化尾 (r)</h4>
+          <p>小称、爱称及人称复数后缀“儿”依前字韵尾发生同部位鼻化同化：<code>-p/-m</code> 后读 <code>ṃ⁰</code>，<code>-k/-ŋ</code> 后读 <code>ŋ̇⁰</code>，<code>-t/-n</code> 及开尾后读 <code>ṇ⁰</code>（如“𠊎人”<code>ngai2 r</code>、“点儿”<code>diam3 r</code>），拼音统一记作 <code>r</code>。</p>
+        </div>
       </div>
     </div>
   </div>
