@@ -546,7 +546,7 @@ function ipaToPinyin(ini, rhy, tone) {
     }
   } else {
     const pyIni = IPA_INIT_TO_PY[ini] ?? ini;
-    seg = (ini === 'ȵ' && !pyRhy.startsWith('i')) ? ('nzi' + pyRhy) : (pyIni + pyRhy);
+    seg = (ini === 'ȵ' && !pyRhy.startsWith('i') && pyRhy !== 'u') ? ('nzi' + pyRhy) : (pyIni + pyRhy);
   }
   const isEnt = /[ptk]$/.test(pyRhy);
   const t = isEnt ? (TONE_ENT_NUM[tone] || '1') : (TONE_OPEN_NUM[tone] || '1');
