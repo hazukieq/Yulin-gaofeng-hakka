@@ -2,6 +2,8 @@
 
 广西玉林市兴业县**高峰镇客家话**数字化字词库、历史音韵推导引擎、Rime 输入法词典与在线静态推导网页。
 
+> **在线体验音韵推导器与字词查询**：[https://hazukieq.github.io/Yulin-gaofeng-hakka/](https://hazukieq.github.io/Yulin-gaofeng-hakka/)
+
 本项目整理自广西大学硕士学位论文《玉林市高峰镇客家方言研究》的客观语音与词汇数据（原论文及 LaTeX 源码未纳入公开仓库），结合《廣韻》中古音韵地位构建高峰客家话音韵推导规则，并按《高峰客语音韵系统及拼音方案等绍介》导出 Rime 词典、纯文本字词表与 GitHub Pages 静态网页推导器。
 
 ---
