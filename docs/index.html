@@ -844,132 +844,204 @@ class DialectSegmenterJS {
     this.frozen = new Set(profile.frozen_compounds || []);
     this.protected = new Set(profile.protected_words || []);
     this.charSlot = new Map();
+    this.slotChars = new Set();
     for (const [cat, chars] of Object.entries(profile.functional_slots || {})) {
       for (const ch of [...chars]) {
         if (!this.charSlot.has(ch)) this.charSlot.set(ch, cat);
+        this.slotChars.add(ch);
       }
     }
-    this.maxFrozenLen = 0;
-    for (const w of this.frozen) if ([...w].length > this.maxFrozenLen) this.maxFrozenLen = [...w].length;
-    this.maxProtectedLen = 0;
-    for (const w of this.protected) if ([...w].length > this.maxProtectedLen) this.maxProtectedLen = [...w].length;
+    const m = profile.morphology || {};
+    this.morph = {
+      dim: new Set([...(m.diminutive_suffixes || '')]),
+      num: new Set([...(m.numerals || '')]),
+      clf: new Set([...(m.classifiers || '')]),
+      sfpH: new Set([...(m.sfp_heads || '')]),
+      sfpT: new Set([...(m.sfp_tails || '')]),
+      redup: m.allow_reduplication !== false,
+    };
+    this.posPriors = profile.positional_priors || {};
+    this.transitions = new Map();
+    for (const [a, b, w] of (profile.grammar_transitions || [])) {
+      this.transitions.set(a + '|' + b, w);
+    }
 
-    this.vocabWords = new Set();
-    this.maxVocabLen = 0;
-    for (const row of (vocabList || [])) {
-      const w = row[0];
-      const len = [...w].length;
-      if (len >= 2 && len <= 6) {
-        this.vocabWords.add(w);
-        if (len > this.maxVocabLen) this.maxVocabLen = len;
+    // Jieba-style Prefix Dictionary Trie (`freq` with 0 sentinel for strict prefixes)
+    this.freq = new Map();
+    this.total = 0;
+    const addWord = (w, wt) => {
+      const chars = [...w];
+      if (!chars.length || chars.length > 8 || wt <= 0) return;
+      const prev = this.freq.get(w) || 0;
+      if (wt > prev) {
+        this.total += (wt - prev);
+        this.freq.set(w, wt);
+        for (let k = 1; k < chars.length; k++) {
+          const pref = chars.slice(0, k).join('');
+          if (!this.freq.has(pref)) this.freq.set(pref, 0);
+        }
       }
+    };
+    for (const row of (vocabList || [])) {
+      const len = [...row[0]].length;
+      if (len >= 2 && len <= 4) addWord(row[0], 120);
     }
+    for (const w of this.frozen) addWord(w, 2000);
+    for (const w of this.protected) addWord(w, 1500);
+    this.logTotal = Math.log(Math.max(this.total, 1));
     this.intlSeg = (typeof Intl !== 'undefined' && Intl.Segmenter)
       ? new Intl.Segmenter('zh-CN', { granularity: 'word' })
       : null;
   }
 
-  cutContentSpan(span) {
-    const chars = [...span];
-    if (chars.length <= 1) return span ? [span] : [];
-    // 优先用浏览器原生中文分词器，再用高峰词汇表合并被拆散的方言词
-    if (this.intlSeg) {
-      const raw = [];
-      for (const seg of this.intlSeg.segment(span)) {
-        if (seg.segment) raw.push(seg.segment);
+  posScore(tag, start, end, n) {
+    const p = this.posPriors[tag];
+    if (!p) return 0;
+    if (start === 0 && end === n) return (p[0] + p[2]) * 0.5;
+    if (start === 0) return p[0];
+    if (end === n) return p[2];
+    return p[1];
+  }
+
+  transScore(prevTag, curTag) {
+    return this.transitions.get(prevTag + '|' + curTag) || 0;
+  }
+
+  buildLattice(chars) {
+    const n = chars.length;
+    const lattice = Array.from({ length: n }, () => []);
+    const addEdge = (i, end, word, tag, emission, source) => {
+      const list = lattice[i];
+      for (let k = 0; k < list.length; k++) {
+        if (list[k].end === end && list[k].tag === tag) {
+          if (emission > list[k].emission) list[k] = { start: i, end, word, tag, emission, source };
+          return;
+        }
       }
-      // 二次扫描：合并论文词汇表多字词、AA 重叠词（如「卡卡/白白」）及「数词+万能量词只」
-      const merged = [];
-      let i = 0;
-      while (i < raw.length) {
-        let hit = '';
-        let step = 1;
-        if ([...raw[i]].length === 1) {
-          for (let k = Math.min(4, raw.length - i); k >= 2; k--) {
-            const cand = raw.slice(i, i + k).join('');
-            if (this.vocabWords.has(cand)) { hit = cand; step = k; break; }
-          }
-          if (!hit && i + 1 < raw.length && [...raw[i + 1]].length === 1) {
-            if (raw[i] === raw[i + 1] || (/^[一两三四五六七八九十几每]$/.test(raw[i]) && raw[i + 1] === '只')) {
-              hit = raw[i] + raw[i + 1];
-              step = 2;
-            }
+      list.push({ start: i, end, word, tag, emission, source });
+    };
+
+    // 1. Prefix-Trie DAG edges
+    for (let i = 0; i < n; i++) {
+      let j = i;
+      let frag = chars[i];
+      while (j < n && this.freq.has(frag)) {
+        const wt = this.freq.get(frag);
+        const L = j - i + 1;
+        if (wt > 0 && L >= 2) {
+          if (this.frozen.has(frag)) {
+            addEdge(i, j + 1, frag, 'frozen', -1.2 + 2.6 * (L - 1), 'frozen');
+          } else if (this.protected.has(frag)) {
+            addEdge(i, j + 1, frag, 'protected', -1.6 + 2.4 * (L - 1), 'protected');
+          } else {
+            let slotHits = 0;
+            for (const c of [...frag]) if (this.slotChars.has(c)) slotHits++;
+            const em = Math.log(wt) - this.logTotal + 1.65 * (L - 1) - 5.5 * slotHits;
+            addEdge(i, j + 1, frag, 'content', em, 'lexicon');
           }
         }
-        if (hit) { merged.push(hit); i += step; }
-        else { merged.push(raw[i]); i += 1; }
+        j++;
+        if (j < n) frag += chars[j];
       }
-      return merged;
-    }
-    // 兜底：基于论文词汇表正向最长匹配
-    const out = [];
-    let i = 0;
-    while (i < chars.length) {
-      let matched = '';
-      for (let L = Math.min(this.maxVocabLen, chars.length - i); L >= 2; L--) {
-        const sub = chars.slice(i, i + L).join('');
-        if (this.vocabWords.has(sub)) { matched = sub; break; }
+
+      // 2. Single-char functional slot or content edge
+      const ch = chars[i];
+      const slotCat = this.charSlot.get(ch);
+      if (slotCat) {
+        addEdge(i, i + 1, ch, 'slot:' + slotCat, -6.2, 'slot');
+      } else {
+        addEdge(i, i + 1, ch, 'content', -9.2, 'char');
       }
-      if (matched) { out.push(matched); i += [...matched].length; }
-      else { out.push(chars[i]); i += 1; }
+
+      // 3. Productive morphological edges
+      const m = this.morph;
+      if (m.redup && i + 2 <= n && chars[i] === chars[i + 1] && !this.slotChars.has(chars[i])) {
+        addEdge(i, i + 2, chars[i] + chars[i + 1], 'content', -5.4, 'morph:redup');
+        if (i + 3 <= n && m.dim.has(chars[i + 2])) {
+          addEdge(i, i + 3, chars[i] + chars[i + 1] + chars[i + 2], 'content', -4.0, 'morph:redup_dim');
+        }
+      }
+      if (i + 2 <= n && m.num.has(chars[i]) && m.clf.has(chars[i + 1]) &&
+          !this.slotChars.has(chars[i]) && !this.slotChars.has(chars[i + 1])) {
+        addEdge(i, i + 2, chars[i] + chars[i + 1], 'content', -4.8, 'morph:num_clf');
+      }
+      if (i + 2 <= n && m.sfpH.has(chars[i]) && m.sfpT.has(chars[i + 1]) &&
+          (i + 2 === n || (i + 3 === n && this.charSlot.get(chars[i + 2]) === 'pronoun'))) {
+        const w2 = chars[i] + chars[i + 1];
+        addEdge(i, i + 2, w2, this.frozen.has(w2) ? 'frozen' : 'slot:structural_final', -4.2, 'morph:sfp');
+      }
     }
-    return out;
+
+    // 4. Browser Intl.Segmenter modern-word candidates injected into the SAME DAG (with soft slot-cross penalty)
+    if (this.intlSeg) {
+      const clauseStr = chars.join('');
+      let charPos = 0;
+      for (const seg of this.intlSeg.segment(clauseStr)) {
+        const segChars = [...seg.segment];
+        const L = segChars.length;
+        if (L >= 2 && L <= 4) {
+          let slotHits = 0;
+          for (const c of segChars) if (this.slotChars.has(c)) slotHits++;
+          if (slotHits === 0) {
+            addEdge(charPos, charPos + L, seg.segment, 'content', -7.2 + 1.65 * (L - 1), 'intl:word');
+          } else {
+            addEdge(charPos, charPos + L, seg.segment, 'content', -8.0 + 1.5 * (L - 1) - 8.5 * slotHits, 'intl:word');
+          }
+        }
+        charPos += L;
+      }
+    }
+    return lattice;
   }
 
   segmentClause(clause) {
     const chars = [...clause];
     const n = chars.length;
-    const tokens = [];
-    let i = 0;
-    let bufStart = -1;
+    if (n === 0) return [];
+    const lattice = this.buildLattice(chars);
 
-    const flushBuf = (end) => {
-      if (bufStart < 0 || bufStart >= end) { bufStart = -1; return; }
-      const span = chars.slice(bufStart, end).join('');
-      bufStart = -1;
-      for (const tok of this.cutContentSpan(span)) {
-        if (tok) tokens.push({ text: tok, tag: 'content' });
-      }
-    };
+    // 2D Grammar-Guided Viterbi DP: dp[pos][tag]
+    const dp = Array.from({ length: n + 1 }, () => new Map());
+    const back = Array.from({ length: n + 1 }, () => new Map());
+    dp[0].set('BOS', 0);
 
-    while (i < n) {
-      // 1. Frozen dialect compounds
-      let matched = '';
-      for (let L = Math.min(this.maxFrozenLen, n - i); L >= 2; L--) {
-        const sub = chars.slice(i, i + L).join('');
-        if (this.frozen.has(sub)) { matched = sub; break; }
+    for (let i = 0; i < n; i++) {
+      if (dp[i].size === 0) continue;
+      for (const [prevTag, prevScore] of dp[i].entries()) {
+        for (const edge of lattice[i]) {
+          const tr = this.transScore(prevTag, edge.tag);
+          const ps = this.posScore(edge.tag, edge.start, edge.end, n);
+          const cand = prevScore + edge.emission + tr + ps;
+          const old = dp[edge.end].has(edge.tag) ? dp[edge.end].get(edge.tag) : -1e18;
+          if (cand > old) {
+            dp[edge.end].set(edge.tag, cand);
+            back[edge.end].set(edge.tag, { prevPos: i, prevTag, edge, tr, ps });
+          }
+        }
       }
-      if (matched) {
-        flushBuf(i);
-        tokens.push({ text: matched, tag: 'frozen' });
-        i += [...matched].length;
-        continue;
-      }
-      // 2. Protected modern words
-      for (let L = Math.min(this.maxProtectedLen, n - i); L >= 2; L--) {
-        const sub = chars.slice(i, i + L).join('');
-        if (this.protected.has(sub)) { matched = sub; break; }
-      }
-      if (matched) {
-        flushBuf(i);
-        tokens.push({ text: matched, tag: 'protected' });
-        i += [...matched].length;
-        continue;
-      }
-      // 3. Functional slot single char
-      const slotCat = this.charSlot.get(chars[i]);
-      if (slotCat) {
-        flushBuf(i);
-        tokens.push({ text: chars[i], tag: 'slot:' + slotCat });
-        i += 1;
-        continue;
-      }
-      // 4. Buffer content chars
-      if (bufStart < 0) bufStart = i;
-      i += 1;
     }
-    flushBuf(n);
-    return tokens;
+
+    let bestTag = null, bestScore = -1e18;
+    for (const [tag, sc] of dp[n].entries()) {
+      if (sc > bestScore) { bestScore = sc; bestTag = tag; }
+    }
+    const out = [];
+    let pos = n, curTag = bestTag;
+    while (pos > 0) {
+      const rec = back[pos].get(curTag);
+      out.push({
+        text: rec.edge.word,
+        tag: rec.edge.tag,
+        source: rec.edge.source,
+        emission: Number(rec.edge.emission.toFixed(2)),
+        transition: Number(rec.tr.toFixed(2)),
+        positional: Number(rec.ps.toFixed(2)),
+      });
+      pos = rec.prevPos;
+      curTag = rec.prevTag;
+    }
+    out.reverse();
+    return out;
   }
 
   segmentText(text) {
@@ -1082,7 +1154,11 @@ function showSegDetail(tok) {
   const vocabHits = VOCAB_MAP.get(tok.text) || [];
 
   let html = `<h3>词元解析：${tok.text} <span class="seg-tag ${meta.cls}" style="vertical-align:middle;margin-left:6px;padding:2px 8px;border-radius:999px;font-size:0.75rem;">${meta.label}</span></h3>`;
-  html += `<div style="font-size:0.86rem;color:var(--muted);margin-bottom:8px;">${note || meta.desc}</div>`;
+  html += `<div style="font-size:0.86rem;color:var(--muted);margin-bottom:6px;">${note || meta.desc}</div>`;
+  if (tok.source) {
+    const fmt = v => (v >= 0 ? '+' : '') + v.toFixed(2);
+    html += `<div style="font-size:0.78rem;color:var(--muted);margin-bottom:8px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;">Viterbi 路径分项 · 来源: <b>${tok.source}</b> · 发射 ${fmt(tok.emission)} · 语法转移 ${fmt(tok.transition)} · 句位先验 ${fmt(tok.positional)}</div>`;
+  }
 
   if (vocabHits.length > 0) {
     html += `<div style="font-size:0.84rem;color:var(--accent);font-weight:600;">论文客语词汇表收录：</div><div class="reading-list">`;
