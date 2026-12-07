@@ -3132,8 +3132,8 @@
 难得	nan2 det1	nan¹³ tɛt²²	巴不得	
 嫌之嫌北	sam2 zi1 sam2 bet1	sam¹³ tsi³³⁵ sam¹³ pɛt²²	嫌七嫌八	
 记紧	gi4 gin3	ki⁵³ kin²¹	记着	
-忘记开了	mong4 gi4 hoi1 qe2	mɔŋ⁵³ ki⁵³ hɔi³³⁵ ɛ¹³	忘记了	
-惗倒了	nem3 dau3 qe2	nɛm²¹ tau²¹ ɛ¹³	想起来了	
+忘记开矣	mong4 gi4 hoi1 qe2	mɔŋ⁵³ ki⁵³ hɔi³³⁵ ɛ¹³	忘记了	
+惗倒矣	nem3 dau3 qe2	nɛm²¹ tau²¹ ɛ¹³	想起来了	
 看小	kon4 thiau3	kʰɔn⁵³ θiau²¹	看不起，看低	
 看好	kon4 hau3	kʰɔn⁵³ hau²¹	看好，看着满意	
 偏心	pen1 thim1	pʰɛn³³⁵ θim³³⁵	偏心	
@@ -3221,7 +3221,7 @@
 啱身	ngam1 sin1	ŋam³³⁵ sin²²	合	
 合着	hap2 zok1	hap⁵⁵ tsɔk²²		
 僸使	kin1 thw3	kʰin³³⁵ θɿ²¹	耐用	
-恁久	nen1 giu3	nɛn³³⁵ kiu²¹	久（很久不见）	
+佇久	nen1 giu3	nɛn³³⁵ kiu²¹	久（很久不见）	
 紧急	gin3 gip1	kin²¹ kip²²	紧急	
 平安	pin2 qon1	pʰin¹³ ɔn³³⁵	平安	
 太平	tai4 pin2	tʰai⁵³ pʰin¹³	太平	
@@ -3375,7 +3375,7 @@
 半斤	ban4 gin1	pan⁵³ kin³³⁵	半斤	
 半桶	ban4 tung3	pan⁵³ tʰuŋ²¹	半桶	
 啲儿	dit2 r	tit⁵⁵ ṇ⁰	一点儿	
-恁多	nen1 do1	nɛn³³⁵ tɔ³³⁵	很多	
+佇多	nen1 do1	nɛn³³⁵ tɔ³³⁵	很多	
 紧多	gin3 do1	kin²¹ tɔ³³⁵	很多	
 大边	tai4 ben1	tʰai⁵³ pɛn³³⁵	大半（大半个）	
 一方长	jit1 pang1 cong2	it²² pʰaŋ³³⁵ tsʰɔŋ¹³	庹（两臂左右伸直的长度）	
@@ -3388,17 +3388,17 @@
 只钟	zak1 zung1	tsak²² tsuŋ³³⁵	点钟（一点钟）	
 下儿	han4 r	han⁵³ ṇ⁰	下（打一下）	
 吾人	ngai2 r	ŋai¹³ ṇ⁰	我们	
-尔人	nzian1 r	ȵan³³⁵ ṇ⁰	你们	
+汝人	nzian1 r	ȵan³³⁵ ṇ⁰	你们	
 渠人	gian1 r	kian³³⁵ ṇ⁰	他们	
 自家	zw3 ga1	tsɿ²¹ ka³³⁵	自己	
 鱼家	ngh2 ga1	ŋ̇¹³ ka³³⁵	别人	
 人家	nzin2 ga1	ȵin¹³ ka³³⁵	人家	
 大家	tai4 ga1	tʰai⁵³ ka³³⁵	大家	
 吾人两只人	ngai2 r liong3 zak1 nzin2	ŋai¹³ ṇ⁰ liɔŋ²¹ tsak²² ȵin¹³	我们俩	
-尔人两只人	nzian1 r liong3 zak1 nzin2	ȵan³³⁵ ṇ⁰ liɔŋ²¹ tsak²² ȵin¹³	你们俩	
+汝人两只人	nzian1 r liong3 zak1 nzin2	ȵan³³⁵ ṇ⁰ liɔŋ²¹ tsak²² ȵin¹³	你们俩	
 渠人两只人	gian1 r liong3 zak1 nzin2	kian³³⁵ ṇ⁰ liɔŋ²¹ tsak²² ȵin¹³	他们俩	
 一只	jit1 zak1	it²² tsak²²	这个	
-亟只	tang4 zak1	tʰaŋ⁵³ tsak²²	这个	
+埕只	tang4 zak1	tʰaŋ⁵³ tsak²²	这个	
 咁样	gan3 nziong4	kan²¹ ȵɔŋ⁵³	这么（这么做）	
 一埕	jit1 tang4	it²² tʰaŋ⁵³	这里	
 一啲	jit1 dit2	it²² tit⁵⁵	这些	
@@ -3409,10 +3409,10 @@
 哪日	nai4 nzit1	nai⁵³ ȵit²²	每（每天）	
 哪人	nai4 nzin2	nai⁵³ ȵin¹³	谁	
 哪人	nan2 nzin2	nan¹³ ȵin¹³	谁	
-那人	na2 nzin2	na¹³ ȵin¹³	谁	
+哪人	na2 nzin2	na¹³ ȵin¹³	谁	
 哪人	na4 nzin2	na⁵³ ȵin¹³	谁	
-木该	muk1 gai2	muk²² kai¹³	什么	
-做木该	zo4 muk1 gai2	tsɔ⁵³ muk²² kai¹³	为什么	
+木該	muk1 gai2	muk²² kai¹³	什么	
+做木該	zo4 muk1 gai2	tsɔ⁵³ muk²² kai¹³	为什么	
 做儿該	zo4 r gai2	tsɔ⁵³ ŋ̇⁰ kai¹³	为什么	
 哪样	nai4 jong4	nai⁵³ iɔŋ⁵³	怎么	
 让边样	nziong4 ben1 jong4	ȵɔŋ⁵³ pɛn³³⁵ iɔŋ⁵³	怎么	
@@ -3454,7 +3454,7 @@
 好得	hau3 det1	hau²¹ tɛt²²	幸亏（幸亏没有打破）	
 可能	ko3 nen2	kʰɔ²¹ nɛn¹³	可能（今天可能下雨）	
 吂曾	men2 ten2	mɛn¹³ tʰɛn¹³	未曾	
-吂曾	mau2 ten2	mau¹³ tʰɛn¹³	未曾	
+冇曾	mau2 ten2	mau¹³ tʰɛn¹³	未曾	
 可以	ko3 ji1	kʰɔ²¹ i³³⁵	可以（可以进来）	
 大概	tai4 koi3	tʰai⁵³ kʰɔi²¹	大约（她大约十八岁）	
 好像	hau3 ciong4	hau²¹ tsʰiɔŋ⁵³	好像	

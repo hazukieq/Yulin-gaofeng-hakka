@@ -3143,8 +3143,8 @@ use_preset_vocabulary: false
 难得	nan2 det1	100
 嫌之嫌北	sam2 zi1 sam2 bet1	100
 记紧	gi4 gin3	100
-忘记开了	mong4 gi4 hoi1 qe2	100
-惗倒了	nem3 dau3 qe2	100
+忘记开矣	mong4 gi4 hoi1 qe2	100
+惗倒矣	nem3 dau3 qe2	100
 看小	kon4 thiau3	100
 看好	kon4 hau3	100
 偏心	pen1 thim1	100
@@ -3232,7 +3232,7 @@ use_preset_vocabulary: false
 啱身	ngam1 sin1	100
 合着	hap2 zok1	100
 僸使	kin1 thw3	90
-恁久	nen1 giu3	90
+佇久	nen1 giu3	90
 紧急	gin3 gip1	100
 平安	pin2 qon1	100
 太平	tai4 pin2	100
@@ -3386,7 +3386,7 @@ use_preset_vocabulary: false
 半斤	ban4 gin1	100
 半桶	ban4 tung3	100
 啲儿	dit2 r	100
-恁多	nen1 do1	90
+佇多	nen1 do1	90
 紧多	gin3 do1	100
 大边	tai4 ben1	100
 一方长	jit1 pang1 cong2	90
@@ -3399,17 +3399,17 @@ use_preset_vocabulary: false
 只钟	zak1 zung1	100
 下儿	han4 r	100
 吾人	ngai2 r	100
-尔人	nzian1 r	90
+汝人	nzian1 r	90
 渠人	gian1 r	90
 自家	zw3 ga1	100
 鱼家	ngh2 ga1	100
 人家	nzin2 ga1	100
 大家	tai4 ga1	100
 吾人两只人	ngai2 r liong3 zak1 nzin2	100
-尔人两只人	nzian1 r liong3 zak1 nzin2	90
+汝人两只人	nzian1 r liong3 zak1 nzin2	90
 渠人两只人	gian1 r liong3 zak1 nzin2	90
 一只	jit1 zak1	100
-亟只	tang4 zak1	100
+埕只	tang4 zak1	100
 咁样	gan3 nziong4	100
 一埕	jit1 tang4	100
 一啲	jit1 dit2	100
@@ -3420,10 +3420,10 @@ use_preset_vocabulary: false
 哪日	nai4 nzit1	100
 哪人	nai4 nzin2	100
 哪人	nan2 nzin2	100
-那人	na2 nzin2	90
+哪人	na2 nzin2	90
 哪人	na4 nzin2	100
-木该	muk1 gai2	90
-做木该	zo4 muk1 gai2	90
+木該	muk1 gai2	90
+做木該	zo4 muk1 gai2	90
 做儿該	zo4 r gai2	90
 哪样	nai4 jong4	100
 让边样	nziong4 ben1 jong4	100
@@ -3465,7 +3465,7 @@ use_preset_vocabulary: false
 好得	hau3 det1	100
 可能	ko3 nen2	100
 吂曾	men2 ten2	100
-吂曾	mau2 ten2	100
+冇曾	mau2 ten2	100
 可以	ko3 ji1	100
 大概	tai4 koi3	100
 好像	hau3 ciong4	100

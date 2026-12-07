@@ -89,8 +89,8 @@
 87	211	哪一本书是你的？	nai⁵³ pun²¹ su³³⁵ hɛ⁵³ ȵa³³⁵ kɛ²¹?	nai4 bun3 su1 he4 nzia1 ge3?	哪本书係汝个？
 88	211	哪里有水？	nai⁵³ tʰaŋ⁵³ iu³³⁵ sui²¹?	nai4 tang4 jiu1 sui3?	哪埕有水？
 89	211	这是什么花？	tit⁵⁵ hɛ⁵³ ŋ̇²¹ kai¹³ fa³³⁵?	dit2 he4 ngh3 gai2 fa1?	啲係儿該花？
-90	211	什么都没有？	muk²² kai¹³ tu³³⁵ mau¹³ iu³³⁵?	muk1 gai2 du1 mau2 jiu1?	木该都冇有？
-91	212	有什么给什么？	iu³³⁵ muk²² kai¹³ pun³³⁵ muk²² kai¹³?	jiu1 muk1 gai2 bun1 muk1 gai2?	有木该分木该？
+90	211	什么都没有？	muk²² kai¹³ tu³³⁵ mau¹³ iu³³⁵?	muk1 gai2 du1 mau2 jiu1?	木該都冇有？
+91	212	有什么给什么？	iu³³⁵ muk²² kai¹³ pun³³⁵ muk²² kai¹³?	jiu1 muk1 gai2 bun1 muk1 gai2?	有木該分木該？
 92	212	他为什么不来？	ki¹³ tsɔ⁵³ ŋ̇²¹ kai¹³ mau¹³ lɔi¹³?	gi2 zo4 ngh3 gai2 mau2 loi2?	其做儿該冇来？
 93	212	怎样做才好呢？	nai⁵³ iɔŋ⁵³ tsɔ⁵³ tsaŋ⁵³ hau²¹ ni³³⁵?	nai4 jong4 zo4 zang4 hau3 ni1?	哪样做正好呢？
 94	212	你想怎么样就怎么样？	ȵi¹³ θiɔŋ²¹ nai⁵³ iɔŋ⁵³ tsu⁵³ nai⁵³ iɔŋ⁵³? /ȵi¹³ θiɔŋ²¹ nɔŋ⁵³ pɛn³³⁵ iɔŋ⁵³ tsu⁵³ nɔŋ⁵³ pɛn³³⁵ iɔŋ⁵³?	nzi2 thiong3 nai4 jong4 zu4 nai4 jong4? /nzi2 thiong3 nong4 ben1 jong4 zu4 nong4 ben1 jong4?	尔想哪样著哪样？/尔想让边样著让边样？
@@ -180,7 +180,7 @@
 178	220	拿来给我看看。	na³³⁵ lɔi¹³ pun³³⁵ ŋai¹³ kʰɔn⁵³ kʰɔn⁵³。	na1 loi2 bun1 ngai2 kon4 kon4。	拿来分吾看看。
 179	220	我想想看。	ŋai¹³ nɛm²¹ nɛm²¹ kʰɔn⁵³。	ngai2 nem3 nem3 kon4。	吾惗惗看。
 180	220	咱们出去走走。	ŋai¹³ ṇ⁰ tsʰut²² si⁵³ haŋ¹³ haŋ¹³。	ngai2 r cut1 si4 hang2 hang2。	吾人出去行行。
-181	221	他们进进出出的做什么？	kian³³⁵ ṇ⁰ haŋ¹³ tsʰut²² haŋ¹³ lɔk⁵⁵ tsɔ⁵³ muk²² kai¹³?	gian1 r hang2 cut1 hang2 lok2 zo4 muk1 gai2?	渠人行出行落做木该？
+181	221	他们进进出出的做什么？	kian³³⁵ ṇ⁰ haŋ¹³ tsʰut²² haŋ¹³ lɔk⁵⁵ tsɔ⁵³ muk²² kai¹³?	gian1 r hang2 cut1 hang2 lok2 zo4 muk1 gai2?	渠人行出行落做木該？
 182	221	人们来来往往的像赶集一样。	it²² tit⁵⁵ ȵin¹³ lɔi¹³ lɔi¹³ vɔŋ³³⁵ vɔŋ³³⁵ lau³³⁵ si⁵³ si³³⁵ kan²¹ ȵɔŋ⁵³。	jit1 dit2 nzin2 loi2 loi2 vong1 vong1 lau1 si4 si1 gan3 nziong4。	一啲人来来往往捞去圩咁样。
 183	221	他大摇大摆地走过去。	ki¹³ tʰai⁵³ iau¹³ tʰai⁵³ pai²¹ kɛ²¹ haŋ¹³ kɔ⁵³ si⁵³。	gi2 tai4 jau2 tai4 bai3 ge3 hang2 go4 si4。	其大摇大摆个行过去。
 184	221	咚咚！谁敲门？	tuk²² tuk²²! na¹³ ȵin¹³ kʰau⁵³ mun¹³?	duk1 duk1! na2 nzin2 kau4 mun2?	督督！哪人敲门？
