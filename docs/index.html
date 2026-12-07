@@ -178,6 +178,79 @@
   .loading { text-align: center; padding: 24px; color: var(--muted); }
   footer { text-align: center; font-size: 0.82rem; color: var(--muted); padding: 16px; border-top: 1px solid var(--border); }
   footer a { color: var(--accent); text-decoration: none; }
+
+  /* ─── 文法分割展示样式 ─── */
+  .seg-legend {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px;
+    padding: 10px 12px; background: #fbfaf7; border: 1px solid var(--border);
+    border-radius: 8px; font-size: 0.78rem; align-items: center;
+  }
+  .seg-legend-item { display: inline-flex; align-items: center; gap: 5px; }
+  .seg-dot { width: 10px; height: 10px; border-radius: 3px; display: inline-block; }
+
+  .seg-flow {
+    display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px;
+    padding: 14px; background: #fcfbf8; border: 1px solid var(--border);
+    border-radius: 8px; align-items: flex-end; min-height: 76px;
+  }
+  .seg-tok {
+    display: inline-flex; flex-direction: column; align-items: center;
+    padding: 6px 10px 5px; border-radius: 8px; border: 1.5px solid var(--border);
+    background: #fff; cursor: pointer; transition: transform 0.1s, box-shadow 0.15s;
+    min-width: 44px;
+  }
+  .seg-tok:hover { transform: translateY(-1px); box-shadow: 0 3px 8px rgba(0,0,0,0.07); }
+  .seg-tok.selected { box-shadow: 0 0 0 2.5px var(--accent); }
+  .seg-tok.punct {
+    min-width: 20px; border: none; background: transparent; cursor: default;
+    padding: 6px 2px; font-size: 1.2rem; color: var(--muted);
+  }
+  .seg-tok.punct:hover { transform: none; box-shadow: none; }
+  .seg-py { font-size: 0.74rem; color: var(--muted); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; margin-bottom: 1px; }
+  .seg-txt { font-size: 1.22rem; font-weight: 600; line-height: 1.3; letter-spacing: 0.03em; }
+  .seg-tag { font-size: 0.68rem; padding: 1px 6px; border-radius: 999px; margin-top: 3px; font-weight: 600; white-space: nowrap; }
+
+  /* 语法层级配色 */
+  .tier-frozen { border-color: #2c5e4f; background: #eef7f4; }
+  .tier-frozen .seg-tag { background: #2c5e4f; color: #fff; }
+  .tier-protected { border-color: #3b6ea5; background: #eef4fb; }
+  .tier-protected .seg-tag { background: #3b6ea5; color: #fff; }
+  .tier-slot-aspect_complement { border-color: #c86d1f; background: #fdf3e7; }
+  .tier-slot-aspect_complement .seg-tag { background: #c86d1f; color: #fff; }
+  .tier-slot-structural_final { border-color: #7c4d99; background: #f5eef9; }
+  .tier-slot-structural_final .seg-tag { background: #7c4d99; color: #fff; }
+  .tier-slot-focus_negation_prep { border-color: #b83b3b; background: #fbeeee; }
+  .tier-slot-focus_negation_prep .seg-tag { background: #b83b3b; color: #fff; }
+  .tier-slot-modal_core_verb { border-color: #3f51b5; background: #eef0fb; }
+  .tier-slot-modal_core_verb .seg-tag { background: #3f51b5; color: #fff; }
+  .tier-slot-degree_demonstrative { border-color: #8f7216; background: #faf5e1; }
+  .tier-slot-degree_demonstrative .seg-tag { background: #8f7216; color: #fff; }
+  .tier-slot-pronoun { border-color: #0e7c86; background: #e8f6f8; }
+  .tier-slot-pronoun .seg-tag { background: #0e7c86; color: #fff; }
+  .tier-content { border-color: #d6d0c4; background: #ffffff; }
+  .tier-content .seg-tag { background: #ede9e0; color: #555; }
+
+  .seg-plain-box {
+    margin-top: 10px; padding: 10px 12px; border-radius: 8px;
+    background: #f4f1ea; font-size: 0.9rem; word-break: break-all;
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; align-items: center;
+  }
+  .seg-plain-text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--text); }
+  .seg-stats { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.8rem; color: var(--muted); }
+  .seg-stats span { background: #f4f1ea; padding: 2px 9px; border-radius: 999px; }
+
+  .golden-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 8px; margin-top: 10px;
+  }
+  .golden-item {
+    border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px;
+    background: #fbfaf7; cursor: pointer; font-size: 0.84rem;
+    transition: border-color 0.15s, background 0.15s;
+  }
+  .golden-item:hover { border-color: var(--accent); background: var(--accent-light); }
+  .golden-item .g-sent { font-weight: 600; color: var(--text); margin-bottom: 3px; }
+  .golden-item .g-toks { color: var(--muted); font-size: 0.78rem; }
 </style>
 </head>
 <body>
@@ -193,7 +266,8 @@
 <div class="container">
   <div class="tabs">
     <button class="tab-btn active" data-tab="sentence">整句查音 &amp; 中古推导</button>
-    <button class="tab-btn" data-tab="vocab">客语词汇检索 (3,475)</button>
+    <button class="tab-btn" data-tab="grammar">客语文法分割展示</button>
+    <button class="tab-btn" data-tab="vocab" id="vocabTabBtn">客语词汇检索</button>
     <button class="tab-btn" data-tab="deriver">中古音韵地位推导器</button>
     <button class="tab-btn" data-tab="guide">拼音方案 &amp; 演变速查</button>
     <button class="tab-btn" data-tab="about">高峰概况与方言简介</button>
@@ -208,7 +282,7 @@
           <span style="font-size:0.84rem;color:var(--muted);">示例：</span>
           <button class="btn preset" data-text="床前明月光，疑是地上霜。举头望明月，低头思故乡。">静夜思</button>
           <button class="btn preset" data-text="高峰客语音韵系统及拼音方案">拼音方案标题</button>
-          <button class="btn preset" data-text="𠊎人去赶墟，买啲劏猪佬嘅肉转去煮。">客语例句</button>
+          <button class="btn preset" data-text="吾人去赶墟，买啲劏猪佬个肉转去煮。">客语例句</button>
         </div>
         <div class="btn-group">
           <button class="btn mode-btn active-mode" data-mode="both">拼音 + IPA</button>
@@ -224,6 +298,63 @@
       </div>
 
       <div id="charDetail" class="detail-box" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- TAB 1.5: Grammar Functional-Slot Segmentation -->
+  <div class="panel" id="panel-grammar">
+    <div class="card">
+      <textarea id="grammarInput" placeholder="输入任意高峰客家话句子，实时执行四层功能槽文法切分（凝固方言词 → 现代保护词 → 六大语法功能槽剥离 → 词库/实词切分）...">在学校学开好多专业个课程矣，吾穰我个实现思路写开下来，无然个话时间真个白白整噻开吆。</textarea>
+      <div class="toolbar">
+        <div class="btn-group">
+          <span style="font-size:0.84rem;color:var(--muted);">例句：</span>
+          <button class="btn gram-preset" data-text="在学校学开好多专业个课程矣，吾穰我个实现思路写开下来，无然个话时间真个白白整噻开吆。">综合句法</button>
+          <button class="btn gram-preset" data-text="老妹连阿婆讲个话著无听得识，吾吂曾食饭才，尔也去靡？">否定与疑问</button>
+          <button class="btn gram-preset" data-text="我个东西着哪人摞矣？吾人去赶墟，买啲猪肉转屋家煮先啰！">被动与双宾</button>
+          <button class="btn gram-preset" data-text="开始开发软件不过个人无法分开，制作亟只软件个动机係非常之单纯个。">现代词保护</button>
+          <button class="btn gram-preset" data-text="还无知爱做木該才哇吾，根本著吂去学嘛吾，忘齐欸矣！">右移主语与复合语气</button>
+        </div>
+        <div class="btn-group">
+          <button class="btn active-mode" id="segTogglePy">显示拼音</button>
+          <button class="btn active-mode" id="segToggleTag">显示语法槽</button>
+          <button class="btn primary" id="segCopyBtn">复制切分</button>
+        </div>
+      </div>
+
+      <div class="seg-legend">
+        <strong style="color:var(--text);">图例（四层切分）：</strong>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#2c5e4f;"></i>凝固方言词</span>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#3b6ea5;"></i>现代保护词</span>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#c86d1f;"></i>体貌/补语槽</span>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#7c4d99;"></i>结构/语气槽</span>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#b83b3b;"></i>焦点/否定/介词槽</span>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#3f51b5;"></i>情态/核心动词槽</span>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#8f7216;"></i>程度/指示槽</span>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#0e7c86;"></i>人称/疑问代词槽</span>
+        <span class="seg-legend-item"><i class="seg-dot" style="background:#bdb6a8;"></i>实词词干</span>
+      </div>
+
+      <div id="segFlow" class="seg-flow">
+        <div class="loading">文法配置加载中...</div>
+      </div>
+
+      <div class="seg-stats" id="segStats"></div>
+      <div class="seg-plain-box">
+        <span class="seg-plain-text" id="segPlain"></span>
+      </div>
+
+      <div id="segDetail" class="detail-box" style="display:none;"></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
+        <h3 style="margin:0;font-size:1.02rem;color:var(--accent);">黄金回归测试语料（点击载入上方切分器）</h3>
+        <span id="goldenSummary" style="font-size:0.82rem;color:var(--muted);"></span>
+      </div>
+      <p style="margin:6px 0 8px;font-size:0.84rem;color:var(--muted);">
+        切分规则与 <code>hakka_gaofeng.yaml</code> 完全同源：优先最长匹配凝固方言词与含功能字的现代汉语保护词（避免「开始/不过/无法/分开」被误拆），再按六类语法功能槽剥离虚词，最后对实词段结合论文词汇表与浏览器中文分词器切分。
+      </p>
+      <div id="goldenGrid" class="golden-grid"></div>
     </div>
   </div>
 
@@ -647,23 +778,390 @@ function ipaToPinyin(ini, rhy, tone) {
 
 // ─── 2. 应用状态与交互 ───────────────────────────────────────────────
 let DB = null;
+let GRAM = null;
+let VOCAB_MAP = new Map();
+let GRAM_STATE = { showPy: true, showTag: true, lastTokens: [] };
 let displayMode = 'both';
 let lastRenderItems = [];
 
+const SLOT_META = {
+  frozen: { label: '凝固方言词', cls: 'tier-frozen', desc: '高峰客语高频固定多字词（最长匹配不可拆分）' },
+  protected: { label: '现代保护词', cls: 'tier-protected', desc: '含功能字的现代汉语/书面语固定词（防止被方言功能槽误拆）' },
+  'slot:aspect_complement': { label: '体貌/补语', cls: 'tier-slot-aspect_complement', desc: '动词体貌与结果补语标记（开/紧/倒/过/忒/噻）' },
+  'slot:structural_final': { label: '结构/语气', cls: 'tier-slot-structural_final', desc: '结构助词「个」及句末体貌/情态语气词（矣/才/哇/吆/噜等）' },
+  'slot:focus_negation_prep': { label: '焦点/否定/介', cls: 'tier-slot-focus_negation_prep', desc: '焦点副词（著/正/佟）、否定词（无/冇/吂/莫/弥/靡）及介词（着/分/捞/喊/穰）' },
+  'slot:modal_core_verb': { label: '情态/核心动', cls: 'tier-slot-modal_core_verb', desc: '高频情态与方言核心动词（爱/孬/嫽/惗/睥）' },
+  'slot:degree_demonstrative': { label: '程度/指示', cls: 'tier-slot-degree_demonstrative', desc: '程度副词（佇/恁/偌/咁/蛮）与指示词（介/亚）' },
+  'slot:pronoun': { label: '人称/疑问代', cls: 'tier-slot-pronoun', desc: '人称代词格位形式（吾/尔/汝/其/渠）与疑问代词（該）' },
+  content: { label: '实词词干', cls: 'tier-content', desc: '普通实词或词组（结合论文词汇表与词界切分）' },
+};
+
+const GRAMMAR_NOTES = {
+  '开': '完成体标记（hoi1 / hɔi³³⁵），位于动宾间或动补后，常与句末「矣」共现（V+开+O+矣）。',
+  '紧': '持续体标记（gin3 / kin²¹），表动作持续或状态存续，可扩展至静态动词（有紧）。',
+  '倒': '结果达成补语（dau3 / tau²¹，上声），与去声趋向终点「到」（dau4 / tau⁵³）异调分化。',
+  '噻': '耗尽体/完结补语（thai1 / θai³³⁵，齿间清擦音），表全部、彻底耗尽（如「整噻开」）。',
+  '个': '结构助词（ge3 / kɛ²¹），四合一承担定语、状语（「地」）、名物化与句末判断强调。',
+  '矣': '句末状态变化/完成语气词（qe2 / ɛ¹³），常与「开」共现，亦可叠加「欸矣」「矣哇」等复合尾缀。',
+  '欸矣': '同音异调强调完成复合尾缀（qe1 qe2 / ɛ³³⁵ ɛ¹³），在完成义上叠加主观确凿语气。',
+  '才': '未然/强调句末语气词（coi2 / tsʰɔi¹³），常与「吂」呼应（吾吂去才）。',
+  '吆': '限定/让步语气词（jau1 / iau³³⁵），表“只……而已”或让步“虽然……”。',
+  '著': '高频焦点/顺承副词（就），兼作条件/无条件复句关连词（著得、著係）。',
+  '着': '原生被动介词（cok2 / tsʰɔk⁵⁵），结构为「着+(施事)+V」（着其食矣、着哪人摞矣）。',
+  '穰': '原生处置介词（nziong1 / ȵɔŋ³³⁵），源自「酿豆腐」操作动作语法化，相当于普通话「把」。',
+  '分': '给予动词及被动/使役介词（bun1 / pun³³⁵），双宾语严格采用直宾在前「V+物+分+人」。',
+  '无': '书面与抽象否定主力（mo2/vu2 / mɔ¹³/vu¹³），亦构成前置否定可能补语（无听得识）。',
+  '冇': '口语事实否定主力（mau2 / mau¹³），兼作是非问句尾（S+VP+冇？）。',
+  '吂': '未然否定副词（men2 / mɛn¹³），专用于未完成动词前，句末可构成未然是非问。',
+  '吂曾': '未然否定凝固双音词（men2 ten2 / mɛn¹³ tʰɛn¹³），义为“尚未、还没曾”。',
+  '弥': '假设/反面推论否定词（me1 / mɛ³³⁵），常构成「弥係」（免得/否则）。',
+  '靡': '委婉否定与确认反问词（me2 / mɛ¹³），如「靡係」「尔也去靡？」。',
+  '佇': '高频程度副词（nen1 / nɛn³³⁵），表“很/非常”（佇好、佇多），与「恁」义同音异。',
+  '恁': '程度副词（nim1/nzim1 / nim³³⁵/ȵim³³⁵），表“很/真”（恁势、恁靓）。',
+  '偌': '程度副词（nzia4 / ȵa⁵³），修饰形容词或心理动词（偌多、偌感叹）。',
+  '咁': '方式/程度指示词（gam3/gan3 / kam²¹/kan²¹），表“这么/那么”。',
+  '亟': '近指指示代词（git1 / kit²²），疑似由数词「一」语流音变产生，常组「亟只」「亟埕」。',
+  '亟只': '近指指量凝固词（这个），「只」为高峰客语万能量词。',
+  '爱': '核心情态动词（oi4 / ɔi⁵³，要/必须），亦可语法化为使役动词（爱吾冇得冇……）。',
+  '孬': '心理核心动词（害怕/怕），如「孬打针」「孬死尔」。',
+  '嫽': '方言核心动词（玩耍/游玩），如「去我家嫽」「冇得嫽倒」。',
+  '惗': '心理核心动词（想/思考），如「紧惗紧觉得」「惗得出」。',
+  '睥': '视觉核心动词（看/望），如「睥倒」。',
+  '吾': '第一人称主/宾格（ngai2 / ŋai¹³），常发生主语右移追补至句末语气词之后。',
+  '吾人': '第一人称复数（ngai2 r / ŋai¹³ ṇ⁰），后缀由「人」弱化缩合而成。',
+  '尔': '第二人称主/宾格（nzi2 / ȵi¹³），与领属格「汝」（nza1）严格区分。',
+  '汝': '第二人称领属/定语格（nza1 / ȵa³³⁵），如「汝鞋」「汝人」。',
+  '其': '第三人称主/宾格（gi2 / ki¹³），与领属格「渠」（gia1）严格区分。',
+  '渠': '第三人称领属/定语格（gia1 / kia³³⁵），如「渠家」「渠人」。',
+  '該': '疑问代词（什么），常作否定/假设虚指（吂做該事、无有該办法）。',
+  '木該': '疑问代词「什么」，兼作列举助词（“什么的/等等”）。',
+  '无听得识': '前置否定可能补语凝固式（听不懂），体现高峰客语「无+V+得+C」高频语序。',
+  '无然个话': '反面推论连词（否则/不然的话）。',
+};
+
+class DialectSegmenterJS {
+  constructor(profile, vocabList) {
+    this.frozen = new Set(profile.frozen_compounds || []);
+    this.protected = new Set(profile.protected_words || []);
+    this.charSlot = new Map();
+    for (const [cat, chars] of Object.entries(profile.functional_slots || {})) {
+      for (const ch of [...chars]) {
+        if (!this.charSlot.has(ch)) this.charSlot.set(ch, cat);
+      }
+    }
+    this.maxFrozenLen = 0;
+    for (const w of this.frozen) if ([...w].length > this.maxFrozenLen) this.maxFrozenLen = [...w].length;
+    this.maxProtectedLen = 0;
+    for (const w of this.protected) if ([...w].length > this.maxProtectedLen) this.maxProtectedLen = [...w].length;
+
+    this.vocabWords = new Set();
+    this.maxVocabLen = 0;
+    for (const row of (vocabList || [])) {
+      const w = row[0];
+      const len = [...w].length;
+      if (len >= 2 && len <= 6) {
+        this.vocabWords.add(w);
+        if (len > this.maxVocabLen) this.maxVocabLen = len;
+      }
+    }
+    this.intlSeg = (typeof Intl !== 'undefined' && Intl.Segmenter)
+      ? new Intl.Segmenter('zh-CN', { granularity: 'word' })
+      : null;
+  }
+
+  cutContentSpan(span) {
+    const chars = [...span];
+    if (chars.length <= 1) return span ? [span] : [];
+    // 优先用浏览器原生中文分词器，再用高峰词汇表合并被拆散的方言词
+    if (this.intlSeg) {
+      const raw = [];
+      for (const seg of this.intlSeg.segment(span)) {
+        if (seg.segment) raw.push(seg.segment);
+      }
+      // 二次扫描：合并论文词汇表多字词、AA 重叠词（如「卡卡/白白」）及「数词+万能量词只」
+      const merged = [];
+      let i = 0;
+      while (i < raw.length) {
+        let hit = '';
+        let step = 1;
+        if ([...raw[i]].length === 1) {
+          for (let k = Math.min(4, raw.length - i); k >= 2; k--) {
+            const cand = raw.slice(i, i + k).join('');
+            if (this.vocabWords.has(cand)) { hit = cand; step = k; break; }
+          }
+          if (!hit && i + 1 < raw.length && [...raw[i + 1]].length === 1) {
+            if (raw[i] === raw[i + 1] || (/^[一两三四五六七八九十几每]$/.test(raw[i]) && raw[i + 1] === '只')) {
+              hit = raw[i] + raw[i + 1];
+              step = 2;
+            }
+          }
+        }
+        if (hit) { merged.push(hit); i += step; }
+        else { merged.push(raw[i]); i += 1; }
+      }
+      return merged;
+    }
+    // 兜底：基于论文词汇表正向最长匹配
+    const out = [];
+    let i = 0;
+    while (i < chars.length) {
+      let matched = '';
+      for (let L = Math.min(this.maxVocabLen, chars.length - i); L >= 2; L--) {
+        const sub = chars.slice(i, i + L).join('');
+        if (this.vocabWords.has(sub)) { matched = sub; break; }
+      }
+      if (matched) { out.push(matched); i += [...matched].length; }
+      else { out.push(chars[i]); i += 1; }
+    }
+    return out;
+  }
+
+  segmentClause(clause) {
+    const chars = [...clause];
+    const n = chars.length;
+    const tokens = [];
+    let i = 0;
+    let bufStart = -1;
+
+    const flushBuf = (end) => {
+      if (bufStart < 0 || bufStart >= end) { bufStart = -1; return; }
+      const span = chars.slice(bufStart, end).join('');
+      bufStart = -1;
+      for (const tok of this.cutContentSpan(span)) {
+        if (tok) tokens.push({ text: tok, tag: 'content' });
+      }
+    };
+
+    while (i < n) {
+      // 1. Frozen dialect compounds
+      let matched = '';
+      for (let L = Math.min(this.maxFrozenLen, n - i); L >= 2; L--) {
+        const sub = chars.slice(i, i + L).join('');
+        if (this.frozen.has(sub)) { matched = sub; break; }
+      }
+      if (matched) {
+        flushBuf(i);
+        tokens.push({ text: matched, tag: 'frozen' });
+        i += [...matched].length;
+        continue;
+      }
+      // 2. Protected modern words
+      for (let L = Math.min(this.maxProtectedLen, n - i); L >= 2; L--) {
+        const sub = chars.slice(i, i + L).join('');
+        if (this.protected.has(sub)) { matched = sub; break; }
+      }
+      if (matched) {
+        flushBuf(i);
+        tokens.push({ text: matched, tag: 'protected' });
+        i += [...matched].length;
+        continue;
+      }
+      // 3. Functional slot single char
+      const slotCat = this.charSlot.get(chars[i]);
+      if (slotCat) {
+        flushBuf(i);
+        tokens.push({ text: chars[i], tag: 'slot:' + slotCat });
+        i += 1;
+        continue;
+      }
+      // 4. Buffer content chars
+      if (bufStart < 0) bufStart = i;
+      i += 1;
+    }
+    flushBuf(n);
+    return tokens;
+  }
+
+  segmentText(text) {
+    const out = [];
+    const re = /([\u3400-\u9fff\uf900-\ufaff\u{20000}-\u{2ffff}]+)|([^\u3400-\u9fff\uf900-\ufaff\u{20000}-\u{2ffff}]+)/gu;
+    let m;
+    while ((m = re.exec(text)) !== null) {
+      if (m[1]) {
+        out.push(...this.segmentClause(m[1]));
+      } else if (m[2]) {
+        for (const ch of [...m[2]]) {
+          if (ch === '\n') out.push({ text: '\n', tag: 'newline' });
+          else if (ch.trim()) out.push({ text: ch, tag: 'punct' });
+        }
+      }
+    }
+    return out;
+  }
+}
+
+let SEGMENTER = null;
+
+function getTokenPinyin(tokText) {
+  if (VOCAB_MAP.has(tokText)) {
+    return VOCAB_MAP.get(tokText)[0][1];
+  }
+  const pys = [];
+  for (const ch of [...tokText]) {
+    const { att, derived } = lookupChar(ch);
+    if (att.length > 0) pys.push(att[0][0]);
+    else if (derived.length > 0) pys.push(derived[0].py);
+    else pys.push('?');
+  }
+  return pys.join(' ');
+}
+
+function renderGrammar() {
+  if (!SEGMENTER) return;
+  const text = document.getElementById('grammarInput').value;
+  const tokens = SEGMENTER.segmentText(text);
+  GRAM_STATE.lastTokens = tokens;
+
+  const flow = document.getElementById('segFlow');
+  flow.innerHTML = '';
+  const counts = { frozen: 0, protected: 0, slot: 0, content: 0 };
+  let firstClickable = null;
+
+  tokens.forEach(tok => {
+    if (tok.tag === 'newline') {
+      const br = document.createElement('div');
+      br.style.flexBasis = '100%';
+      br.style.height = '0';
+      flow.appendChild(br);
+      return;
+    }
+    if (tok.tag === 'punct') {
+      const el = document.createElement('div');
+      el.className = 'seg-tok punct';
+      el.textContent = tok.text;
+      flow.appendChild(el);
+      return;
+    }
+
+    if (tok.tag === 'frozen') counts.frozen++;
+    else if (tok.tag === 'protected') counts.protected++;
+    else if (tok.tag.startsWith('slot:')) counts.slot++;
+    else counts.content++;
+
+    const meta = SLOT_META[tok.tag] || SLOT_META.content;
+    const py = GRAM_STATE.showPy ? getTokenPinyin(tok.text) : '';
+    const el = document.createElement('div');
+    el.className = `seg-tok ${meta.cls}`;
+    el.innerHTML = `
+      ${GRAM_STATE.showPy ? `<span class="seg-py">${py}</span>` : ''}
+      <span class="seg-txt">${tok.text}</span>
+      ${GRAM_STATE.showTag ? `<span class="seg-tag">${meta.label}</span>` : ''}
+    `;
+    el.addEventListener('click', () => {
+      flow.querySelectorAll('.seg-tok.selected').forEach(x => x.classList.remove('selected'));
+      el.classList.add('selected');
+      showSegDetail(tok);
+    });
+    flow.appendChild(el);
+    if (!firstClickable) firstClickable = { el, tok };
+  });
+
+  const wordToks = tokens.filter(t => t.tag !== 'punct' && t.tag !== 'newline');
+  document.getElementById('segStats').innerHTML = `
+    <span>共切分 <b>${wordToks.length}</b> 个词元</span>
+    <span>凝固方言词 ${counts.frozen}</span>
+    <span>语法功能槽 ${counts.slot}</span>
+    <span>现代保护词 ${counts.protected}</span>
+    <span>实词词干 ${counts.content}</span>
+  `;
+  document.getElementById('segPlain').textContent = wordToks.map(t => t.text).join(' / ');
+
+  if (firstClickable) {
+    firstClickable.el.classList.add('selected');
+    showSegDetail(firstClickable.tok);
+  } else {
+    document.getElementById('segDetail').style.display = 'none';
+  }
+}
+
+function showSegDetail(tok) {
+  const box = document.getElementById('segDetail');
+  box.style.display = 'block';
+  const meta = SLOT_META[tok.tag] || SLOT_META.content;
+  const note = GRAMMAR_NOTES[tok.text];
+  const vocabHits = VOCAB_MAP.get(tok.text) || [];
+
+  let html = `<h3>词元解析：${tok.text} <span class="seg-tag ${meta.cls}" style="vertical-align:middle;margin-left:6px;padding:2px 8px;border-radius:999px;font-size:0.75rem;">${meta.label}</span></h3>`;
+  html += `<div style="font-size:0.86rem;color:var(--muted);margin-bottom:8px;">${note || meta.desc}</div>`;
+
+  if (vocabHits.length > 0) {
+    html += `<div style="font-size:0.84rem;color:var(--accent);font-weight:600;">论文客语词汇表收录：</div><div class="reading-list">`;
+    for (const [, py, ipa, mand] of vocabHits) {
+      html += `<span class="reading-pill"><code>${py}</code><span class="ipa">${ipa}</span><span class="pos">${mand}</span></span>`;
+    }
+    html += `</div>`;
+  }
+
+  html += `<div style="font-size:0.84rem;color:var(--gold);font-weight:600;">逐字读音：</div><div class="reading-list">`;
+  for (const ch of [...tok.text]) {
+    const { att, derived } = lookupChar(ch);
+    const py = att.length ? att[0][0] : (derived.length ? derived[0].py : '—');
+    const ipa = att.length ? att[0][1] : (derived.length ? derived[0].ipa : '—');
+    const src = att.length ? '实录' : (derived.length ? '推导' : '无');
+    html += `<span class="reading-pill"><b>${ch}</b> <code>${py}</code><span class="ipa">${ipa}</span><span class="pos">${src}</span></span>`;
+  }
+  html += `</div>`;
+  box.innerHTML = html;
+}
+
+function renderGoldenCases() {
+  if (!GRAM || !SEGMENTER) return;
+  const cases = GRAM.golden_cases || [];
+  let exactPass = 0;
+  const grid = document.getElementById('goldenGrid');
+  grid.innerHTML = '';
+
+  for (const c of cases) {
+    const got = SEGMENTER.segmentText(c.text)
+      .filter(t => t.tag !== 'punct' && t.tag !== 'newline')
+      .map(t => t.text);
+    const ok = got.length === c.tokens.length && got.every((t, idx) => t === c.tokens[idx]);
+    if (ok) exactPass++;
+    const item = document.createElement('div');
+    item.className = 'golden-item';
+    item.innerHTML = `
+      <div class="g-sent">${c.text}</div>
+      <div class="g-toks">${got.join(' / ')}</div>
+    `;
+    item.addEventListener('click', () => {
+      document.getElementById('grammarInput').value = c.text;
+      renderGrammar();
+      document.getElementById('grammarInput').scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+    grid.appendChild(item);
+  }
+  document.getElementById('goldenSummary').textContent =
+    `共 ${cases.length} 条回归用例（浏览器实时一致率 ${exactPass}/${cases.length}）`;
+}
+
 async function init() {
   try {
-    const res = await fetch('./data.json');
-    DB = await res.json();
+    const [resData, resGram] = await Promise.all([
+      fetch('./data.json'),
+      fetch('./grammar_profile.json'),
+    ]);
+    DB = await resData.json();
+    GRAM = await resGram.json();
+    VOCAB_MAP = new Map();
+    for (const row of DB.v) {
+      if (!VOCAB_MAP.has(row[0])) VOCAB_MAP.set(row[0], []);
+      VOCAB_MAP.get(row[0]).push(row);
+    }
+    SEGMENTER = new DialectSegmenterJS(GRAM, DB.v);
+    document.getElementById('vocabTabBtn').textContent = `客语词汇检索 (${DB.v.length.toLocaleString()})`;
     document.getElementById('statsBar').innerHTML = `
       <span>论文实录单字：${Object.keys(DB.a).length.toLocaleString()} 字</span>
       <span>《廣韻》可推导汉字：${Object.keys(DB.m).length.toLocaleString()} 字</span>
       <span>客语词汇表：${DB.v.length.toLocaleString()} 条</span>
+      <span>文法凝固词/保护词：${(GRAM.frozen_compounds.length + GRAM.protected_words.length).toLocaleString()} 条</span>
     `;
     renderSentence();
+    renderGrammar();
+    renderGoldenCases();
     renderVocab('');
   } catch (e) {
     document.getElementById('rubyOutput').innerHTML =
-      `<div class="loading" style="color:#a33;">无法加载 data.json（如本地直接双击打开，请运行 <code>python3 -m http.server</code> 或部署到 GitHub Pages）。</div>`;
+      `<div class="loading" style="color:#a33;">无法加载数据文件（如本地直接双击打开，请运行 <code>python3 -m http.server</code> 或部署到 GitHub Pages）。</div>`;
   }
 }
 
@@ -866,6 +1364,35 @@ document.querySelectorAll('.preset').forEach(btn => {
     document.getElementById('sentenceInput').value = btn.dataset.text;
     renderSentence();
   });
+});
+
+document.getElementById('grammarInput').addEventListener('input', renderGrammar);
+document.querySelectorAll('.gram-preset').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.getElementById('grammarInput').value = btn.dataset.text;
+    renderGrammar();
+  });
+});
+document.getElementById('segTogglePy').addEventListener('click', e => {
+  GRAM_STATE.showPy = !GRAM_STATE.showPy;
+  e.target.classList.toggle('active-mode', GRAM_STATE.showPy);
+  renderGrammar();
+});
+document.getElementById('segToggleTag').addEventListener('click', e => {
+  GRAM_STATE.showTag = !GRAM_STATE.showTag;
+  e.target.classList.toggle('active-mode', GRAM_STATE.showTag);
+  renderGrammar();
+});
+document.getElementById('segCopyBtn').addEventListener('click', async () => {
+  const out = GRAM_STATE.lastTokens
+    .filter(t => t.tag !== 'punct' && t.tag !== 'newline')
+    .map(t => t.text).join(' / ');
+  try {
+    await navigator.clipboard.writeText(out);
+    const btn = document.getElementById('segCopyBtn');
+    btn.textContent = '已复制 ✓';
+    setTimeout(() => btn.textContent = '复制切分', 1500);
+  } catch (_) {}
 });
 document.querySelectorAll('.mode-btn').forEach(btn => {
   btn.addEventListener('click', () => {
