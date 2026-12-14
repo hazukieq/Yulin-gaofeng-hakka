@@ -24,6 +24,7 @@ SCRATCH_DERIVER = '/home/hazukie/.gemini/antigravity-cli/brain/b471d86f-2c1d-4cc
 SCRATCH_CH4 = '/home/hazukie/.gemini/antigravity-cli/brain/b471d86f-2c1d-4ccf-899a-6546b308b564/scratch/ch4'
 
 sys.path.insert(0, BASE_DIR)
+sys.path.insert(0, os.path.join(BASE_DIR, 'deriver'))
 sys.path.insert(0, SCRATCH_CH4)
 
 import gaofeng_deriver as gd

@@ -8,13 +8,13 @@
 6	203	碗和筷子都有了。	vɔn²¹ kʰai⁵³ tu³³⁵ iu³³⁵ ɛ¹³。	von3 kai4 du1 jiu1 qe2。	碗筷都有矣。
 7	203	拿锯子来锯木头。	na³³⁵ ki⁵³ lɔi¹³ ki⁵³ su⁵³。	na1 gi4 loi2 gi4 su4。	拿锯来锯树。
 8	203	妈妈去买衣服和鞋子给我。	ŋa³³⁵ mɛ³³⁵ si⁵³ mai³³⁵ θam³³⁵ fu⁵³ tʰuŋ¹³ hai¹³ pun³³⁵ ŋai¹³。	nga1 me1 si4 mai1 tham1 fu4 tung2 hai2 bun1 ngai2。	吾婆去买衫裤同鞋分吾。
-9	204	我的手痛。	ŋa³³⁵ siu²¹ tʰuŋ⁵³。	nga1 siu3 tung4。	吾手痛。
-10	204	这座山很高。	tsak²² liaŋ³³⁵ tsin³³⁵ ka⁵³ kau³³⁵。	zak1 liang1 zin1 ga4 gau1。	只岭真个高。
+9	204	我的手痛。	ŋa³³⁵ siu²¹ tʰuŋ⁵³。	nga1 siu3 tung4。	我手痛。
+10	204	这座山很高。	tsak²² liaŋ³³⁵ tsin³³⁵ ka⁵³ kau³³⁵。	zak1 liang1 zin1 ga4 gau1。	只岭真架高。
 11	204	树树满山。	su⁵³ man³³⁵ liaŋ³³⁵。	su4 man1 liang1。	树满岭。
 12	204	鸡鸡鸭鸭都有。	kai³³⁵ ap²² tu³³⁵ iu³³⁵。	gai1 qap1 du1 jiu1。	鸡鸭都有。
 13	204	酒酒肉肉摆满一桌。	tsiu²¹ ȵuk²² man³³⁵ tʰɔi¹³。	ziu3 nziuk1 man1 toi2。	酒肉满台。
 14	204	我是木匠，你是铁匠，他是庄稼人。	ŋai¹³ hɛ⁵³ muk²² kuŋ³³⁵ lau²¹, ȵi¹³ hɛ⁵³ ta²¹ tʰɛt²² lau²¹, ki¹³ hɛ⁵³ kaŋ³³⁵ tʰɛn¹³ lau²¹。	ngai2 he4 muk1 gung1 lau3, nzi2 he4 da3 tet1 lau3, gi2 he4 gang1 ten2 lau3。	吾係木工佬，尔係打铁佬，其係耕田佬。
-15	204	现在，瞎子、聋子、哑巴也进学校读书了。	kim³³⁵ na⁵³, maŋ¹³ lau²¹、ȵi²¹ luŋ³³⁵ lau²¹、a²¹ lau²¹ a³³⁵ si⁵³ hɔk⁵⁵ kau²¹ tʰuk⁵⁵ su³³⁵ ɛ¹³。	gim1 na4, mang2 lau3、nzi3 lung1 lau3、qa3 lau3 qa1 si4 hok2 gau3 tuk2 su1 qe2。	今那，盲佬、耳聋佬、哑佬阿去学校读书矣。
+15	204	现在，瞎子、聋子、哑巴也进学校读书了。	kim³³⁵ na⁵³, maŋ¹³ lau²¹、ȵi²¹ luŋ³³⁵ lau²¹、a²¹ lau²¹ a³³⁵ si⁵³ hɔk⁵⁵ kau²¹ tʰuk⁵⁵ su³³⁵ ɛ¹³。	gim1 na4, mang2 lau3、nzi3 lung1 lau3、qa3 lau3 qa1 si4 hok2 gau3 tuk2 su1 qe2。	今那，盲佬、耳聋佬、哑佬也去学校读书矣。
 16	204	补锅匠到我们村子来了。	pu²¹ vɔk⁵⁵ lau²¹ lɔi¹³ ŋai¹³ ṇ⁰ tsʰun³³⁵ ɛ¹³。	bu3 vok2 lau3 loi2 ngai2 r cun1 qe2。	补镬佬来吾人村矣。
 17	204	医生来给他看病。	i³³⁵ θɿ³³⁵ lɔi¹³ tʰuŋ¹³ ki¹³ kʰɔn⁵³ pʰiaŋ⁵³。	ji1 thw1 loi2 tung2 gi2 kon4 piang4。	医师来同其看病。
 18	204	孩子们上学去了。	a³³⁵ tsiau²¹ ŋ̇⁰ si⁵³ hɔk⁵⁵ kau²¹ hɔi³³⁵ ɛ¹³。	qa1 ziau3 r si4 hok2 gau3 hoi1 qe2。	阿僬儿去学校开矣。
@@ -24,7 +24,7 @@
 22	205	那三人都是我们村里的。	kai⁵³ θam³³⁵ tsak²² ȵin¹³ hɛ⁵³ ŋai¹³ ṇ⁰ tsʰun³³⁵ kɛ²¹。	gai4 tham1 zak1 nzin2 he4 ngai2 r cun1 ge3。	介三只人係吾人村个。
 23	205	（一）群鸟在天空中飞来飞去。	it²² pɔŋ³³⁵ tiau³³⁵ ŋ̇⁰ tsʰɔi³³⁵ tʰɛn³³⁵ hɔŋ⁵³ fui³³⁵ si⁵³ fui³³⁵ tsɔn²¹。	jit1 bong1 diau1 r coi1 ten1 hong4 fui1 si4 fui1 zon3。	一帮鸟儿在天上飞去飞转。
 24	205	我家养着（一）些鸭子。	ŋa³³⁵ kʰa³³⁵ vui⁵³ iu³³⁵ tit⁵⁵ ṇ⁰ ap²² ṃ⁰。	nga1 ka1 vui4 jiu1 dit2 r qap1 r。	我家喂有啲儿鸭儿。
-25	205	这些树又高又大。	it²² tit⁵⁵ su⁵³ tsin³³⁵ ka⁵³ kau³³⁵ tʰai⁵³ kɛ²¹。	jit1 dit2 su4 zin1 ga4 gau1 tai4 ge3。	一啲树真个高大个。
+25	205	这些树又高又大。	it²² tit⁵⁵ su⁵³ tsin³³⁵ ka⁵³ kau³³⁵ tʰai⁵³ kɛ²¹。	jit1 dit2 su4 zin1 ga4 gau1 tai4 ge3。	一啲树真架高大个。
 26	205	这只是公鸡，那只是母鸡。	it²² tsak²² hɛ⁵³ kai³³⁵ kuŋ³³⁵, kai⁵³ tsak²² hɛ⁵³ kai³³⁵ ma¹³。	jit1 zak1 he4 gai1 gung1, gai4 zak1 he4 gai1 ma2。	一只係鸡公，介只係鸡嫲。
 27	205	我们养着一只公鸡和两只母鸡。	ŋa³³⁵ kʰa³³⁵ vui⁵³ iu³³⁵ tsak²² kai³³⁵ kuŋ³³⁵ tʰuŋ¹³ liɔŋ²¹ tsak²² kai³³⁵ ma¹³。	nga1 ka1 vui4 jiu1 zak1 gai1 gung1 tung2 liong3 zak1 gai1 ma2。	我家喂有只鸡公同两只鸡嫲。
 28	205	我们的母鸡下蛋了。	ŋai¹³ ṇ⁰ kʰa³³⁵ kɛ²¹ kai³³⁵ ma¹³ θaŋ³³⁵ tsʰun³³⁵ ɛ¹³。	ngai2 r ka1 ge3 gai1 ma2 thang1 cun1 qe2。	吾人家个鸡嫲生春矣。
@@ -34,17 +34,17 @@
 32	206	屋子里面有人说话。	uk²² tu²¹ iu³³⁵ ȵin¹³ kɔŋ²¹ va⁵³。	quk1 du3 jiu1 nzin2 gong3 va4。	屋肚有人讲话。
 33	206	桌子上有一本书。	tʰɔi¹³ mɛn⁵³ iu³³⁵ pun²¹ su³³⁵。	toi2 men4 jiu1 bun3 su1。	台面有本书。
 34	206	你的鞋子在床底下。	ȵa³³⁵ hai¹³ tsʰɔi³³⁵ min¹³ tsʰɔŋ¹³ tai²¹ ɛ¹³。	nzia1 hai2 coi1 min2 cong2 dai3 qe2。	汝鞋在眠床底矣。
-35	206	房子前面有一条河，房子后面有一座山。	it²² tsʰɔ⁵³ uk²² ȵam⁵³ tsʰɛn¹³ iu³³⁵ tʰiau¹³ hɔ¹³ lak²², pɔn²¹ mui³³⁵ iu³³⁵ tsak²² liaŋ³³⁵。	jit1 co4 quk1 nziam4 cen2 jiu1 tiau2 ho2 lak1, bon3 mui1 jiu1 zak1 liang1。	一座屋念前有条河阞，榜尾有只岭。
+35	206	房子前面有一条河，房子后面有一座山。	it²² tsʰɔ⁵³ uk²² ȵam⁵³ tsʰɛn¹³ iu³³⁵ tʰiau¹³ hɔ¹³ lak²², pɔn²¹ mui³³⁵ iu³³⁵ tsak²² liaŋ³³⁵。	jit1 co4 quk1 nziam4 cen2 jiu1 tiau2 ho2 lak1, bon3 mui1 jiu1 zak1 liang1。	一座屋念前有条河阞，傍尾有只岭。
 36	206	屋子当中放着一张小方桌。	it²² kan³³⁵ uk²² tsuŋ³³⁵ iɔŋ³³⁵ fɔŋ⁵³ iu³³⁵ tsɔŋ³³⁵ tʰɔi¹³ ṇ⁰。	jit1 gan1 quk1 zung1 jong1 fong4 jiu1 zong1 toi2 r。	一间屋中央放有张台儿。
 37	206	他坐在路旁休息。	ki¹³ tsʰɔi³³⁵ tʰai⁵³ lu⁵³ sun¹³ pɛn³³⁵ tʰɛu²¹ kʰiɔi⁵³。	gi2 coi1 tai4 lu4 sun2 ben1 teu3 kioi4。	其在大路唇边敨攰。
 38	206	我住在他家的对面。	ŋai¹³ tʰin¹³ tsʰɔi³³⁵ kia³³⁵ kʰa³³⁵ tui⁵³ mɛn⁵³。	ngai2 tin2 coi1 gia1 ka1 dui4 men4。	吾停在渠家对面。
 39	206	衣服都晾在房子外面晒太阳。	tit⁵⁵ θam³³⁵ fu⁵³ tuŋ²¹ θai⁵³ tsʰɔi³³⁵ lɔk⁵⁵ pɔi⁵³ ɛ¹³。	dit2 tham1 fu4 dung3 thai4 coi1 lok2 boi4 qe2。	啲衫裤佟晒在落背矣。
-40	206	前面的房子是我伯父的，后面的房子是我叔叔的。	ȵam⁵³ tsʰɛn¹³ kai⁵³ tit⁵⁵ uk²² hɛ⁵³ ŋa³³⁵ pak²² kɛ²¹, pɔn²¹ mui³³⁵ kai⁵³ tit⁵⁵ hɛ⁵³ ŋa³³⁵ suk²² ŋ̇⁰ kɛ²¹。	nziam4 cen2 gai4 dit2 quk1 he4 nga1 bak1 ge3, bon3 mui1 gai4 dit2 he4 nga1 suk1 r ge3。	念前介啲屋係吾伯个，榜尾介啲係吾叔儿个。
+40	206	前面的房子是我伯父的，后面的房子是我叔叔的。	ȵam⁵³ tsʰɛn¹³ kai⁵³ tit⁵⁵ uk²² hɛ⁵³ ŋa³³⁵ pak²² kɛ²¹, pɔn²¹ mui³³⁵ kai⁵³ tit⁵⁵ hɛ⁵³ ŋa³³⁵ suk²² ŋ̇⁰ kɛ²¹。	nziam4 cen2 gai4 dit2 quk1 he4 nga1 bak1 ge3, bon3 mui1 gai4 dit2 he4 nga1 suk1 r ge3。	念前介啲屋係吾伯个，傍尾介啲係吾叔儿个。
 41	207	东边的山比西边的高。	tuŋ³³⁵ mɛn⁵³ tʰɛu¹³ kɛ²¹ liaŋ³³⁵ kau³³⁵ kɔ⁵³ θi³³⁵ mɛn⁵³ tʰɛu¹³ kɛ²¹。	dung1 men4 teu2 ge3 liang1 gau1 go4 thi1 men4 teu2 ge3。	东面头个岭高过西面头个。
 42	207	里面的衣服窄，外面的衣服宽。	ti³³⁵ pɔi⁵³ kɛ²¹ θam³³⁵ kʰiap⁵⁵, lɔk⁵⁵ pɔi⁵³ kɛ²¹ θam³³⁵ fat²²。	di1 boi4 ge3 tham1 kiap2, lok2 boi4 ge3 tham1 fat1。	之背个衫狭，落背个衫阔。
 43	207	上面那两块地种玉米，下面这三块种花生。	sɔŋ⁵³ kau³³⁵ kai⁵³ liɔŋ²¹ kʰai⁵³ tsʰia¹³ tsuŋ⁵³ pau³³⁵ θuk²², ha³³⁵ pɔi⁵³ kai⁵³ θam³³⁵ kʰai⁵³ tsuŋ⁵³ tʰi⁵³ tʰɛu⁵³。	song4 gau1 gai4 liong3 kai4 cia2 zung4 bau1 thuk1, ha1 boi4 gai4 tham1 kai4 zung4 ti4 teu4。	上高介两块斜种苞粟，下背介三块种地豆。
 44	207	今天六月初九。	kim³³⁵ ȵit²² hɛ⁵³ luk²² ȵɛt⁵⁵ tsʰɔ³³⁵ kiu²¹。	gim1 nzit1 he4 luk1 nziet2 co1 giu3。	今日係六月初九。
-45	207	这几天很冷。	kim³³⁵ na⁵³ ki²¹ ȵit²² tsin³³⁵ ka⁵³ laŋ³³⁵ kɛ²¹。	gim1 na4 gi3 nzit1 zin1 ga4 lang1 ge3。	今那几日真个冷个。
+45	207	这几天很冷。	kim³³⁵ na⁵³ ki²¹ ȵit²² tsin³³⁵ ka⁵³ laŋ³³⁵ kɛ²¹。	gim1 na4 gi3 nzit1 zin1 ga4 lang1 ge3。	今那几日真架冷个。
 46	207	现在是雨季。	kim³³⁵ na⁵³ hɛ⁵³ lɔk⁵⁵ sui²¹ kɛ²¹ si¹³ kin⁵³。	gim1 na4 he4 lok2 sui3 ge3 si2 gin4。	今那係落水个时境。
 47	207	一个月以前我还不认识他呢。	it²² tsak²² ȵɛt⁵⁵ tsʰɛn¹³ ŋai¹³ mɛn¹³ sit²² ki¹³ tsʰɔi³³⁵。	jit1 zak1 nziet2 cen2 ngai2 men2 sit1 gi2 coi1。	一只月前吾吂识其才。
 48	207	今天晚上我去找你。	kim³³⁵ ia⁵³ ŋai¹³ si⁵³ vun²¹ ȵi¹³。	gim1 ja4 ngai2 si4 vun3 nzi2。	今夜吾去揾尔。
@@ -61,7 +61,7 @@
 59	208	今年的稻子比去年的好。	kim³³⁵ ȵɛn¹³ kɛ²¹ vɔ¹³ hau²¹ kɔ⁵³ kʰiu⁵³ pɔi⁵³ ȵɛn¹³ kɛ²¹。	gim1 nzien2 ge3 vo2 hau3 go4 kiu4 boi4 nzien2 ge3。	今年个禾好过旧背年个。
 60	209	伯父的房屋已经修好了。	a³³⁵ pak²² kɛ²¹ uk²² tsaŋ²¹ hau²¹ hɔi³³⁵ ɛ¹³。	qa1 bak1 ge3 quk1 zang3 hau3 hoi1 qe2。	阿伯个屋整好开矣。
 61	209	村里的马昨天下小驹了。	tsʰun³³⁵ hɔŋ⁵³ kɛ²¹ ma³³⁵ tsʰam³³⁵ ȵit²² θaŋ³³⁵ tsɛŋ²¹ ŋ̇⁰ ɛ¹³。	cun1 hong4 ge3 ma1 cam1 nzit1 thang1 zeng3 r qe2。	村上个马参日生崽儿矣。
-62	209	咱们公社的那三架新拖拉机真好。	ŋai¹³ ṇ⁰ kuŋ³³⁵ sa³³⁵ kai⁵³ θam³³⁵ ka⁵³ θin³³⁵ tʰɔ³³⁵ lai³³⁵ ki³³⁵ tsin³³⁵ ka⁵³ hau²¹ kɛ²¹。	ngai2 r gung1 sa1 gai4 tham1 ga4 thin1 to1 lai1 gi1 zin1 ga4 hau3 ge3。	吾人公社介三架新拖拉机真个好个。
+62	209	咱们公社的那三架新拖拉机真好。	ŋai¹³ ṇ⁰ kuŋ³³⁵ sa³³⁵ kai⁵³ θam³³⁵ ka⁵³ θin³³⁵ tʰɔ³³⁵ lai³³⁵ ki³³⁵ tsin³³⁵ ka⁵³ hau²¹ kɛ²¹。	ngai2 r gung1 sa1 gai4 tham1 ga4 thin1 to1 lai1 gi1 zin1 ga4 hau3 ge3。	吾人公社介三架新拖拉机真架好个。
 63	209	支书的儿子回来参加生产了。	tsi³³⁵ su³³⁵ kɛ²¹ lai⁵³ tsɿ²¹ tsɔn²¹ lɔi¹³ tsʰam³³⁵ ka³³⁵ θaŋ³³⁵ θan²¹ ɛ¹³。	zi1 su1 ge3 lai4 zw3 zon3 loi2 cam1 ga1 thang1 than3 qe2。	支书个赖子转来参加生产矣。
 64	209	河里的鱼比塘里的鱼好吃。	hɔ¹³ lak²² ŋ̇¹³ hau²¹ sit⁵⁵ kɔ⁵³ tʰɔŋ¹³ vɔ³³⁵ ŋ̇¹³。	ho2 lak1 ngh2 hau3 sit2 go4 tong2 vo1 ngh2。	河阞鱼好食过塘窝鱼。
 65	209	我们的老师是北京人。	ŋai¹³ ṇ⁰ kɛ²¹ lau²¹ θɿ³³⁵ hɛ⁵³ pɛt²² kin³³⁵ ȵin¹³。	ngai2 r ge3 lau3 thw1 he4 bet1 gin1 nzin2。	吾人个老师係北京人。
@@ -75,10 +75,10 @@
 73	210	今天我们去砍树，你们去挖水渠，明天咱们一起去打猎。	kim³³⁵ ȵit²² ŋai¹³ ṇ⁰ si⁵³ tsam²¹ su⁵³, ȵan³³⁵ ṇ⁰ si⁵³ vat²² sui²¹ kɛu²¹, min¹³ tsau³³⁵ ȵit²² ŋai¹³ ṇ⁰ it²² ha⁵³ si⁵³ ta²¹ liap⁵⁵。	gim1 nzit1 ngai2 r si4 zam3 su4, nzian1 r si4 vat1 sui3 geu3, min2 zau1 nzit1 ngai2 r jit1 ha4 si4 da3 liap2。	今日吾人去斩树，汝人去挖水沟，明朝日吾人一下去打猎。
 74	210	我们三个都住在那边的村子里。	ŋai¹³ ṇ⁰ θam³³⁵ tsak²² ȵin¹³ tu³³⁵ tʰin¹³ tsʰɔi³³⁵ kai⁵³ pɛn³³⁵ kai⁵³ tʰiau¹³ tsʰun³³⁵。	ngai2 r tham1 zak1 nzin2 du1 tin2 coi1 gai4 ben1 gai4 tiau2 cun1。	吾人三只人都停在介边介条村。
 75	210	自己做自己吃。	tsɿ²¹ ka³³⁵ tsu²¹ tsɿ²¹ ka³³⁵ sit⁵⁵。	zw3 ga1 zu3 zw3 ga1 sit2。	自家煮自家食。
-76	210	我自己都不知道，你怎么会知道？	ŋai¹³ tsɿ²¹ ka³³⁵ tu³³⁵ mau¹³ ti³³⁵, ȵi¹³ nɔŋ⁵³ tɛt²² ti³³⁵ kɛ⁰?	ngai2 zw3 ga1 du1 mau2 di1, nzi2 nong4 det1 di1 ge2?	吾自家都冇知，尔让得知个？
+76	210	我自己都不知道，你怎么会知道？	ŋai¹³ tsɿ²¹ ka³³⁵ tu³³⁵ mau¹³ ti³³⁵, ȵi¹³ nɔŋ⁵³ tɛt²² ti³³⁵ kɛ⁰?	ngai2 zw3 ga1 du1 mau2 di1, nzi2 nong4 det1 di1 ge2?	吾自家都冇知，尔样得知个？
 77	210	这是你自己说的。	it²² tit⁵⁵ hɛ⁵³ ȵi¹³ tsɿ²¹ ka³³⁵ kɔŋ²¹ kɛ²¹。	jit1 dit2 he4 nzi2 zw3 ga1 gong3 ge3。	一啲係尔自家讲个。
 78	210	你们别说，让他自己说吧。	ȵan³³⁵ ṇ⁰ muk⁵⁵ kɔŋ²¹ θɛn³³⁵, tɛn²¹ ki¹³ tsɿ²¹ ka³³⁵ kɔŋ²¹。	nzian1 r muk2 gong3 then1, den3 gi2 zw3 ga1 gong3。	汝人莫讲先，等其自家讲。
-79	210	他只管自己，不管别人。	ki¹³ tsu⁵³ ku⁵³ ȵi¹³ tsɿ²¹ ka³³⁵ iau³³⁵, mau¹³ ku⁵³ ŋ̇¹³ ka³³⁵ kɛ²¹ nɛ¹³。	gi2 zu4 gu4 nzi2 zw3 ga1 jau1, mau2 gu4 ngh2 ga1 ge3 ne2。	其著顾尔自家吆，冇顾人家个呢。
+79	210	他只管自己，不管别人。	ki¹³ tsu⁵³ ku⁵³ ȵi¹³ tsɿ²¹ ka³³⁵ iau³³⁵, mau¹³ ku⁵³ ŋ̇¹³ ka³³⁵ kɛ²¹ nɛ¹³。	gi2 zu4 gu4 nzi2 zw3 ga1 jau1, mau2 gu4 ngh2 ga1 ge3 ne2。	其著顾其自家吆，冇顾人家个呢。
 80	211	咱们不要人家的东西。	ŋai¹³ ṇ⁰ mau¹³ ɔi⁵³ ŋ̇¹³ ka³³⁵ kɛ²¹ tuŋ³³⁵ θi³³⁵。	ngai2 r mau2 qoi4 ngh2 ga1 ge3 dung1 thi1。	吾人冇爱人家个东西。
 81	211	他不去，让别人去。	ki¹³ mau¹³ si⁵³, pun³³⁵ ŋ̇¹³ ka³³⁵ si⁵³。	gi2 mau2 si4, bun1 ngh2 ga1 si4。	其冇去，分人家去。
 82	211	你告诉别人。	ȵi¹³ kɔŋ²¹ pun²¹ ŋ̇¹³ ka³³⁵ tʰaŋ³³⁵。	nzi2 gong3 bun3 ngh2 ga1 tang1。	尔讲分人家听。
@@ -101,7 +101,7 @@
 99	212	白菜多少钱一斤？	pʰak⁵⁵ tsʰɔi⁵³ ki²¹ tɔ³³⁵ tsi²¹ kin³³⁵?	pak2 coi4 gi3 do1 zi3 gin1?	白菜几多纸斤？
 100	212	我们每天吃三顿饭。	ŋai¹³ ṇ⁰ mui³³⁵ ȵit²² tu³³⁵ sit⁵⁵ θam³³⁵ tsʰɔn³³⁵ fan⁵³。	ngai2 r mui1 nzit1 du1 sit2 tham1 con1 fan4。	吾人每日都食三餐饭。
 101	213	每个青年都会唱歌。	nai⁵³ tsak²² hɛu⁵³ θaŋ³³⁵ tu³³⁵ sau²¹ tsʰɔŋ⁵³ kɔ³³⁵。	nai4 zak1 heu4 thang1 du1 sau3 cong4 go1。	哪只后生都晓唱歌。
-102	213	每个人挑三担。	it²² θa¹³ ȵin¹³ kʰai³³⁵ θam³³⁵ tam³³⁵。	jit1 tha2 nzin2 kai1 tham1 dam1。	一侪人孩三担。
+102	213	每个人挑三担。	it²² θa¹³ ȵin¹³ kʰai³³⁵ θam³³⁵ tam³³⁵。	jit1 tha2 nzin2 kai1 tham1 dam1。	一侪人㧡三担。
 103	213	这里有田，那里（指不大远的地方）有一条小河，那里（指比较远的地方）有一座大山。	it²² tʰaŋ⁵³ iu³³⁵ tʰɛn¹³, kai⁵³ luŋ³³⁵ iu³³⁵ tʰiau¹³ ṇ⁰ lak²² ŋ̇⁰, kai⁵³ tʰaŋ⁵³ iu³³⁵ tsʰɔ⁵³ tʰai⁵³ liaŋ³³⁵。	jit1 tang4 jiu1 ten2, gai4 lung1 jiu1 tiau2 r lak1 r, gai4 tang4 jiu1 co4 tai4 liang1。	一埕有田，介窿有条儿阞儿，介埕有座大岭。
 104	213	他的这只黑猪比那三只都肥。	kia³³⁵ tsak²² vu³³⁵ tsu³³⁵ pʰui¹³ kɔ⁵³ kai⁵³ θam³³⁵ tsak²²。	gia1 zak1 vu1 zu1 pui2 go4 gai4 tham1 zak1。	渠只乌猪肥过介三只。
 105	213	这是你的，那是他的。	it²² tit⁵⁵ hɛ⁵³ ȵa³³⁵ kɛ²¹, kai⁵³ tit⁵⁵ hɛ⁵³ kia³³⁵ kɛ²¹。	jit1 dit2 he4 nzia1 ge3, gai4 dit2 he4 gia1 ge3。	一啲係汝个，介啲係渠个。
@@ -120,18 +120,18 @@
 118	214	一加二等于三。  一百零二减一等于一百零一。	it²² ka³³⁵ ȵi⁵³ tɛn²¹ i³³⁵ θam³³⁵。  it²² pak²² laŋ¹³ ȵi⁵³ kam²¹ it²² tɛn²¹ i³³⁵ it²² pak²² laŋ¹³ it²²。	jit1 ga1 nzi4 den3 ji1 tham1。  jit1 bak1 lang2 nzi4 gam3 jit1 den3 ji1 jit1 bak1 lang2 jit1。	一加二等于三。  一百零二减一等于一百零一。
 119	214	有一年，一连两个月不下雨。	iu³³⁵ it²² ȵɛn¹³, liɔŋ²¹ tsak²² ȵɛt⁵⁵ tu³³⁵ mau¹³ lɔk⁵⁵ kɔ⁵³ sui²¹。	jiu1 jit1 nzien2, liong3 zak1 nziet2 du1 mau2 lok2 go4 sui3。	有一年，两只月都冇落过水。
 120	215	我买了二十只碗。	ŋai¹³ mai³³⁵ hɔi³³⁵ liɔŋ²¹ sip⁵⁵ tsak²² vɔn²¹。	ngai2 mai1 hoi1 liong3 sip2 zak1 von3。	吾买开两十只碗。
-121	215	十个鸡蛋大概有一斤。	sip⁵⁵ tsak²² kai³³⁵ tsʰun³³⁵ kai⁵³ iu³³⁵ it²² kin³³⁵。	sip2 zak1 gai1 cun1 gai4 jiu1 jit1 gin1。	十只鸡春介有一斤。
+121	215	十个鸡蛋大概有一斤。	sip⁵⁵ tsak²² kai³³⁵ tsʰun³³⁵ kai⁵³ iu³³⁵ it²² kin³³⁵。	sip2 zak1 gai1 cun1 gai4 jiu1 jit1 gin1。	十只鸡春计有一斤。
 122	215	我们村一共有一千零二十一人。	ŋai¹³ ṇ⁰ tsʰun³³⁵ it²² ha⁵³ iu³³⁵ it²² tsʰɛn³³⁵ laŋ¹³ ȵi⁵³ sip⁵⁵ it²² ȵin¹³。	ngai2 r cun1 jit1 ha4 jiu1 jit1 cen1 lang2 nzi4 sip2 jit1 nzin2。	吾人村一下有一千零二十一人。
 123	215	从一百八（十）到二百五（十）。	ta²¹ pak²² pat²² tau⁵³ ȵi⁵³ pak²² ŋ̇²¹。	da3 bak1 bat1 dau4 nzi4 bak1 ngh3。	打百八到二百五。
-124	215	头一天我去，最后一天你去。	hɔi³³⁵ tʰɛu¹³ a⁵³ ȵit²² ŋai¹³ si⁵³, pɔn²¹ mui³³⁵ a⁵³ ȵit²² ȵi¹³ si⁵³。	hoi1 teu2 qa4 nzit1 ngai2 si4, bon3 mui1 qa4 nzit1 nzi2 si4。	开头亚日吾去，榜尾亚日尔去。
+124	215	头一天我去，最后一天你去。	hɔi³³⁵ tʰɛu¹³ a⁵³ ȵit²² ŋai¹³ si⁵³, pɔn²¹ mui³³⁵ a⁵³ ȵit²² ȵi¹³ si⁵³。	hoi1 teu2 qa4 nzit1 ngai2 si4, bon3 mui1 qa4 nzit1 nzi2 si4。	开头亚日吾去，傍尾亚日尔去。
 125	215	我大姊跟幺妹（最小的妹妹）到外婆家去了。	ŋa³³⁵ tʰai⁵³ tsi²¹ tʰuŋ¹³ θɛ⁵³ mɔi⁵³ ṇ⁰ si⁵³ tsia²¹ pʰɔ¹³ kʰa³³⁵ ɛ¹³。	nga1 tai4 zi3 tung2 the4 moi4 r si4 zia3 po2 ka1 qe2。	吾大姊同细妹儿去姐婆家矣。
 126	215	大儿子、二儿子、三儿子、四儿子、五、六、七、幺。	tʰai⁵³ lai⁵³ tsɿ²¹、ȵi⁵³ lai⁵³ tsɿ²¹、θam³³⁵ lai⁵³ tsɿ²¹、θi⁵³ lai⁵³ tsɿ²¹、ŋ̇²¹、luk²²、tsʰit²²、θɛ⁵³ tsɿ²¹。	tai4 lai4 zw3、nzi4 lai4 zw3、tham1 lai4 zw3、thi4 lai4 zw3、ngh3、luk1、cit1、the4 zw3。	大赖子、二赖子、三赖子、四赖子、五、六、七、细子。
 127	215	大女儿、二女儿、三女儿、四女儿、五、六、七、幺。	tʰai⁵³ mɔi⁵³、ȵi⁵³ mɔi⁵³、θam³³⁵ mɔi⁵³、θi⁵³ mɔi⁵³、ŋ̇²¹ mɔi⁵³、luk²² mɔi⁵³、tsʰit²² mɔi⁵³、θɛ⁵³ mɔi⁵³。	tai4 moi4、nzi4 moi4、tham1 moi4、thi4 moi4、ngh3 moi4、luk1 moi4、cit1 moi4、the4 moi4。	大妹、二妹、三妹、四妹、五妹、六妹、七妹、细妹。
 128	215	树上还有个把两个果子。	su⁵³ hɔŋ⁵³ han¹³ iu³³⁵ tsak²² pa²¹ liɔŋ²¹ tsak²² kɔn²¹ ṇ⁰。	su4 hong4 han2 jiu1 zak1 ba3 liong3 zak1 gon3 r。	树上还有只把两只果儿。
 129	215	那个人有三十岁上下。	kai⁵³ tsak²² ȵin¹³ iu³³⁵ θam³³⁵ sip⁵⁵ θɔi⁵³ tsɔ²¹ iu⁵³。	gai4 zak1 nzin2 jiu1 tham1 sip2 thoi4 zo3 jiu4。	介只人有三十岁左右。
 130	216	他明天八点钟左右来这里。	ki¹³ sin¹³ tsau³³⁵ ȵit²² pat²² tiam²¹ tsuŋ³³⁵ tsɔ²¹ iu⁵³ lɔi¹³ it²² tʰaŋ⁵³。	gi2 sin2 zau1 nzit1 bat1 diam3 zung1 zo3 jiu4 loi2 jit1 tang4。	其晨朝日八点钟左右来一埕。
-131	216	我们村有一百多家，约有五百人。	ŋai¹³ ṇ⁰ tsʰun³³⁵ iu³³⁵ pak²² ki²¹ ka³³⁵, kai⁵³ iu³³⁵ ŋ̇²¹ pak²² ȵin¹³。	ngai2 r cun1 jiu1 bak1 gi3 ga1, gai4 jiu1 ngh3 bak1 nzin2。	吾人村有百几家，概有五百人。
-132	216	五六个人或（七）八九个人编成一组都可以。	ŋ̇²¹ luk²² tsak²² ȵin¹³ mɛ¹³ hɛ⁵³ tsu⁵³ pat²² kiu²¹ tsak²² ȵin¹³ tsɔ⁵³ it²² tsu²¹ tu³³⁵ tɛt²²。	ngh3 luk1 zak1 nzin2 me2 he4 zu4 bat1 giu3 zak1 nzin2 zo4 jit1 zu3 du1 det1。	五六只人弥係著八九只人做一组都得。
+131	216	我们村有一百多家，约有五百人。	ŋai¹³ ṇ⁰ tsʰun³³⁵ iu³³⁵ pak²² ki²¹ ka³³⁵, kai⁵³ iu³³⁵ ŋ̇²¹ pak²² ȵin¹³。	ngai2 r cun1 jiu1 bak1 gi3 ga1, gai4 jiu1 ngh3 bak1 nzin2。	吾人村有百几家，计有五百人。
+132	216	五六个人或（七）八九个人编成一组都可以。	ŋ̇²¹ luk²² tsak²² ȵin¹³ mɛ¹³ hɛ⁵³ tsu⁵³ pat²² kiu²¹ tsak²² ȵin¹³ tsɔ⁵³ it²² tsu²¹ tu³³⁵ tɛt²²。	ngh3 luk1 zak1 nzin2 me2 he4 zu4 bat1 giu3 zak1 nzin2 zo4 jit1 zu3 du1 det1。	五六只人靡係著八九只人做一组都得。
 133	216	河边有三（四）五个人洗衣服。	hɔ¹³ lak²² sun¹³ iu³³⁵ θam³³⁵ θi⁵³ tsak²² ȵin¹³ θɛ²¹ θam³³⁵ fu⁵³。	ho2 lak1 sun2 jiu1 tham1 thi4 zak1 nzin2 the3 tham1 fu4。	河阞唇有三四只人洗衫裤。
 134	216	这个孩子大约有十二、三岁。	tsak²² a³³⁵ tsiau²¹ ŋ̇⁰ tʰai⁵³ iɔk²² iu³³⁵ sip⁵⁵ ȵi⁵³ θam³³⁵ θɔi⁵³。	zak1 qa1 ziau3 r tai4 jok1 jiu1 sip2 nzi4 tham1 thoi4。	只阿僬儿大约有十二、三岁。
 135	216	他父亲已经七八十岁了。	kia³³⁵ suk²² iu³³⁵ tsʰit²² pat²² sip⁵⁵ θɔi⁵³ ɛ¹³。	gia1 suk1 jiu1 cit1 bat1 sip2 thoi4 qe2。	渠叔有七八十岁矣。
@@ -139,16 +139,16 @@
 137	216	他有八成是不来了的。	ki¹³ mau¹³ tʰin⁵³ lɔi¹³ ɛ¹³ kɛ²¹ lɔ²¹。	gi2 mau2 tin4 loi2 qe2 ge3 lo3。	其冇定来矣个啰。
 138	216	这片稻子已经成熟了七八成了。	it²² pʰɔk²² vɔ¹³ suk⁵⁵ iu³³⁵ tsʰit²² pat²² tsʰaŋ¹³ ɛ¹³。	jit1 pok1 vo2 suk2 jiu1 cit1 bat1 cang2 qe2。	一幅禾熟有七八成矣。
 139	216	我要三分之一，你要三分之二。	ŋai¹³ ɔi⁵³ θam³³⁵ fun⁵³ it²², ȵi⁵³ ɔi⁵³ θam³³⁵ fun⁵³ ȵi⁵³。	ngai2 qoi4 tham1 fun4 jit1, nzi4 qoi4 tham1 fun4 nzi4。	吾爱三分一，尔爱三分二。
-140	217	这班学生，一半是男孩，一半是女孩，大半是我们村的，小半是外村的。	it²² pan³³⁵ hɔk⁵⁵ θaŋ³³⁵, it²² pan⁵³ hɛ⁵³ lai⁵³ ṇ⁰, it²² pan⁵³ hɛ⁵³ mɔi⁵³ ṇ⁰, tuŋ²¹ hɛ⁵³ ŋai¹³ ṇ⁰ tsʰun³³⁵ kɛ²¹ tɔ³³⁵, tsu⁵³ iu³³⁵ tit⁵⁵ ṇ⁰ hɛ⁵³ ŋɔi⁵³ tsʰun³³⁵ kɛ²¹ ȵau³³⁵。	jit1 ban1 hok2 thang1, jit1 ban4 he4 lai4 r, jit1 ban4 he4 moi4 r, dung3 he4 ngai2 r cun1 ge3 do1, zu4 jiu1 dit2 r he4 ngoi4 cun1 ge3。	一班学生，一半係赖儿，一半係妹儿，佟係吾儿村个多，著有啲儿係外村个。
+140	217	这班学生，一半是男孩，一半是女孩，大半是我们村的，小半是外村的。	it²² pan³³⁵ hɔk⁵⁵ θaŋ³³⁵, it²² pan⁵³ hɛ⁵³ lai⁵³ ṇ⁰, it²² pan⁵³ hɛ⁵³ mɔi⁵³ ṇ⁰, tuŋ²¹ hɛ⁵³ ŋai¹³ ṇ⁰ tsʰun³³⁵ kɛ²¹ tɔ³³⁵, tsu⁵³ iu³³⁵ tit⁵⁵ ṇ⁰ hɛ⁵³ ŋɔi⁵³ tsʰun³³⁵ kɛ²¹ ȵau³³⁵。	jit1 ban1 hok2 thang1, jit1 ban4 he4 lai4 r, jit1 ban4 he4 moi4 r, dung3 he4 ngai2 r cun1 ge3 do1, zu4 jiu1 dit2 r he4 ngoi4 cun1 ge3。	一班学生，一半係赖儿，一半係妹儿，佟係吾人村个多，著有啲儿係外村个。
 141	217	全村的人都来开会了。	tsʰɔn¹³ tsʰun³³⁵ kɛ²¹ ȵin¹³ tuŋ²¹ lɔi¹³ hɔi³³⁵ fui⁵³ ɛ¹³。	con2 cun1 ge3 nzin2 dung3 loi2 hoi1 fui4 qe2。	全村个人佟来开会矣。
 142	217	他们全家都出去了。	kian³³⁵ ṇ⁰ it²² ka³³⁵ ȵin¹³ tu³³⁵ tsʰut²² si⁵³ hɔi³³⁵ ɛ¹³。	gian1 r jit1 ga1 nzin2 du1 cut1 si4 hoi1 qe2。	渠人一家人都出去开矣。
 143	217	这些鱼不太大，整条煎吧。	it²² tit⁵⁵ ŋ̇¹³ mau¹³ tsaŋ⁵³ tʰai⁵³, saŋ¹³ tʰiau¹³ tsɛn³³⁵ lɔ²¹。	jit1 dit2 ngh2 mau2 zang4 tai4, sang2 tiau2 zen1 lo3。	一啲鱼冇正大，成条煎啰。
 144	217	给我一点水喝。  一点儿水也没有了。	pun³³⁵ tit⁵⁵ ṇ⁰ sui²¹ ŋai¹³ sit⁵⁵。  it²² tit⁵⁵ ṇ⁰ sui²¹ tu³³⁵ mau¹³ iu³³⁵ ɛ¹³。	bun1 dit2 r sui3 ngai2 sit2。  jit1 dit2 r sui3 du1 mau2 jiu1 qe2。	分啲儿水吾食。  一啲儿水都冇有矣。
 145	217	他买了一些布回来。  一个人也没有。	ki¹³ mai³³⁵ tit⁵⁵ ṇ⁰ pu⁵³ tsɔn²¹ lɔi¹³。  tsak²² ȵin¹³ tu³³⁵ mau¹³ iu³³⁵。	gi2 mai1 dit2 r bu4 zon3 loi2。  zak1 nzin2 du1 mau2 jiu1。	其买啲儿布转来。  只人都冇有。
-146	217	有些人挖土，有些人挑。	iu³³⁵ tit⁵⁵ ȵin¹³ vat²² nai¹³, iu³³⁵ tit⁵⁵ ȵin¹³ kʰai³³⁵。	jiu1 dit2 nzin2 vat1 nai2, jiu1 dit2 nzin2 kai1。	有啲人挖泥，有啲人孩。
+146	217	有些人挖土，有些人挑。	iu³³⁵ tit⁵⁵ ȵin¹³ vat²² nai¹³, iu³³⁵ tit⁵⁵ ȵin¹³ kʰai³³⁵。	jiu1 dit2 nzin2 vat1 nai2, jiu1 dit2 nzin2 kai1。	有啲人挖泥，有啲人㧡。
 147	217	他好一些了。	ki¹³ hau²¹ tit⁵⁵ ṇ⁰ ɛ¹³。	gi2 hau3 dit2 r qe2。	其好啲儿矣。
 148	217	这些猪都很肥。	it²² tit⁵⁵ tsu³³⁵ tu³³⁵ put²² tit⁵⁵ pʰui¹³。	jit1 dit2 zu1 du1 but1 dit2 pui2。	一啲猪都不啲肥。
-149	217	那些树长得很茂盛。	kai⁵³ tit⁵⁵ su⁵³ θaŋ³³⁵ tɛt²² tsin³³⁵ ka⁵³ ȵuŋ¹³。	gai4 dit2 su4 thang1 det1 zin1 ga4 nziung2。	介啲树生得真个浓。
+149	217	那些树长得很茂盛。	kai⁵³ tit⁵⁵ su⁵³ θaŋ³³⁵ tɛt²² tsin³³⁵ ka⁵³ ȵuŋ¹³。	gai4 dit2 su4 thang1 det1 zin1 ga4 nziung2。	介啲树生得真架浓。
 150	218	他是一九五八年三月二十三日出生的。	ki¹³ hɛ⁵³ it²² kiu²¹ ŋ̇²¹ pat²² ȵɛn¹³ θam³³⁵ ȵɛt⁵⁵ ȵip⁵⁵ θam³³⁵ tsʰut²² sɛ⁵³ kɛ²¹。	gi2 he4 jit1 giu3 ngh3 bat1 nzien2 tham1 nziet2 nzip2 tham1 cut1 se4 ge3。	其係一九五八年三月廿三出世个。
 151	218	我们村平均每户有三只猪、两只羊。	ŋai¹³ ṇ⁰ tsʰun³³⁵ pʰin¹³ kiun³³⁵ mui³³⁵ ka³³⁵ iu³³⁵ θam³³⁵ tsak²² tsu³³⁵、liɔŋ²¹ tsak²² iɔŋ¹³。	ngai2 r cun1 pin2 giun1 mui1 ga1 jiu1 tham1 zak1 zu1、liong3 zak1 jong2。	吾人村平均每家有三只猪、两只羊。
 152	218	（只）羊比（只）猪干净。	iɔŋ¹³ pi²¹ tsu³³⁵ kɔ⁵³ laŋ¹³ li⁵³。	jong2 bi3 zu1 go4 lang2 li4。	羊比猪过伶俐。
@@ -162,9 +162,9 @@
 160	218	这一群牛只只都很肥。	it²² pɔŋ³³⁵ ȵiu¹³ tsak²² tsak²² kan²¹ pʰui¹³。	jit1 bong1 nziu2 zak1 zak1 gan3 pui2。	一帮牛只只咁肥。
 161	219	条条绳子都一样长。	tʰiau¹³ tʰiau¹³ θɔk²² tu⁵³ kan²¹ tsʰɔŋ¹³。	tiau2 tiau2 thok1 du4 gan3 cong2。	条条索都咁长。
 162	219	你给哪一本（能否说“本本”）都行。	ȵi¹³ pun³³⁵ nai⁵³ pun²¹ tu³³⁵ tɛt²²。	nzi2 bun1 nai4 bun3 du1 det1。	尔分哪本都得。
-163	219	那些黄豆粒儿大。	kai⁵³ tit⁵⁵ vɔŋ¹³ tʰɛu⁵³ tsin³³⁵ ka⁵³ tʰai⁵³ kɛ²¹。	gai4 dit2 vong2 teu4 zin1 ga4 tai4 ge3。	介啲黄豆真个大个。
+163	219	那些黄豆粒儿大。	kai⁵³ tit⁵⁵ vɔŋ¹³ tʰɛu⁵³ tsin³³⁵ ka⁵³ tʰai⁵³ kɛ²¹。	gai4 dit2 vong2 teu4 zin1 ga4 tai4 ge3。	介啲黄豆真架大个。
 164	219	鸡蛋论个儿卖，不论斤卖。	kai³³⁵ tsʰun³³⁵ lun⁵³ tsak²² mai⁵³，mau¹³ lun⁵³ kin³³⁵ mai⁵³。	gai1 cun1 lun4 zak1 mai4，mau2 lun4 gin1 mai4。	鸡春论只卖，冇论斤卖。
-165	219	这些竹子，条儿真长。	it²² tit⁵⁵ tsuk²² tsin³³⁵ ka⁵³ tsʰɔŋ¹³。	jit1 dit2 zuk1 zin1 ga4 cong2。	一啲竹真个长。
+165	219	这些竹子，条儿真长。	it²² tit⁵⁵ tsuk²² tsin³³⁵ ka⁵³ tsʰɔŋ¹³。	jit1 dit2 zuk1 zin1 ga4 cong2。	一啲竹真架长。
 166	219	这只好，那只不好。（指鸡、鸭）	it²² tsak²² hau²¹，kai⁵³ tsak²² mau¹³ hau²¹。	jit1 zak1 hau3，gai4 zak1 mau2 hau3。	一只好，介只冇好。
 167	219	我吃这个小的，你吃那个大的。	ŋai¹³ sit⁵⁵ θɛ⁵³ it²² tsak²²，ȵi¹³ sit⁵⁵ tʰai⁵³ kai⁵³ tsak²²。	ngai2 sit2 the4 jit1 zak1，nzi2 sit2 tai4 gai4 zak1。	吾食细一只，尔食大介只。
 168	219	我们大家来分果子，一人一个。	ŋai¹³ ṇ⁰ lɔi¹³ fun³³⁵ kɔn²¹ ṇ⁰，it²² tsak²² ȵin¹³ it²² tsak²²。	ngai2 r loi2 fun1 gon3 r，jit1 zak1 nzin2 jit1 zak1。	吾人来分果儿，一只人一只。
@@ -190,7 +190,7 @@
 188	221	（原件无普通话首行）	kɛu²¹ ŋuŋ¹³ ŋuŋ¹³ sɔŋ²¹。	geu3 ngung2 ngung2 song3。	狗喁喁响。（狗遇到陌生人的叫）
 189	221	笑哈哈，笑嘻嘻。	θiau⁵³ ha³³⁵ ha³³⁵，θiau⁵³ hi³³⁵ hi³³⁵。	thiau4 ha1 ha1，thiau4 hi1 hi1。	笑哈哈，笑嘻嘻。
 190	221	（原件无普通话首行）	ha³³⁵ ha³³⁵ θiau⁵³，hɛ³³⁵ hɛ³³⁵ θiau⁵³。	ha1 ha1 thiau4，he1 he1 thiau4。	哈哈笑，嘿嘿笑。
-191	221	树叶纷纷落下来。	su⁵³ iap⁵⁵ θɔ²¹ θɔ²¹ tɛt²² ha³³⁵ lɔi¹³。	su4 jap2 tho3 tho3 det1 ha1 loi2。	树叶簌簌得下来。
+191	221	树叶纷纷落下来。	su⁵³ iap⁵⁵ θɔ²¹ θɔ²¹ tɛt²² ha³³⁵ lɔi¹³。	su4 jap2 tho3 tho3 det1 ha1 loi2。	树叶簌簌跌下来。
 192	221	整齐地坐着。	tsin²¹ tsʰɛ¹³ kɛ²¹ tsʰɔ³³⁵ kin²¹。	zin3 ce2 ge3 co1 gin3。	整齐个坐紧。
 193	222	鸡和猪被吓得东奔西跑。	kai³³⁵ tʰuŋ¹³ tsu³³⁵ tsʰɔk⁵⁵ hak²² tɛt²² θi⁵³ pɛn³³⁵ tsɛu²¹。	gai1 tung2 zu1 cok2 hak1 det1 thi4 ben1 zeu3。	鸡同猪着吓得四边走。
 194	222	人们纷纷地跑去看。	it²² tit⁵⁵ ȵin¹³ tsʰɔ⁵³ tsʰɔ⁵³ tsɛu²¹ si⁵³ kʰɔn⁵³。	jit1 dit2 nzin2 co4 co4 zeu3 si4 kon4。	一啲人错错走去看。
@@ -204,7 +204,7 @@
 202	222	急急忙忙地洗。	tsi²¹ tsi²¹ kɔn²¹ kɔn²¹ kɛ²¹ θɛ²¹。	zi3 zi3 gon3 gon3 ge3 the3。	止止管管个洗。
 203	222	这些树死了砍掉罢。	it²² tit⁵⁵ su⁵³ θi²¹ hɔi³³⁵ ɛ¹³，tɔk⁵⁵ hɔi³³⁵ si⁵³。	jit1 dit2 su4 thi3 hoi1 qe2，dok2 hoi1 si4。	一啲树死开矣，斫开去。
 204	223	胡乱地洗。	kun³³⁵ ti³³⁵ θɛ²¹。	gun1 di1 the3。	仅知洗。
-205	223	天晚了随便种了算了。	ia⁵³ ɛ¹³，tsi²¹ kɔn²¹ tsuŋ⁵³ hɔi³³⁵ tsu⁵³ θɔn⁵³ ɛ¹³。	ja4 qe2，zi3 gon3 zung4 hoi1 zu4 thon4 qe2。	夜矣，纸管种开著算矣。
+205	223	天晚了随便种了算了。	ia⁵³ ɛ¹³，tsi²¹ kɔn²¹ tsuŋ⁵³ hɔi³³⁵ tsu⁵³ θɔn⁵³ ɛ¹³。	ja4 qe2，zi3 gon3 zung4 hoi1 zu4 thon4 qe2。	夜矣，止管种开著算矣。
 206	223	马马虎虎地种。	tsi²¹ tsi²¹ kɔn²¹ kɔn²¹ kɛ²¹ tsuŋ⁵³。	zi3 zi3 gon3 gon3 ge3 zung4。	止止管管个种。
 207	223	很快地种。	tsuŋ⁵³ tɛt²² put²² tit⁵⁵ kʰai⁵³。	zung4 det1 but1 dit2 kai4。	种得不啲快。
 208	223	当我到他家的时候，他正在吃饭。	ŋai¹³ si⁵³ tau⁵³ kia³³⁵ kʰa³³⁵ kai⁵³ si¹³，ki¹³ tsaŋ⁵³ sit⁵⁵ fan⁵³。	ngai2 si4 dau4 gia1 ka1 gai4 si2，gi2 zang4 sit2 fan4。	吾去到渠家介时，其正食饭。
@@ -231,7 +231,7 @@
 229	225	今天是三月初五。	kim³³⁵ ȵit²² hɛ⁵³ θam³³⁵ ȵɛt⁵⁵ tsʰɔ³³⁵ ŋ̇²¹。	gim1 nzit1 he4 tham1 nziet2 co1 ngh3。	今日係三月初五。
 230	225	他就是我的大儿子。	ki¹³ tsu⁵³ hɛ⁵³ ŋa³³⁵ kɛ²¹ tʰai⁵³ lai⁵³。	gi2 zu4 he4 nga1 ge3 tai4 lai4。	其著係吾个大赖。
 231	225	这封信是不是你写的? 是。不是。	it²² fuŋ³³⁵ θin⁵³ hɛ⁵³ mau¹³ hɛ⁵³ ȵi¹³ θia²¹ kɛ²¹? hɛ⁵³。mau¹³ hɛ⁵³。	jit1 fung1 thin4 he4 mau2 he4 nzi2 thia3 ge3? he4。mau2 he4。	一封信係冇係尔写个？ 係。冇係。
-232	225	今天真是好日子。	kim³³⁵ ȵit²² tsin³³⁵ ka⁵³ hɛ⁵³ hau²¹ ȵit²² tsɿ²¹。	gim1 nzit1 zin1 ga4 he4 hau3 nzit1 zw3。	今日真个係好日子。
+232	225	今天真是好日子。	kim³³⁵ ȵit²² tsin³³⁵ ka⁵³ hɛ⁵³ hau²¹ ȵit²² tsɿ²¹。	gim1 nzit1 zin1 ga4 he4 hau3 nzit1 zw3。	今日真架係好日子。
 233	225	这里有野猪，没有麂子（黄猄）。	it²² tʰaŋ⁵³ iu³³⁵ ia³³⁵ tsu³³⁵，mau¹³ iu³³⁵ vɔŋ¹³ kiaŋ³³⁵。	jit1 tang4 jiu1 ja1 zu1，mau2 jiu1 vong2 giang1。	一埕有野猪，冇有黄猄。
 234	225	我有一双皮鞋，但没有袜子。	ŋai¹³ iu³³⁵ it²² tui⁵³ pʰi¹³ hai¹³，mau¹³ iu³³⁵ mat²²。	ngai2 jiu1 jit1 dui4 pi2 hai2，mau2 jiu1 mat1。	吾有一对皮鞋，冇有袜。
 235	226	有人来找你。	iu³³⁵ ȵin¹³ lɔi¹³ pʰɛ⁵³ ȵi¹³。	jiu1 nzin2 loi2 pe4 nzi2。	有人来睥尔。
@@ -260,7 +260,7 @@
 258	228	他搓了一条长长的绳子。	ki¹³ nɔ¹³ hɔi³³⁵ tʰiau¹³ tsʰɔŋ¹³ tsʰɔŋ¹³ kɛ²¹ θɔk²²。	gi2 no2 hoi1 tiau2 cong2 cong2 ge3 thok1。	其捼开条长长个索。
 259	228	房子前面有一株高高的树。	uk²² ȵam⁵³ tsʰɛn¹³ iu³³⁵ pʰɔ³³⁵ kau³³⁵ kau³³⁵ kɛ²¹ su⁵³。	quk1 nziam4 cen2 jiu1 po1 gau1 gau1 ge3 su4。	屋念前有棵高高个树。
 260	228	这条路弯弯曲曲的不好走。	it²² tʰiau¹³ lu⁵³ van³³⁵ van³³⁵ kʰiuk²² kʰiuk²² mau¹³ hau²¹ haŋ¹³。	jit1 tiau2 lu4 van1 van1 kiuk1 kiuk1 mau2 hau3 hang2。	一条路弯弯曲曲冇好行。
-261	228	这个孩子白白胖胖的，真可爱。	it²² tsak²² a³³⁵ tsiau²¹ ŋ̇⁰ pʰak⁵⁵ θut⁵⁵ θut⁵⁵ ṇ⁰ ɛ¹³，tsin³³⁵ ka⁵³ hau²¹ ŋ̇⁰ kɛ²¹。	jit1 zak1 qa1 ziau3 r pak2 thut2 thut2 r qe2，zin1 ga4 hau3 r ge3。	一只阿僬儿白雪雪儿矣，真个好儿个。
+261	228	这个孩子白白胖胖的，真可爱。	it²² tsak²² a³³⁵ tsiau²¹ ŋ̇⁰ pʰak⁵⁵ θut⁵⁵ θut⁵⁵ ṇ⁰ ɛ¹³，tsin³³⁵ ka⁵³ hau²¹ ŋ̇⁰ kɛ²¹。	jit1 zak1 qa1 ziau3 r pak2 thut2 thut2 r qe2，zin1 ga4 hau3 r ge3。	一只阿僬儿白雪雪儿矣，真架好儿个。
 262	228	今年的禾苗长得绿油油的。	kim³³⁵ ȵɛn¹³ kɛ²¹ vɔ¹³ θaŋ³³⁵ tɛt²² vu³³⁵ hɛp⁵⁵ hɛp⁵⁵ ɛ¹³。	gim1 nzien2 ge3 vo2 thang1 det1 vu1 hep2 hep2 qe2。	今年个禾生得乌嘿嘿矣。
 263	228	这些果子酸溜溜的。	tit⁵⁵ kɔn²¹ ṇ⁰ θɔn³³⁵ tiu³³⁵ tiu³³⁵ ɛ¹³。	dit2 gon3 r thon1 diu1 diu1 qe2。	啲果儿酸丢丢矣。
 264	228	粮食堆满仓。	kuk²² tɔi³³⁵ man³³⁵ uk²²。	guk1 doi1 man1 quk1。	谷堆满屋。
@@ -285,7 +285,7 @@
 283	230	那个漂亮的姑娘是谁？	kai⁵³ tsak²² liaŋ⁵³ mɔi⁵³ hɛ⁵³ na¹³ ȵin¹³？	gai4 zak1 liang4 moi4 he4 na2 nzin2？	介只靓妹係哪人？
 284	230	这样做比较好。	kan²¹ ȵɔŋ⁵³ tsɔ⁵³ ku⁵³ hau²¹。	gan3 nziong4 zo4 gu4 hau3。	咁样做顾好。
 285	230	我这份比较多。	ŋa³³⁵ it²² fun⁵³ ku⁵³ tɔ³³⁵。	nga1 jit1 fun4 gu4 do1。	吾一份顾多。
-286	230	这座山高极了。	it²² tsak²² liaŋ³³⁵ tsin³³⁵ ka⁵³ kau³³⁵ kɛ²¹。	jit1 zak1 liang1 zin1 ga4 gau1 ge3。	一只岭真个高个。
+286	230	这座山高极了。	it²² tsak²² liaŋ³³⁵ tsin³³⁵ ka⁵³ kau³³⁵ kɛ²¹。	jit1 zak1 liang1 zin1 ga4 gau1 ge3。	一只岭真架高个。
 287	230	我比你高，他比我高。	ŋai¹³ kau³³⁵ kɔ⁵³ ȵi¹³，ki¹³ kau³³⁵ kɔ⁵³ ŋai¹³。	ngai2 gau1 go4 nzi2，gi2 gau1 go4 ngai2。	吾高过尔，其高过吾。
 288	231	我们三个人里面他最高。	ŋai¹³ ṇ⁰ θam³³⁵ tsak²² ȵin¹³ ki¹³ tsi⁵³ kau³³⁵。	ngai2 r tham1 zak1 nzin2 gi2 zi4 gau1。	吾人三只人其至高。
 289	231	哥哥比弟弟大两岁。还能说：“哥哥大弟弟两岁。”	a³³⁵ kɔ³³⁵ tʰai⁵³ liɔŋ²¹ θɔi⁵³ kɔ⁵³ lau²¹ tʰai³³⁵。 a³³⁵ kɔ³³⁵ pi²¹ lau²¹ tʰai³³⁵ tʰai⁵³ liɔŋ²¹ θɔi⁵³。	qa1 go1 tai4 liong3 thoi4 go4 lau3 tai1。 qa1 go1 bi3 lau3 tai1 tai4 liong3 thoi4。	阿哥大两岁过老弟。 阿哥比老弟大两岁。
@@ -314,14 +314,14 @@
 312	233	我不太想吃。	ŋai¹³ mau¹³ tsaŋ⁵³ θiɔŋ²¹ sit⁵⁵。	ngai2 mau2 zang4 thiong3 sit2。	吾冇正想食。
 313	233	我很喜欢他。	ŋai¹³ hau²¹ si²¹ fɔn³³⁵ ki¹³。	ngai2 hau3 si3 fon1 gi2。	吾好喜欢其。
 314	233	他非常害怕。	ki¹³ put²² tit⁵⁵ pʰa⁵³。	gi2 but1 dit2 pa4。	其不啲怕。
-315	233	你真的去吗?	ȵi¹³ tsin³³⁵ ka⁵³ fɔ²¹ si⁵³ mau¹³ kɛ⁰?	nzi2 zin1 ga4 fo3 si4 mau2 ge2?	尔真个火起冇个？
+315	233	你真的去吗?	ȵi¹³ tsin³³⁵ ka⁵³ fɔ²¹ si⁵³ mau¹³ kɛ⁰?	nzi2 zin1 ga4 fo3 si4 mau2 ge2?	尔真架火起冇个？
 316	233	这匹马跑得真快。	it²² tsak²² ma³³⁵ tsɛu²¹ tɛt²² hau²¹ kʰai⁵³。	jit1 zak1 ma1 zeu3 det1 hau3 kai4。	一只马走得好快。
 317	233	你哥哥真好。	ȵa³³⁵ kɔ³³⁵ nɛn³³⁵ hau²¹。	nzia1 go1 nen1 hau3。	汝哥佇好。
-318	233	这条河深极了。	it²² tʰiau¹³ hɔ¹³ lak²² tsin³³⁵ ka⁵³ tsʰim³³⁵ kɛ²¹。	jit1 tiau2 ho2 lak1 zin1 ga4 cim1 ge3。	一条河阞真个深个。
+318	233	这条河深极了。	it²² tʰiau¹³ hɔ¹³ lak²² tsin³³⁵ ka⁵³ tsʰim³³⁵ kɛ²¹。	jit1 tiau2 ho2 lak1 zin1 ga4 cim1 ge3。	一条河阞真架深个。
 319	233	大家都来了。	tʰai⁵³ ka³³⁵ tu³³⁵ lɔi¹³ ɛ¹³。	tai4 ga1 du1 loi2 qe2。	大家都来矣。
 320	234	这些东西全给你了。	it²² tit⁵⁵ tuŋ³³⁵ θi³³⁵ it²² ha⁵³ pun³³⁵ ȵi¹³ hɔi³³⁵ si⁵³。	jit1 dit2 dung1 thi1 jit1 ha4 bun1 nzi2 hoi1 si4。	一啲东西一下分尔开去。
 321	234	这本书好极了。	it²² pun²¹ su³³⁵ put²² tit⁵⁵ hau²¹。	jit1 bun3 su1 but1 dit2 hau3。	一本书不啲好。
-322	234	这几天热得很。	it²² ki²¹ ȵit²² tsin³³⁵ ka⁵³ ȵɛt⁵⁵。	jit1 gi3 nzit1 zin1 ga4 nziet2。	一几日真个热。
+322	234	这几天热得很。	it²² ki²¹ ȵit²² tsin³³⁵ ka⁵³ ȵɛt⁵⁵。	jit1 gi3 nzit1 zin1 ga4 nziet2。	一几日真架热。
 323	234	我和你一起去。	ŋai¹³ tʰuŋ¹³ ȵi¹³ si⁵³。	ngai2 tung2 nzi2 si4。	吾同尔去。
 324	234	我只到过这里，没有到过别的地方。	ŋai¹³ tsu⁵³ tau⁵³ kɔ⁵³ it²² tʰaŋ⁵³ iau³³⁵, mau¹³ si⁵³ kɔ⁵³ pʰɛt⁵⁵ ȵi⁵³ tʰaŋ⁵³。	ngai2 zu4 dau4 go4 jit1 tang4 jau1, mau2 si4 go4 pet2 nzi4 tang4。	吾著到过一埕吆，冇去过别二埕。
 325	234	他还没有来。	ki¹³ han¹³ mɛn¹³ lɔi¹³ tsʰɔi³³⁵。	gi2 han2 men2 loi2 coi1。	其还吂来才。
@@ -330,10 +330,10 @@
 328	234	你也唱，我也唱，大家都唱。	ȵi¹³ ia³³⁵ tsʰɔŋ⁵³, ŋai¹³ ia³³⁵ tsʰɔŋ⁵³, tʰai⁵³ ka³³⁵ tu³³⁵ tsʰɔŋ⁵³。	nzi2 ja1 cong4, ngai2 ja1 cong4, tai4 ga1 du1 cong4。	尔也唱，吾也唱，大家都唱。
 329	234	这样做也好。	kan²¹ ȵɔŋ⁵³ tsɔ⁵³ ia³³⁵ hau²¹。	gan3 nziong4 zo4 ja1 hau3。	咁样做也好。
 330	235	再过半个月，就割稻子了。	tsai⁵³ kɔ⁵³ pan⁵³ tsak²² ȵɛt⁵⁵, tsu⁵³ tɛt²² kɔt²² vɔ¹³ ɛ¹³。	zai4 go4 ban4 zak1 nziet2, zu4 det1 got1 vo2 qe2。	再过半只月，著得割禾矣。
-331	235	随你怎么说，反正我是不相信的。	tʰaŋ⁵³ ȵi¹³ nai⁵³ iɔŋ⁵³ kɔŋ²¹ ŋ̇⁰ tɛt²², ŋai¹³ tu³³⁵ mau¹³ θin⁵³。	tang4 nzi2 nai4 jong4 gong3 r det1, ngai2 du1 mau2 thin4。	听尔哪样讲儿的，吾都冇信。
+331	235	随你怎么说，反正我是不相信的。	tʰaŋ⁵³ ȵi¹³ nai⁵³ iɔŋ⁵³ kɔŋ²¹ ŋ̇⁰ tɛt²², ŋai¹³ tu³³⁵ mau¹³ θin⁵³。	tang4 nzi2 nai4 jong4 gong3 r det1, ngai2 du1 mau2 thin4。	听尔哪样讲儿得，吾都冇信。
 332	235	你怕不怕鬼? 我不怕。	ȵi¹³ pʰa⁵³ kui²¹ mau¹³? ŋai¹³ mau¹³ pʰa⁵³。	nzi2 pa4 gui3 mau2? ngai2 mau2 pa4。	尔怕鬼冇？ 吾冇怕。
 333	235	你别吵闹。 别说人家。	ȵi¹³ muk⁵⁵ tsʰau¹³。 muk⁵⁵ kɔŋ²¹ ŋ̇¹³ ka³³⁵。	nzi2 muk2 cau2。 muk2 gong3 ngh2 ga1。	尔莫吵。 莫讲人家。
-334	235	我仅有一枝笔。	ŋai¹³ tsʰu⁵³ iu³³⁵ kɔn²¹ ṇ⁰ pit²² iau³³⁵。	ngai2 cu4 jiu1 gon3 r bit1 jau1。	吾住有管儿笔吆。
+334	235	我仅有一枝笔。	ŋai¹³ tsʰu⁵³ iu³³⁵ kɔn²¹ ṇ⁰ pit²² iau³³⁵。	ngai2 cu4 jiu1 gon3 r bit1 jau1。	吾著有管儿笔吆。
 335	235	再吃一碗（再）。	sit⁵⁵ vɔn²¹ ṇ⁰ tʰiam³³⁵。	sit2 von3 r tiam1。	食碗儿添。
 336	235	你先去（先）。	ȵi¹³ si⁵³ θɛn³³⁵。	nzi2 si4 then1。	尔去先。
 337	235	他一边说，一边笑。	ki¹³ it²² pɛn³³⁵ kɔŋ²¹, it²² pɛn³³⁵ θiau⁵³。	gi2 jit1 ben1 gong3, jit1 ben1 thiau4。	其一边讲，一边笑。
@@ -351,7 +351,7 @@
 349	236	我们两个孩子都到外婆家去了。	ŋai¹³ ṇ⁰ liɔŋ²¹ tsak²² a³³⁵ tsiau²¹ ŋ̇⁰ tu³³⁵ si⁵³ hɔi³³⁵ tsia²¹ pʰɔ¹³ kʰa³³⁵ ɛ¹³。	ngai2 r liong3 zak1 qa1 ziau3 r du1 si4 hoi1 zia3 po2 ka1 qe2。	吾人两只阿僬儿都去开姐婆家矣。
 350	236	他被黄蜂刺了。	ki¹³ tsʰɔk⁵⁵ vɔŋ¹³ fuŋ³³⁵ tiau³³⁵ ɛ¹³。	gi2 cok2 vong2 fung1 diau1 qe2。	其着黄蜂鍣矣。
 351	237	犁头是用铁做的。	lai¹³ tʰɛu¹³ hɛ⁵³ θɿ²¹ tʰɛt²² tsɔ⁵³ kɛ²¹。	lai2 teu2 he4 thw3 tet1 zo4 ge3。	犁头係使铁做个。
-352	237	我在山上砍柴。	ŋai¹³ tsʰɔi³³⁵ liaŋ³³⁵ kɔŋ³³⁵ tɔk⁵⁵ tsʰai¹³。	ngai2 coi1 liang1 gong1 dok2 cai2。	吾在岭光斫柴。
+352	237	我在山上砍柴。	ŋai¹³ tsʰɔi³³⁵ liaŋ³³⁵ kɔŋ³³⁵ tɔk⁵⁵ tsʰai¹³。	ngai2 coi1 liang1 gong1 dok2 cai2。	吾在岭岗斫柴。
 353	237	有一只狗躺在路中间。	iu³³⁵ tsak²² kɛu²¹ sɔi⁵³ tsʰɔi³³⁵ tʰai⁵³ lu⁵³ tsuŋ³³⁵ iɔŋ³³⁵。	jiu1 zak1 geu3 soi4 coi1 tai4 lu4 zung1 jong1。	有只狗睡在大路中央。
 354	237	打鱼的人沿着河边走去。	ta²¹ ŋ̇¹³ kɛ²¹ ȵin¹³ sun⁵³ tsʰɔk⁵⁵ hɔ¹³ lak²² sun¹³ haŋ¹³ si⁵³。	da3 ngh2 ge3 nzin2 sun4 cok2 ho2 lak1 sun2 hang2 si4。	打鱼个人顺着河阞唇行去。
 355	237	向前走一会儿就到了。	ta²¹ tsʰɛn¹³ mɛn⁵³ tsai⁵³ haŋ¹³ han⁵³ ṇ⁰ tsu⁵³ tau⁵³ ɛ¹³。	da3 cen2 men4 zai4 hang2 han4 r zu4 dau4 qe2。	打前面再行下儿著到矣。
@@ -360,12 +360,12 @@
 358	237	我去跟他借一本书。	ŋai¹³ si⁵³ tʰuŋ¹³ ki¹³ tsia⁵³ pun²¹ su³³⁵。	ngai2 si4 tung2 gi2 zia4 bun3 su1。	吾去同其借本书。
 359	237	走向东方。	haŋ¹³ sɔŋ⁵³ tuŋ³³⁵ fɔŋ³³⁵。	hang2 song4 dung1 fong1。	行向东方。
 360	237	他连饭也不吃就回去了。	ki¹³ lɛn¹³ fan⁵³ tu³³⁵ mau¹³ sit⁵⁵ tsu⁵³ tsɔn²¹ si⁵³ hɔi³³⁵ ɛ¹³。	gi2 len2 fan4 du1 mau2 sit2 zu4 zon3 si4 hoi1 qe2。	其连饭都冇食著转去开矣。
-361	238	百货公司的布真多，红的、蓝的、花的都有。	pak²² fɔ⁵³ tʰai⁵³ leu¹³ kɛ²¹ pu⁵³ tsin³³⁵ ka⁵³ tɔ³³⁵ kɛ²¹，fuŋ¹³ kɛ²¹、lam¹³ kɛ²¹、fa³³⁵ kɛ²¹ tu³³⁵ iu³³⁵。	bak1 fo4 tai4 leu2 ge3 bu4 zin1 ga4 do1 ge3，fung2 ge3、lam2 ge3、fa1 ge3 du1 jiu1。	百货公司个布真个多个，红个、蓝个、花个都有。
+361	238	百货公司的布真多，红的、蓝的、花的都有。	pak²² fɔ⁵³ tʰai⁵³ leu¹³ kɛ²¹ pu⁵³ tsin³³⁵ ka⁵³ tɔ³³⁵ kɛ²¹，fuŋ¹³ kɛ²¹、lam¹³ kɛ²¹、fa³³⁵ kɛ²¹ tu³³⁵ iu³³⁵。	bak1 fo4 tai4 leu2 ge3 bu4 zin1 ga4 do1 ge3，fung2 ge3、lam2 ge3、fa1 ge3 du1 jiu1。	百货公司个布真架多个，红个、蓝个、花个都有。
 362	238	白的是棉花，黄的是稻谷。	pʰak⁵⁵ kɛ²¹ hɛ⁵³ mɛn¹³ fa³³⁵，vɔŋ¹³ kɛ²¹ hɛ⁵³ kuk²²。	pak2 ge3 he4 men2 fa1，vong2 ge3 he4 guk1。	白个係棉花，黄个係谷。
 363	238	只要我们努力劳动，吃的穿的都不愁。	tsit²² iau⁵³ ŋai¹³ ṇ⁰ lɔk⁵⁵ lit⁵⁵ tsɔ⁵³，sit⁵⁵ tsɔk²² tu³³⁵ mau¹³ θɿ²¹ θɛu¹³。	zit1 jau4 ngai2 r lok2 lit2 zo4，sit2 zok1 du1 mau2 thw3 theu2。	只要吾人落力做，食着都冇使愁。
 364	238	今年咱们种的豆子都很好，你的比我的更好。	kim³³⁵ ȵɛn¹³ ŋai¹³ ṇ⁰ tsuŋ⁵³ kɛ²¹ tʰɛu⁵³ ṇ⁰ kin²¹ hau²¹ ɛ¹³，ȵa³³⁵ kɛ²¹ han¹³ hau²¹ kɔ⁵³ ŋa³³⁵ kɛ²¹。	gim1 nzien2 ngai2 r zung4 ge3 teu4 r gin3 hau3 qe2，nzia1 ge3 han2 hau3 go4 nga1 ge3。	今年吾人种个豆儿紧好矣，汝个还好过吾个。
 365	238	他说的句句都是实话。	ki¹³ kɔŋ²¹ kɛ²¹ ki⁵³ ki⁵³ tu³³⁵ hɛ⁵³ tsin³³⁵ va⁵³。	gi2 gong3 ge3 gi4 gi4 du1 he4 zin1 va4。	其讲个句句都係真话。
-366	238	我们学校的房子都是新盖的。	ŋai¹³ ṇ⁰ hɔk⁵⁵ kau²¹ kɛ²¹ uk²² tuŋ²¹ hɛ⁵³ θin³³⁵ θɛn³³⁵ tsɔ⁵³ kɛ²¹。	ngai2 r hok2 gau3 ge3 quk1 dung3 he4 thin1 then1 zo4 ge3。	吾人学校係屋佟係新鲜做个。
+366	238	我们学校的房子都是新盖的。	ŋai¹³ ṇ⁰ hɔk⁵⁵ kau²¹ kɛ²¹ uk²² tuŋ²¹ hɛ⁵³ θin³³⁵ θɛn³³⁵ tsɔ⁵³ kɛ²¹。	ngai2 r hok2 gau3 ge3 quk1 dung3 he4 thin1 then1 zo4 ge3。	吾人学校个屋佟係新鲜做个。
 367	238	他家的鸡被野猫吃了。	kia³³⁵ kʰa³³⁵ kɛ³¹ kai³³⁵ tsʰɔk⁵⁵ ia³³⁵ miau⁵³ sit⁵⁵ hɔi³³⁵ ɛ¹³。	gia1 ka1 ge3 gai1 cok2 ja1 miau4 sit2 hoi1 qe2。	渠家个鸡着野猫食开矣。
 368	238	我们家前年种的芭蕉今年都结果了。	ŋai¹³ ṇ⁰ kʰa³³⁵ tsʰɛn¹³ si¹³ tsuŋ⁵³ tsuŋ⁵³ kɛ²¹ tsiau³³⁵ kɔ²¹ su⁵³ kim³³⁵ ȵɛn¹³ tsu⁵³ saŋ¹³ kɔ²¹ ɛ¹³。	ngai2 r ka1 cen2 si2 zung4 zung4 ge3 ziau1 go3 su4 gim1 nzien2 zu4 sang2 go3 qe2。	吾人家前年时种个蕉果树今年著成果矣。
 369	238	这张桌子是他的。	tsɔŋ³³⁵ tʰɔi¹³ hɛ⁵³ kia³³⁵ kɛ²¹。	zong1 toi2 he4 gia1 ge3。	张台係渠个。
@@ -391,9 +391,9 @@
 389	240	我们选他当模范。	ŋai¹³ ṇ⁰ θɛn²¹ ki¹³ tsɔ⁵³ mu³³⁵ fan⁵³。	ngai2 r then3 gi2 zo4 mu1 fan4。	吾人选其做模范。
 390	240	他妈叫他盛一碗粥给弟弟吃。	kia³³⁵ mɛ³³⁵ hɛm³³⁵ ki¹³ iau²¹ vɔn²¹ tsuk²² pun³³⁵ lai³³⁵ tʰai³³⁵ sit⁵⁵。	gia1 me1 hem1 gi2 jau3 von3 zuk1 bun1 lai1 tai1 sit2。	渠㜷喊其舀碗粥分老弟食。
 391	241	我给一本书他。	ŋai¹³ pun³³⁵ pun²¹ su³³⁵ ki¹³。	ngai2 bun1 bun3 su1 gi2。	吾分本书其。
-392	241	他们卖给我们三百斤玉米种子。	kian³³⁵ ṇ⁰ mai⁵³ pun³³⁵ ŋai¹³ ṇ⁰ θam³³⁵ pak²² kin³³⁵ pau³³⁵ θuk²² tsuŋ²¹。	gian1 r mai4 bun1 ngai2 r tham1 bak1 gin1 bau1 thuk1 zung3。	渠人买分吾人三百斤苞粟种。
-393	241	还能说：他们卖三百斤玉米种子给我们。	kian³³⁵ ṇ⁰ mai⁵³ θam³³⁵ pak²² kin³³⁵ pau³³⁵ θuk²² tsuŋ²¹ pun³³⁵ ŋai¹³ ṇ⁰。	gian1 r mai4 tham1 bak1 gin1 bau1 thuk1 zung3 bun1 ngai2 r。	渠人买三百斤苞粟种分吾人。
-394	241	银行借给他两百元。	ȵun¹³ hɔŋ¹³ tsia⁵³ pun³³⁵ ki¹³ liɔŋ²¹ pak²² mun³³⁵。	nziun2 hong2 zia4 bun1 gi2 liong3 bak1 mun1。	银行借分其两百蚊。
+392	241	他们卖给我们三百斤玉米种子。	kian³³⁵ ṇ⁰ mai⁵³ pun³³⁵ ŋai¹³ ṇ⁰ θam³³⁵ pak²² kin³³⁵ pau³³⁵ θuk²² tsuŋ²¹。	gian1 r mai4 bun1 ngai2 r tham1 bak1 gin1 bau1 thuk1 zung3。	渠人卖分吾人三百斤苞粟种。
+393	241	还能说：他们卖三百斤玉米种子给我们。	kian³³⁵ ṇ⁰ mai⁵³ θam³³⁵ pak²² kin³³⁵ pau³³⁵ θuk²² tsuŋ²¹ pun³³⁵ ŋai¹³ ṇ⁰。	gian1 r mai4 tham1 bak1 gin1 bau1 thuk1 zung3 bun1 ngai2 r。	渠人卖三百斤苞粟种分吾人。
+394	241	银行借给他两百元。	ȵun¹³ hɔŋ¹³ tsia⁵³ pun³³⁵ ki¹³ liɔŋ²¹ pak²² mun³³⁵。	nziun2 hong2 zia4 bun1 gi2 liong3 bak1 mun1。	银行借分其两百文。
 395	241	还能说：银行借两百元给他。	ȵun¹³ hɔŋ¹³ tsia⁵³ liɔŋ²¹ pak²² mun³³⁵ pun³³⁵ ki¹³。	nziun2 hong2 zia4 liong3 bak1 mun1 bun1 gi2。	银行借两百文分其。
 396	241	您老人家有几个孙子了？	lau²¹ ȵin¹³ ka³³⁵ ȵi¹³ iu³³⁵ ki²¹ tɔ³³⁵ tsak²² θun³³⁵ ṇ⁰?	lau3 nzin2 ga1 nzi2 jiu1 gi3 do1 zak1 thun1 r?	老人家尔有几多只孙儿？
 397	241	我们队长老王到县里开会去了。	ŋai¹³ ṇ⁰ tui⁵³ tsɔŋ²¹ lau²¹ vɔŋ¹³ si⁵³ iɛn⁵³ hɔŋ⁵³ hɔi³³⁵ fui⁵³ ɛ¹³。	ngai2 r dui4 zong3 lau3 vong2 si4 jen4 hong4 hoi1 fui4 qe2。	吾人队长老王去县上开会矣。
@@ -405,7 +405,7 @@
 403	242	太阳刚下山，月亮就出来了。	ȵit²² tʰɛu¹³ ŋip⁵⁵ ŋam³³⁵ lɔk⁵⁵ liaŋ³³⁵，ȵɛt⁵⁵ kɔŋ³³⁵ tsu⁵³ tsʰut²² ɛ¹³。	nzit1 teu2 ngip2 ngam1 lok2 liang1，nziet2 gong1 zu4 cut1 qe2。	日头入啱落岭。月光著出矣。
 404	242	老四是前年生的。	lau²¹ θi⁵³ hɛ⁵³ tsʰɛn¹³ ȵɛn¹³ si¹³ θaŋ³³⁵ kɛ²¹。	lau3 thi4 he4 cen2 nzien2 si2 thang1 ge3。	老四係前年时生个。
 405	242	我父亲今年六十五岁了。	ŋa³³⁵ pa³³⁵ kim³³⁵ ȵɛn¹³ luk²² sip⁵⁵ ŋ̇²¹ θɔi⁵³ ɛ¹³。	nga1 ba1 gim1 nzien2 luk1 sip2 ngh3 thoi4 qe2。	吾爸今年六十五岁矣。
-406	242	我还没有见过他呢。	ŋai¹³ mɛn¹³ kɛn⁵³ kɔ⁵³ ki¹³ tsʰɔi³³⁵。	ngai2 men2 gen4 go4 gi2 coi1。	吾吂见过其才？
+406	242	我还没有见过他呢。	ŋai¹³ mɛn¹³ kɛn⁵³ kɔ⁵³ ki¹³ tsʰɔi³³⁵。	ngai2 men2 gen4 go4 gi2 coi1。	吾吂见过其才。
 407	242	你去不？	ȵi¹³ si⁵³ mau¹³?	nzi2 si4 mau2?	尔去冇？
 408	242	你有兄弟没有？	ȵi¹³ iu³³⁵ suŋ³³⁵ tʰi⁵³ mau¹³ kɛ⁰?	nzi2 jiu1 sung1 ti4 mau2 ge2?	尔有兄弟冇个？
 409	242	他们到齐了没有？	kian³³⁵ ṇ⁰ lɔi¹³ tsʰɛ¹³ mɛn¹³?	gian1 r loi2 ce2 men2?	渠儿来齐吂？
@@ -427,8 +427,8 @@
 425	244	快去吧！	kʰai⁵³ tit⁵⁵ si⁵³!	kai4 dit2 si4!	快啲去！
 426	244	把你的扁担借给我用一会吧！	tsia⁵³ ȵa³³⁵ tam⁵³ pɛn³³⁵ pun³³⁵ ŋai¹³ θɿ²¹ han⁵³ ṇ⁰!	zia4 nzia1 dam4 ben1 bun1 ngai2 thw3 han4 r!	借汝担边分吾使下儿！
 427	244	救命啊！有人掉下河啦！	kiu²¹ miaŋ⁵³ ɔ²¹！iu³³⁵ ȵin¹³ tɛt²² ha³³⁵ hɔ¹³ lak²² ɛ¹³！	giu3 miang4 qo3！jiu1 nzin2 det1 ha1 ho2 lak1 qe2！	救命哦！有人跌下河阞矣！
-428	244	拖拉机耕地真快啊！	tʰɔ³³⁵ lai³³⁵ ki³³⁵ lai¹³ tʰɛn¹³ tsin³³⁵ ka⁵³ kʰai⁵³ kɛ²¹!	to1 lai1 gi1 lai2 ten2 zin1 ga4 kai4 ge3!	拖拉机犁田真个快个！
-429	244	哎呀！我的书不见了！	ai²¹ ia¹³！ŋa³³⁵ kɛ²¹ su³³⁵ mau¹³ kɛn⁵³ hɔi³³⁵ ɛ¹³！	qai3 ja2！nga1 ge3 su1 mau2 gen4 hoi1 qe2！	哎呀！吾个书冇见开矣！
+428	244	拖拉机耕地真快啊！	tʰɔ³³⁵ lai³³⁵ ki³³⁵ lai¹³ tʰɛn¹³ tsin³³⁵ ka⁵³ kʰai⁵³ kɛ²¹!	to1 lai1 gi1 lai2 ten2 zin1 ga4 kai4 ge3!	拖拉机犁田真架快个！
+429	244	哎呀！我的书不见了！	ai²¹ ia¹³！ŋa³³⁵ kɛ²¹ su³³⁵ mau¹³ kɛn⁵³ hɔi³³⁵ ɛ¹³！	qai3 ja2！nga1 ge3 su1 mau2 gen4 hoi1 qe2！	哎呀！我个书冇见开矣！
 430	244	哎哟！疼死我啦！	ai²¹ iɔ¹³！tʰuŋ⁵³ θi²¹ ŋai¹³ ɛ¹³！	qai3 jo2！tung4 thi3 ngai2 qe2！	哎哟！痛死吾矣！
 431	244	哼，我的比他的好得多呢！	hŋ̇⁵³，ŋa³³⁵ kɛ²¹ hau²¹ ki²¹ tɔ³³⁵ kɔ⁵³ kia³³⁵ kɛ²¹ tsʰɔi²¹!	ngh4，nga1 ge3 hau3 gi3 do1 go4 gia1 ge3 coi3!	哼，吾个好几多过渠个才！
 432	245	妈呀！这么大！	tiau²¹ kia³³⁵ nai¹³！kan²¹ tʰai⁵³ kɛ⁰！	diau3 gia1 nai2！gan3 tai4 ge2！	屌渠泥！咁大个！
@@ -441,7 +441,7 @@
 439	245	他头上戴着斗笠，脚上穿着草鞋，手里拿着一把柴刀上山去了。	ki¹³ tai⁵³ kin²¹ lip²² ma¹³，tsɔk²² kin²¹ hai¹³，na³³⁵ kin²¹ tsɔŋ³³⁵ tsʰai¹³ tau³³⁵ sɔŋ³³⁵ liaŋ³³⁵ kɔŋ³³⁵ si⁵³ hɔi³³⁵ ɛ¹³。	gi2 dai4 gin3 lip1 ma2，zok1 gin3 hai2，na1 gin3 zong1 cai2 dau1 song1 liang1 gong1 si4 hoi1 qe2。	其戴紧笠嫲，着紧鞋，拿紧张柴刀上岭岗去开矣。
 440	245	他不但做得快，而且做得好。	ki¹³ tsɔ⁵³ tɛt²² kʰai⁵³，iu⁵³ tsɔ⁵³ tɛt²² hau²¹。	gi2 zo4 det1 kai4，jiu4 zo4 det1 hau3。	其做得快，又做得好。
 441	245	你去耙田还是去挑粪？	ȵi¹³ si⁵³ pʰa¹³ tʰɛn¹³ ia³³⁵ hɛ⁵³ si⁵³ kʰai³³⁵ pun⁵³?	nzi2 si4 pa2 ten2 ja1 he4 si4 kai1 bun4?	尔去耙田也係去㧡粪？
-442	246	因为路很窄，所以车子过不去。	lu⁵³ kan²¹ kʰiap⁵⁵，tsʰa³³⁵ si¹³ mau¹³ kɔ⁵³ tɛt²²。	lu4 gan3 kiap2，ca1 si2 mau2 go4 det1。	路咁狭，车时冇过得。
+442	246	因为路很窄，所以车子过不去。	lu⁵³ kan²¹ kʰiap⁵⁵，tsʰa³³⁵ si¹³ mau¹³ kɔ⁵³ tɛt²²。	lu4 gan3 kiap2，ca1 si2 mau2 go4 det1。	路咁狭，车㖷冇过得。
 443	246	这里天气太冷，不能种芭蕉。	it²² tʰaŋ⁵³ tʰɛn³³⁵ si⁵³ kan²¹ laŋ³³⁵，mau¹³ tsuŋ⁵³ tɛt²² tsiau³³⁵ kɔ²¹。	jit1 tang4 ten1 si4 gan3 lang1，mau2 zung4 det1 ziau1 go3。	一埕天气咁冷，冇种得蕉果。
 444	246	如果明天不下雨，我们就去赶集。	hɛ⁵³ sin¹³ tsau³³⁵ ȵit²² mau¹³ lɔk⁵⁵ sui²¹，ŋai¹³ ṇ⁰ tsu⁵³ si⁵³ si³³⁵。	he4 sin2 zau1 nzit1 mau2 lok2 sui3，ngai2 r zu4 si4 si1。	係晨朝日冇落水，吾人著去圩。
 445	246	要是雨太大，你今天就别回去了。	hɛ⁵³ lɔk⁵⁵ sui²¹ tʰai⁵³ kɛ²¹，ȵi¹³ kim³³⁵ ȵit²² tsu⁵³ muk⁵⁵ tsɔn²¹ ɛ¹³。	he4 lok2 sui3 tai4 ge3，nzi2 gim1 nzit1 zu4 muk2 zon3 qe2。	係落水大个，尔今日著莫转矣。
@@ -449,7 +449,7 @@
 447	246	这些柚子虽然大，但不是很甜。	it²² tit⁵⁵ iu¹³ tsɿ²¹ tʰai⁵³ tsak²² iau³³⁵，mau¹³ tsaŋ⁵³ tʰiam¹³ kɛ²¹。	jit1 dit2 jiu2 zw3 tai4 zak1 jau1，mau2 zang4 tiam2 ge3。	一啲柚子大只吆，冇正甜个。
 448	246	他说了半天，大家还是不懂。	ki¹³ kɔŋ²¹ hɔi³³⁵ pan⁵³ ȵit²² ɛ¹³，ŋ̇¹³ ka³³⁵ tu⁵³ mau¹³ tʰaŋ³³⁵ tɛt²² sit²²。	gi2 gong3 hoi1 ban4 nzit1 qe2，ngh2 ga1 du4 mau2 tang1 det1 sit1。	其讲开半日矣，人家都冇听得识。
 449	246	你既然说昨天来，为什么又不来呢？	ȵi¹³ kɔŋ²¹ kɔ⁵³ tsʰam³³⁵ ȵit²² lɔi¹³，tsɔŋ⁵³ ŋ̇⁰ kai¹³ iu⁵³ iu⁵³ mau¹³ lɔi¹³?	nzi2 gong3 go4 cam1 nzit1 loi2，zong4 r gai2 jiu4 mau2 loi2?	尔讲过参日来，做儿該又冇来？
-450	246	你要早些来，免得我等你。	ȵi¹³ ɔi⁵³ lɔi¹³ tsau²¹ tit⁵⁵ ṇ⁰，mɛ¹³ hɛ⁵³ ŋai¹³ tsʰɔk⁵⁵ tɛn²¹ ȵi¹³。	nzi2 qoi4 loi2 zau3 dit2 r，me2 he4 ngai2 cok2 den3 nzi2。	尔爱来早啲儿，弥係吾着等尔。
+450	246	你要早些来，免得我等你。	ȵi¹³ ɔi⁵³ lɔi¹³ tsau²¹ tit⁵⁵ ṇ⁰，mɛ¹³ hɛ⁵³ ŋai¹³ tsʰɔk⁵⁵ tɛn²¹ ȵi¹³。	nzi2 qoi4 loi2 zau3 dit2 r，me2 he4 ngai2 cok2 den3 nzi2。	尔爱来早啲儿，靡係吾着等尔。
 451	246	天一亮，我们就去。	tʰɛn³³⁵ it²² kɔŋ³³⁵，ŋai¹³ ṇ⁰ tsu⁵³ si⁵³。	ten1 jit1 gong1，ngai2 r zu4 si4。	天一光，吾人著去。
 452	247	只要努力学习，就能学好。	tsit²² iau⁵³ nu¹³ lit⁵⁵ hɔk⁵⁵ θip⁵⁵，tsu⁵³ nɛn¹³ hɔk⁵⁵ hau²¹。	zit1 jau4 nu2 lit2 hok2 thip2，zu4 nen2 hok2 hau3。	只要努力学习，著能学好。
 453	247	他越想越好笑。	ki¹³ kin²¹ nɛm²¹ kin²¹ hau²¹ θiau⁵³。	gi2 gin3 nem3 gin3 hau3 thiau4。	其紧惗紧好笑。
@@ -458,4 +458,4 @@
 456	247	他一去就不回来了。	ki¹³ it²² si⁵³ tsu⁵³ mau¹³ tsɔn²¹ lɔi¹³ ɛ¹³。	gi2 jit1 si4 zu4 mau2 zon3 loi2 qe2。	其一去著冇转来矣。
 457	247	他一讲就没个完。	ki¹³ it²² kɔŋ²¹ tsu⁵³ mau¹³ si¹³ tʰin¹³。	gi2 jit1 gong3 zu4 mau2 si2 tin2。	其一讲著冇时停。
 458	247	一看就会。	it²² kʰɔn⁵³ tsu⁵³ sau²¹。	jit1 kon4 zu4 sau3。	一看著晓。
-459	247	犁田不学不会。	θɿ²¹ ȵiu¹³ mau¹³ hɔk⁵⁵ mau¹³ sau²¹。	thw3 nziu2 mau2 hok2 mau2 sau3。	使牛冇学冇晓。
+459	247	犁田不学不会。	θɿ²¹ ȵiu¹³ mau¹³ hɔk⁵⁵ mau¹³ sau²¹。	thw3 nziu2 mau2 hok2 mau2 sau3。	驶牛冇学冇晓。
