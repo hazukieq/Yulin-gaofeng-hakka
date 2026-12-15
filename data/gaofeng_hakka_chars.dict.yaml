@@ -1440,7 +1440,6 @@ use_preset_vocabulary: false
 偷	teu1	100
 投	teu2	100
 头	teu2	100
-敋	teu3	100
 透	teu4	100
 豆	teu4	100
 逗	teu4	100
@@ -3936,7 +3935,7 @@ use_preset_vocabulary: false
 囥	biang4	80
 拗	qau3	80
 啐	cut2	80
-敨	teu3	80
+敨	teu3	100
 啜	nziot2	80
 躐	liap1	80
 躐	liap2	80
