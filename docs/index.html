@@ -822,21 +822,98 @@ const GRAMMAR_NOTES = {
   '咁': '方式/程度指示词（gam3/gan3 / kam²¹/kan²¹），表“这么/那么”。',
   '亟': '近指指示代词（git1 / kit²²），疑似由数词「一」语流音变产生，常组「亟只」「亟埕」。',
   '亟只': '近指指量凝固词（这个），「只」为高峰客语万能量词。',
-  '爱': '核心情态动词（oi4 / ɔi⁵³，要/必须），亦可语法化为使役动词（爱吾冇得冇……）。',
+  '爱': '核心情态动词（qoi4 / ɔi⁵³，要/必须），亦可语法化为使役动词（爱吾冇得冇……）。',
   '孬': '心理核心动词（讨厌/厌恶/嫌弃），如「孬打针」「孬死尔」。',
-  '嫽': '方言核心动词（玩耍/游玩），如「去我家嫽」「冇得嫽倒」。',
-  '惗': '心理核心动词（想/思考），如「紧惗紧觉得」「惗得出」。',
-  '睥': '寻找核心动词（pe4，找/寻找，与「看」kon4 不同），如「睥倒」「睥的东西来看」。',
+  '嫽': '方言核心动词（liau4 / liau⁵³，玩耍/游玩），如「去我家嫽」「冇得嫽倒」。',
+  '惗': '心理核心动词（nem3 / nɛm²¹，想/思考），如「紧惗紧觉得」「惗得出」。',
+  '睥': '寻找核心动词（pe4 / pʰɛ⁵³，找/寻找，与「看」kon4 不同），如「睥倒」「睥的东西来看」。',
   '吾': '第一人称主/宾格（ngai2 / ŋai¹³），常发生主语右移追补至句末语气词之后。',
   '吾人': '第一人称复数（ngai2 r / ŋai¹³ ṇ⁰），后缀由「人」弱化缩合而成。',
-  '尔': '第二人称主/宾格（nzi2 / ȵi¹³），与领属格「汝」（nza1）严格区分。',
-  '汝': '第二人称领属/定语格（nza1 / ȵa³³⁵），如「汝鞋」「汝人」。',
+  '尔': '第二人称主/宾格（nzi2 / ȵi¹³），与领属格「汝」（nzia1）严格区分。',
+  '汝': '第二人称领属/定语格（nzia1 / ȵa³³⁵），如「汝鞋」「汝人」。',
   '其': '第三人称主/宾格（gi2 / ki¹³），与领属格「渠」（gia1）严格区分。',
   '渠': '第三人称领属/定语格（gia1 / kia³³⁵），如「渠家」「渠人」。',
-  '該': '疑问代词（什么），常作否定/假设虚指（吂做該事、无有該办法）。',
-  '木該': '疑问代词「什么」，兼作列举助词（“什么的/等等”）。',
-  '无听得识': '前置否定可能补语凝固式（听不懂），体现高峰客语「无+V+得+C」高频语序。',
-  '无然个话': '反面推论连词（否则/不然的话）。',
+  '該': '疑问代词（gai2 / kai¹³，什么），常作否定/假设虚指（吂做該事、无有該办法）。',
+  '木該': '疑问代词「什么」（muk1 gai2 / muk²² kai¹³），兼作列举助词（“什么的/等等”）。',
+  '无听得识': '前置否定可能补语凝固式（mo2 tang1 det1 sit1，听不懂），体现高峰客语「无+V+得+C」高频语序。',
+  '无然个话': '反面推论连词（mo2 jen2 ge3 va4，否则/不然的话）。',
+};
+
+// 高峰客语语法功能槽单字实录读音（避免单字字典中书面音/中古推导音覆盖口语语法音）
+const SLOT_CHAR_READINGS = {
+  '吾': ['ngai2', 'ŋai¹³'],
+  '尔': ['nzi2', 'ȵi¹³'],
+  '汝': ['nzia1', 'ȵa³³⁵'],
+  '其': ['gi2', 'ki¹³'],
+  '渠': ['gia1', 'kia³³⁵'],
+  '該': ['gai2', 'kai¹³'],
+  '个': ['ge3', 'kɛ²¹'],
+  '矣': ['qe2', 'ɛ¹³'],
+  '才': ['coi2', 'tsʰɔi¹³'],
+  '吆': ['jau1', 'iau³³⁵'],
+  '著': ['zu4', 'tsu⁵³'],
+  '着': ['cok2', 'tsʰɔk⁵⁵'],
+  '分': ['bun1', 'pun³³⁵'],
+  '穰': ['nziong1', 'ȵɔŋ³³⁵'],
+  '无': ['mo2', 'mɔ¹³'],
+  '冇': ['mau2', 'mau¹³'],
+  '吂': ['men2', 'mɛn¹³'],
+  '弥': ['me1', 'mɛ³³⁵'],
+  '靡': ['me2', 'mɛ¹³'],
+  '佟': ['dung3', 'tuŋ²¹'],
+  '佇': ['nen1', 'nɛn³³⁵'],
+  '恁': ['nim1', 'nim³³⁵'],
+  '偌': ['nzia4', 'ȵa⁵³'],
+  '咁': ['gan3', 'kan²¹'],
+  '亟': ['git1', 'kit²²'],
+  '噻': ['thai1', 'θai³³⁵'],
+  '睥': ['pe4', 'pʰɛ⁵³'],
+  '开': ['hoi1', 'hɔi³³⁵'],
+  '紧': ['gin3', 'kin²¹'],
+  '倒': ['dau3', 'tau²¹'],
+};
+
+// 高峰客语凝固词/高频语法多字词实录读音（补足词汇表未收录或异读优先项）
+const GRAMMAR_MULTI_READINGS = {
+  '我个': ['nga1 ge3', 'ŋa³³⁵ kɛ²¹'],
+  '我家': ['nga1 ka1', 'ŋa³³⁵ kʰa³³⁵'],
+  '渠家': ['gia1 ka1', 'kia³³⁵ kʰa³³⁵'],
+  '渠个': ['gia1 ge3', 'kia³³⁵ kɛ²¹'],
+  '转屋家': ['zon3 quk1 ka1', 'tsɔn²¹ uk²² kʰa³³⁵'],
+  '亟只': ['git1 zak1', 'kit²² tsak²²'],
+  '亟啲': ['git1 dit2', 'kit²² tit⁵⁵'],
+  '亟埕': ['git1 tang4', 'kit²² tʰaŋ⁵³'],
+  '儿該': ['ngh3 gai2', 'ŋ̇²¹ kai¹³'],
+  '欸矣': ['qe1 qe2', 'ɛ³³⁵ ɛ¹³'],
+  '矣哇': ['qe2 va3', 'ɛ¹³ va²¹'],
+  '真个': ['zin1 ge3', 'tsin³³⁵ kɛ²¹'],
+  '无然个话': ['mo2 jen2 ge3 va4', 'mɔ¹³ iɛn¹³ kɛ²¹ va⁵³'],
+  '无听得识': ['mo2 tang1 det1 sit1', 'mɔ¹³ tʰaŋ³³⁵ tɛt²² sit²²'],
+  '无使': ['mo2 thw3', 'mɔ¹³ θɿ²¹'],
+  '无係': ['mo2 he4', 'mɔ¹³ hɛ⁵³'],
+  '无知': ['mo2 di1', 'mɔ¹³ ti³³⁵'],
+  '弥係': ['me1 he4', 'mɛ³³⁵ hɛ⁵³'],
+  '弥著': ['me1 zu4', 'mɛ³³⁵ tsu⁵³'],
+  '靡係': ['me2 he4', 'mɛ¹³ hɛ⁵³'],
+  '著得': ['zu4 det1', 'tsu⁵³ tɛt²²'],
+  '讲䟘身来': ['gong3 hong4 sin1 loi2', 'kɔŋ²¹ hɔŋ⁵³ sin³³⁵ lɔi¹³'],
+  '䟘身': ['hong4 sin1', 'hɔŋ⁵³ sin³³⁵'],
+  '紧惗': ['gin3 nem3', 'kin²¹ nɛm²¹'],
+  '眠床底': ['min2 cong2 dai3', 'min¹³ tsʰɔŋ¹³ tai²¹'],
+  '食饭': ['sit2 fan4', 'sit⁵⁵ fan⁵³'],
+  '平常时': ['pin2 song2 si2', 'pʰin¹³ sɔŋ¹³ si¹³'],
+  '遇倒': ['nzi4 dau3', 'ȵi⁵³ tau²¹'],
+  '咁样子': ['gan3 nziong4 zw3', 'kan²¹ ȵɔŋ⁵³ tsɿ²¹'],
+  '其哦': ['gi2 qo2', 'ki¹³ ɔ¹³'],
+  '哪人': ['na2 nzin2', 'na¹³ ȵin¹³'],
+  '单纯': ['dan1 cun2', 'tan³³⁵ tsʰun¹³'],
+};
+
+// 非功能槽单字在口语例句中的常见优先读音（论文多音字白读/常用音）
+const COLLOQUIAL_SINGLE_OVERRIDES = {
+  '在': ['coi1', 'tsʰɔi³³⁵'],
+  '还': ['han2', 'han¹³'],
+  '摞': ['lo2', 'lɔ¹³'],
 };
 
 class DialectSegmenterJS {
@@ -1064,18 +1141,71 @@ class DialectSegmenterJS {
 
 let SEGMENTER = null;
 
-function getTokenPinyin(tokText) {
-  if (VOCAB_MAP.has(tokText)) {
-    return VOCAB_MAP.get(tokText)[0][1];
+function resolveTokenReading(tok) {
+  const text = tok.text;
+  const tag = tok.tag || 'content';
+  const chars = [...text];
+
+  // 1. 优先匹配高峰客语凝固/语法多字词读音
+  if (GRAMMAR_MULTI_READINGS[text]) {
+    const [py, ipa] = GRAMMAR_MULTI_READINGS[text];
+    const pyParts = py.split(/\s+/);
+    const ipaParts = ipa.split(/\s+/);
+    const perChar = chars.map((ch, i) => ({
+      ch,
+      py: pyParts[i] || '',
+      ipa: ipaParts[i] || '',
+      src: '语法',
+    }));
+    return { py, ipa, src: '语法', perChar };
   }
-  const pys = [];
-  for (const ch of [...tokText]) {
+
+  // 2. 匹配论文客语词汇表（仅对多字词或非功能槽词优先使用）
+  if (chars.length >= 2 && VOCAB_MAP.has(text)) {
+    const hit = VOCAB_MAP.get(text)[0];
+    const pyParts = hit[1].split(/\s+/);
+    const ipaParts = hit[2].split(/\s+/);
+    if (pyParts.length === chars.length && ipaParts.length === chars.length) {
+      const perChar = chars.map((ch, i) => ({
+        ch,
+        py: pyParts[i],
+        ipa: ipaParts[i],
+        src: '词录',
+      }));
+      return { py: hit[1], ipa: hit[2], src: '词录', perChar };
+    }
+    return { py: hit[1], ipa: hit[2], src: '词录', perChar: null };
+  }
+
+  // 3. 单字语法功能槽优先采用高峰客语口语语法读音
+  if (chars.length === 1 && tag.startsWith('slot:') && SLOT_CHAR_READINGS[text]) {
+    const [py, ipa] = SLOT_CHAR_READINGS[text];
+    return { py, ipa, src: '语法', perChar: [{ ch: text, py, ipa, src: '语法' }] };
+  }
+
+  // 4. 独立高频口语单字（如处所介词「在」coi1、副词「还」han2）
+  if (chars.length === 1 && tag === 'content' && COLLOQUIAL_SINGLE_OVERRIDES[text]) {
+    const [py, ipa] = COLLOQUIAL_SINGLE_OVERRIDES[text];
+    return { py, ipa, src: '口语', perChar: [{ ch: text, py, ipa, src: '口语' }] };
+  }
+
+  // 5. 逐字回退：论文单字实录 → 《廣韻》中古推导
+  const perChar = chars.map(ch => {
     const { att, derived } = lookupChar(ch);
-    if (att.length > 0) pys.push(att[0][0]);
-    else if (derived.length > 0) pys.push(derived[0].py);
-    else pys.push('?');
-  }
-  return pys.join(' ');
+    if (att.length > 0) return { ch, py: att[0][0], ipa: att[0][1], src: '实录' };
+    if (derived.length > 0) return { ch, py: derived[0].py, ipa: derived[0].ipa, src: '推导' };
+    return { ch, py: '?', ipa: '—', src: '无' };
+  });
+  return {
+    py: perChar.map(x => x.py).join(' '),
+    ipa: perChar.map(x => x.ipa).join(' '),
+    src: '逐字',
+    perChar,
+  };
+}
+
+function getTokenPinyin(tok) {
+  return resolveTokenReading(tok).py;
 }
 
 function renderGrammar() {
@@ -1111,7 +1241,7 @@ function renderGrammar() {
     else counts.content++;
 
     const meta = SLOT_META[tok.tag] || SLOT_META.content;
-    const py = GRAM_STATE.showPy ? getTokenPinyin(tok.text) : '';
+    const py = GRAM_STATE.showPy ? getTokenPinyin(tok) : '';
     const el = document.createElement('div');
     el.className = `seg-tok ${meta.cls}`;
     el.innerHTML = `
@@ -1168,13 +1298,17 @@ function showSegDetail(tok) {
     html += `</div>`;
   }
 
+  const resolved = resolveTokenReading(tok);
   html += `<div style="font-size:0.84rem;color:var(--gold);font-weight:600;">逐字读音：</div><div class="reading-list">`;
-  for (const ch of [...tok.text]) {
+  const perChar = resolved.perChar || [...tok.text].map(ch => {
     const { att, derived } = lookupChar(ch);
     const py = att.length ? att[0][0] : (derived.length ? derived[0].py : '—');
     const ipa = att.length ? att[0][1] : (derived.length ? derived[0].ipa : '—');
     const src = att.length ? '实录' : (derived.length ? '推导' : '无');
-    html += `<span class="reading-pill"><b>${ch}</b> <code>${py}</code><span class="ipa">${ipa}</span><span class="pos">${src}</span></span>`;
+    return { ch, py, ipa, src };
+  });
+  for (const item of perChar) {
+    html += `<span class="reading-pill"><b>${item.ch}</b> <code>${item.py}</code><span class="ipa">${item.ipa}</span><span class="pos">${item.src}</span></span>`;
   }
   html += `</div>`;
   box.innerHTML = html;
@@ -1262,73 +1396,95 @@ function renderSentence() {
   const out = document.getElementById('rubyOutput');
   out.innerHTML = '';
   lastRenderItems = [];
-  const chars = [...text];
   let firstClickable = null;
 
-  chars.forEach((ch, idx) => {
-    const isHan = /[\u3400-\u9fff\u{20000}-\u{2ffff}]/u.test(ch);
-    if (!isHan) {
-      if (ch === '\n') {
-        const br = document.createElement('div');
-        br.style.flexBasis = '100%';
-        br.style.height = '0';
-        out.appendChild(br);
-        lastRenderItems.push({ ch, text: '\n' });
-      } else if (ch.trim()) {
-        const tile = document.createElement('div');
-        tile.className = 'char-tile punct';
-        tile.innerHTML = `<div class="tile-hz">${ch}</div>`;
-        out.appendChild(tile);
-        lastRenderItems.push({ ch, text: ch });
+  // 若文法切分器已就绪，先按词/语法功能槽对齐读音（如 吾人→ngai2 r、个→ge3、劏猪佬→tong1 zu1 lau3）
+  const tokens = SEGMENTER
+    ? SEGMENTER.segmentText(text)
+    : [...text].map(ch => ({ text: ch, tag: ch === '\n' ? 'newline' : (/[\u3400-\u9fff\u{20000}-\u{2ffff}]/u.test(ch) ? 'content' : 'punct') }));
+
+  for (const tok of tokens) {
+    if (tok.tag === 'newline') {
+      const br = document.createElement('div');
+      br.style.flexBasis = '100%';
+      br.style.height = '0';
+      out.appendChild(br);
+      lastRenderItems.push({ ch: '\n', text: '\n' });
+      continue;
+    }
+    if (tok.tag === 'punct') {
+      const tile = document.createElement('div');
+      tile.className = 'char-tile punct';
+      tile.innerHTML = `<div class="tile-hz">${tok.text}</div>`;
+      out.appendChild(tile);
+      lastRenderItems.push({ ch: tok.text, text: tok.text });
+      continue;
+    }
+
+    const resolved = SEGMENTER ? resolveTokenReading(tok) : null;
+    const tokChars = [...tok.text];
+    const useAligned = resolved && resolved.perChar && resolved.perChar.length === tokChars.length &&
+      (resolved.src === '语法' || resolved.src === '词录' || resolved.src === '口语');
+
+    tokChars.forEach((ch, idx) => {
+      const { att, derived } = lookupChar(ch);
+      let primaryPy = '', primaryIpa = '', badgeCls = 'none', badgeTxt = '无数据';
+      let contextNote = null;
+
+      if (useAligned) {
+        primaryPy = resolved.perChar[idx].py;
+        primaryIpa = resolved.perChar[idx].ipa;
+        badgeCls = 'att';
+        badgeTxt = resolved.src;
+        contextNote = { word: tok.text, py: resolved.py, ipa: resolved.ipa, src: resolved.src };
+      } else if (att.length > 0) {
+        primaryPy = att[0][0];
+        primaryIpa = att[0][1];
+        badgeCls = 'att'; badgeTxt = att.length > 1 ? `实录×${att.length}` : '实录';
+      } else if (derived.length > 0) {
+        primaryPy = derived[0].py;
+        primaryIpa = derived[0].ipa;
+        badgeCls = 'mc'; badgeTxt = '推导';
       }
-      return;
-    }
 
-    const { att, derived } = lookupChar(ch);
-    let primaryPy = '', primaryIpa = '', badgeCls = 'none', badgeTxt = '无数据';
-    if (att.length > 0) {
-      primaryPy = att[0][0];
-      primaryIpa = att[0][1];
-      badgeCls = 'att'; badgeTxt = att.length > 1 ? `实录×${att.length}` : '实录';
-    } else if (derived.length > 0) {
-      primaryPy = derived[0].py;
-      primaryIpa = derived[0].ipa;
-      badgeCls = 'mc'; badgeTxt = '推导';
-    }
+      const pyShown = displayMode === 'notone' ? primaryPy.replace(/[1-4]$/, '') : primaryPy;
+      const copyVal = displayMode === 'ipa' ? primaryIpa : pyShown;
+      lastRenderItems.push({ ch, text: copyVal || ch });
 
-    const pyShown = displayMode === 'notone' ? primaryPy.replace(/[1-4]$/, '') : primaryPy;
-    const copyVal = displayMode === 'ipa' ? primaryIpa : pyShown;
-    lastRenderItems.push({ ch, text: copyVal || ch });
-
-    const tile = document.createElement('div');
-    tile.className = 'char-tile';
-    tile.innerHTML = `
-      ${(displayMode === 'both' || displayMode === 'py' || displayMode === 'notone') ? `<div class="tile-py">${pyShown || '—'}</div>` : ''}
-      ${(displayMode === 'both' || displayMode === 'ipa') ? `<div class="tile-ipa">${primaryIpa || '—'}</div>` : ''}
-      <div class="tile-hz">${ch}</div>
-      <span class="badge ${badgeCls}">${badgeTxt}</span>
-    `;
-    tile.addEventListener('click', () => {
-      document.querySelectorAll('.char-tile.selected').forEach(el => el.classList.remove('selected'));
-      tile.classList.add('selected');
-      showCharDetail(ch, att, derived);
+      const tile = document.createElement('div');
+      tile.className = 'char-tile';
+      tile.innerHTML = `
+        ${(displayMode === 'both' || displayMode === 'py' || displayMode === 'notone') ? `<div class="tile-py">${pyShown || '—'}</div>` : ''}
+        ${(displayMode === 'both' || displayMode === 'ipa') ? `<div class="tile-ipa">${primaryIpa || '—'}</div>` : ''}
+        <div class="tile-hz">${ch}</div>
+        <span class="badge ${badgeCls}">${badgeTxt}</span>
+      `;
+      tile.addEventListener('click', () => {
+        document.querySelectorAll('.char-tile.selected').forEach(el => el.classList.remove('selected'));
+        tile.classList.add('selected');
+        showCharDetail(ch, att, derived, contextNote);
+      });
+      out.appendChild(tile);
+      if (!firstClickable) firstClickable = { tile, ch, att, derived, contextNote };
     });
-    out.appendChild(tile);
-    if (!firstClickable) firstClickable = { tile, ch, att, derived };
-  });
+  }
 
   if (firstClickable) {
     firstClickable.tile.classList.add('selected');
-    showCharDetail(firstClickable.ch, firstClickable.att, firstClickable.derived);
+    showCharDetail(firstClickable.ch, firstClickable.att, firstClickable.derived, firstClickable.contextNote);
   } else {
     document.getElementById('charDetail').style.display = 'none';
   }
 }
 
-function showCharDetail(ch, att, derived) {
+function showCharDetail(ch, att, derived, contextNote = null) {
   const box = document.getElementById('charDetail');
   box.style.display = 'block';
   let html = `<h3>单字详情：${ch}</h3>`;
+  if (contextNote) {
+    html += `<div style="font-size:0.85rem;color:var(--accent);font-weight:600;">当前语境读音（${contextNote.src} ·「${contextNote.word}」）：</div><div class="reading-list">`;
+    html += `<span class="reading-pill"><code>${contextNote.py}</code><span class="ipa">${contextNote.ipa}</span></span></div>`;
+  }
   if (att.length > 0) {
     html += `<div style="font-size:0.85rem;color:var(--accent);font-weight:600;">论文实录读音（3.6 同音字汇 / 第 4 章词汇表）：</div><div class="reading-list">`;
     for (const [py, ipa] of att) {
