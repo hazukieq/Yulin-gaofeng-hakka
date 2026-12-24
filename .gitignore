@@ -29,6 +29,9 @@ logo
 论文摘要
 论文致谢
 
+# 本地推导器与核查工作区
+deriver/
+
 # 原始 Excel 草稿
 *.xlsx
 
